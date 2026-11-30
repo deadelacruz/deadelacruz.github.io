@@ -894,8 +894,15 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
         logger.warning(f"{MSG_WARNING_NO_TITLE_QUERY} {topic}")
         return [], True
 
+    source_language = str(
+        get_config_value(config, 'gdelt.source_language', 'english') or ''
+    ).strip().lower()
+    query = f'"{title_query}"'
+    if source_language:
+        query += f' sourcelang:{source_language}'
+
     params = {
-        "query": f'"{title_query}"',
+        "query": query,
         "mode": "artlist",
         "format": "json",
         "maxrecords": get_config_value(config, 'gdelt.max_records', 75),
