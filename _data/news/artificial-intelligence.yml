@@ -1,284 +1,38 @@
 news_items:
-- title: K - 반도체 편식  내년 더 심해진다 … 산업계  쏠림 충격  경고
-  description: No description available.
-  url: https://biz.heraldcorp.com/article/10951805
-  date: '2026-11-28'
-  source: biz.heraldcorp.com
-- title: OPENAI DEMANDA A APPLE POR PRESUNTO ROBO DE SECRETOS COMERCIALES ; FINANCIAL
-    TIMES
-  description: No description available.
-  url: https://www.calibre800.com/2026/11/27/openai-demanda-a-apple-por-presunto-robo-de-secretos-comerciales-financial-times/
-  date: '2026-11-28'
-  source: calibre800.com
-- title: Samsung научит смартфоны Galaxy менять ракурс уже сделанных фотографий с
-    помощью ИИ функция уже реализована в One UI 9 . 5 Beta
-  description: No description available.
-  url: https://www.ixbt.com/news/2026/11/28/samsung-naucit-smartfony-galaxy-meniat-rakurs-uze-sdelannyx-fotografii-s-pomoshhiu-ii-funkciia-uze-realizovana-v-one-ui-95-beta.html
-  date: '2026-11-28'
-  source: ixbt.com
-- title: 'Nombramientos de embajadores sin carrera diplomática en Colombia : ¿ por
-    qué lo hace Abelardo de la Espriella ?'
-  description: No description available.
-  url: https://www.pulzo.com/nacion/nombramientos-de-embajadores-sin-carrera-diplomatica-en-colombia-por-que-lo-hace-abelardo-de-la-espriella-PP5366746A
-  date: '2026-11-28'
-  source: pulzo.com
-- title: 野 정책사령탑  임이자  李정부 가장 큰 실패는 부동산 · 증시 … 민생에 직접 다가가 정책 발굴할 것  [ 人터뷰 ]
-  description: No description available.
-  url: https://biz.heraldcorp.com/article/10952339
-  date: '2026-11-28'
-  source: biz.heraldcorp.com
-- title: ELECCIONES EN ESPAÑA ; PODCATS , STREAMINGS Y YOUTUBERS , LAS NUEVAS FORMAS
-    DE LLAMAR AL VOTO A LA CIUDADANIA
-  description: No description available.
-  url: https://www.calibre800.com/2026/11/27/elecciones-en-espana-podcats-streamings-y-youtubers-las-nuevas-formas-de-llamar-al-voto-a-la-ciudadania/
-  date: '2026-11-28'
-  source: calibre800.com
-- title: 'Nvidia - Chef Huang : Pentagon dementiert Druck auf die Rückkehr'
-  description: No description available.
-  url: http://www.soester-anzeiger.de/politik/nvidia-chef-huang-pentagon-dementiert-druck-auf-die-rueckkehr-zr-94612464.html
-  date: '2026-11-28'
-  source: soester-anzeiger.de
-- title: Зеленоград - Новости - Большой фестиваль экологии для детей и взрослых завтра
-    , 28 ноября , в КЦ « Зеленоград »
-  description: No description available.
-  url: https://www.zelenograd.ru/news/64580/
-  date: '2026-11-28'
-  source: zelenograd.ru
-- title: 'Accidentes de tránsito en Ibagué 2026 : víctimas fatales superan récords
-    históricos'
-  description: No description available.
-  url: https://www.pulzo.com/nacion/accidentes-de-transito-en-ibague-2026-victimas-fatales-superan-records-historicos-PP5366723A
-  date: '2026-11-28'
-  source: pulzo.com
 - title: Neither inflation nor bad weather deters Black Friday shoppers from seeking
     deals
   description: No description available.
   url: https://www.heraldbulletin.com/news/nation_world/neither-inflation-nor-bad-weather-deters-black-friday-shoppers-from-seeking-deals/article_0ab68caa-491f-59de-8d3e-b3d70939cf6f.html
   date: '2026-11-28'
   source: heraldbulletin.com
-- title: OpenAI contrademanda a Apple por robo de secretos comerciales y bloqueo a
-    recursos
-  description: No description available.
-  url: https://lopezdoriga.com/internacional/openai-contrademanda-a-apple-por-robo-de-secretos-comerciales-y-bloqueo-a-recursos/
-  date: '2026-11-28'
-  source: lopezdoriga.com
-- title: '[ Why ] 젠슨 황 이어 밥 아이거까지 … 글로벌 스타 CEO들 , 왜 사내 불륜에 빠지나'
-  description: No description available.
-  url: https://biz.chosun.com/international/international_economy/2026/11/28/FV5SOYP5RFDARPEUQ6FOAKE47Y/
-  date: '2026-11-28'
-  source: biz.chosun.com
-- title: Novo delegado - geral promete ampliar efetivo no interior e usar inteligência
-    artificial para modernizar Polícia Civil de MT
-  description: No description available.
-  url: https://olhardireto.com.br/noticias/novo-delegado-geral-promete-ampliar-efetivo-no-interior-e-usar-inteligencia-artificial-para-modernizar-policia-civil-de-mt
-  date: '2026-11-28'
-  source: olhardireto.com.br
-- title: '[ 비즈톡톡 ] 앤트로픽 몸값 , 오픈AI 추월한 이유는 … 코딩 AI 내세워 기업용 시장 선점'
-  description: No description available.
-  url: https://biz.chosun.com/it-science/ict/2026/11/28/GNYBX5AVDNGYROTXI4DDFH776U/
-  date: '2026-11-28'
-  source: biz.chosun.com
-- title: Escobedo fortalece la profesionalización policial con cursos especializados
-  description: No description available.
-  url: https://www.sdpnoticias.com/estados/nuevo-leon/escobedo-fortalece-la-profesionalizacion-policial-con-cursos-especializados/
-  date: '2026-11-28'
-  source: sdpnoticias.com
-- title: El PP pide votar por el cambio , con memoria , para que la concordia vuelva
-    a ser posible
-  description: No description available.
-  url: https://eladelantado.com/castilla-leon/2026/11/27/el-pp-pide-votar-por-el-cambiocon-memoria-para-que-la-concordia-vuelva-a-ser-posible/
-  date: '2026-11-28'
-  source: eladelantado.com
-- title: Praca Pracownik produkcji - praca od zaraz ( k / m ) - oferty pracy dostarczone
-    przez Asistwork Sp z o . o .
-  description: No description available.
-  url: https://www.praca.egospodarka.pl/oferty-pracy/asistwork-sp-z-o-o/pracownik-produkcji-praca-od-zaraz-k-m,69857089.html
-  date: '2026-11-28'
-  source: praca.egospodarka.pl
-- title: 'Ritual de maldición a Apofis en Tebas : hallan papiros de 3 . 400 años en
-    Egipto'
-  description: No description available.
-  url: https://www.pulzo.com/mundo/ritual-de-maldicion-a-apofis-en-tebas-hallan-papiros-de-3-400-anos-en-egipto-PP5366738A
-  date: '2026-11-28'
-  source: pulzo.com
-- title: „ Блек фрајдеј  под лупа , инспекторите ќе проверуваат дали попустите се
-    реални или маркетиншки трик
-  description: No description available.
-  url: https://sitel.com.mk/blek-frajdej-pod-lupa-inspektorite-kje-proveruvaat-dali-popustite-se-realni-ili-marketinshki-trik
-  date: '2026-11-28'
-  source: sitel.com.mk
-- title: Matador cuestiona el destino de fondos para damnificados del terremoto en
-    Pereira , Colombia
-  description: No description available.
-  url: https://www.pulzo.com/nacion/matador-cuestiona-el-destino-de-fondos-para-damnificados-del-terremoto-en-pereira-colombia-PP5366711A
-  date: '2026-11-28'
-  source: pulzo.com
-- title: Inces y Unacom firman convenio de cooperación académica
-  description: No description available.
-  url: https://rnv.gob.ve/inces-unacom-firman-convenio-cooperacion-academica/
-  date: '2026-11-28'
-  source: rnv.gob.ve
-- title: Consejos para evitar las estafas durante las compras del Black Friday y Lunes
-    Cibernético
-  description: No description available.
-  url: https://www.telemundo47.com/noticias/local/compras-del-viernes-negro-como-evitar-estafas/2668044/
-  date: '2026-11-28'
-  source: telemundo47.com
-- title: 上級で３年ぶり合格者 金沢検定結果発表 、 中高年層６割強｜社会｜石川のニュース｜北國新聞
-  description: No description available.
-  url: https://www.hokkoku.co.jp/articles/-/2304132
-  date: '2026-11-28'
-  source: hokkoku.co.jp
 - title: Neither inflation nor bad weather deters Black Friday shoppers from seeking
     deals
   description: No description available.
   url: https://www.yakimaherald.com/news/nation_and_world/nation/neither-inflation-nor-bad-weather-deters-black-friday-shoppers-from-seeking-deals/article_18bff70b-6bcf-584b-a01a-0adab2277dac.html
   date: '2026-11-28'
   source: yakimaherald.com
-- title: 'Rekordný vstup Anthropicu na burzu a šok okolo Nvidie : Praská AI bublina
-    alebo je čas nakupovať akcie ? - Moje peniaze - Video'
-  description: No description available.
-  url: https://www.pravda.sk/tv/moje-peniaze/epizoda/2086447-rekordny-vstup-anthropicu-na-burzu-a-sok-okolo-nvidie-praska-ai-bublina-alebo-je-cas-nakupovat-akcie
-  date: '2026-11-28'
-  source: pravda.sk
 - title: Neither inflation nor bad weather deters Black Friday shoppers from seeking
     deals
   description: No description available.
   url: http://www.dailyadvance.com/news/national/neither-inflation-nor-bad-weather-deters-black-friday-shoppers-from-seeking-deals/article_4c90010b-4ec2-5d4c-a140-ff16e758de32.html
   date: '2026-11-28'
   source: dailyadvance.com
-- title: 'Detenidos tres hombres en Bogotá : uno se tragó cadena de oro robada en
-    La Candelaria'
-  description: No description available.
-  url: https://www.pulzo.com/nacion/bogota/detenidos-tres-hombres-en-bogota-uno-se-trago-cadena-de-oro-robada-en-la-candelaria-PP5366725A
-  date: '2026-11-28'
-  source: pulzo.com
-- title: 젠슨황의 그녀  연관 中기업 서버에 엔비디아 블랙웰 버젓이 탑재
-  description: No description available.
-  url: https://biz.heraldcorp.com/article/10952351
-  date: '2026-11-28'
-  source: biz.heraldcorp.com
-- title: La UCAM , entre las diez universidades españolas más internacionales , según
-    ranking THE World University Ranking
-  description: No description available.
-  url: https://www.lavozdemichoacan.com.mx/mexico/educacion-pais/borrador-automaticosituan-a-la-ucam-entre-las-diez-universidades-espanolas-mas-internacionales/
-  date: '2026-11-28'
-  source: lavozdemichoacan.com.mx
-- title: Ďalší kybernetický útok na pôde united states , hackeri sa dostali k citlivým
-    dátam z protivzdušnej obrany
-  description: No description available.
-  url: https://www.topky.sk/cl/11/9565701/Dalsi-kyberneticky-utok-na-pode-USA--hackeri-sa-dostali-k-citlivym-datam-z-protivzdusnej-obrany
-  date: '2026-11-28'
-  source: topky.sk
-- title: Sergio Moro planeja uso de inteligência artificial na segurança do Paraná
-  description: No description available.
-  url: https://www.gazetadopovo.com.br/parana/sergio-moro-projeta-integracao-das-forcas-policiais-do-parana-com-inteligencia-artificial/
-  date: '2026-11-28'
-  source: gazetadopovo.com.br
 - title: Those who wish to test Türkiye should think twice
   description: No description available.
   url: https://www.dailysabah.com/opinion/op-ed/those-who-wish-to-test-turkiye-should-think-twice
   date: '2026-11-28'
   source: dailysabah.com
-- title: Debate entre Santos y ministro Mora por presencia de De la Espriella en operaciones
-    militares en Colombia
-  description: No description available.
-  url: https://www.pulzo.com/nacion/debate-entre-santos-y-ministro-mora-por-presencia-de-de-la-espriella-en-operaciones-militares-en-colombia-PP5366740A
-  date: '2026-11-28'
-  source: pulzo.com
-- title: 'Palomar , periodista político :  La campaña del PP se puede resumir en una
-    conversación con un alto dirigente , la verdad es que deja en muy mal lugar al
-    Partido Popular de 2023 el de 2026'
-  description: No description available.
-  url: https://www.cope.es/programas/la-linterna/el-tema-del-dia/audios/palomar-periodista-politico-campana-pp-resumir-conversacion-alto-dirigente-verdad-deja-mal-lugar-partido-popular-20261127_3484147.html
-  date: '2026-11-28'
-  source: cope.es
-- title: 'Extorsión en Bogotá : capturan a falso miembro del Tren de Aragua en Bosa
-    tras operativo policial'
-  description: No description available.
-  url: https://www.pulzo.com/nacion/bogota/extorsion-en-bogota-capturan-a-falso-miembro-del-tren-de-aragua-en-bosa-tras-operativo-policial-PP5366719A
-  date: '2026-11-28'
-  source: pulzo.com
-- title: Retorno de Huang à Nvidia reacende debate sobre sexismo
-  description: No description available.
-  url: https://www.otempo.com.br/mundo/2026/11/27/retorno-do-ceo-da-nvidia-reacende-criticas-sobre-impunidade-e-sexismo-no-setor-tecnologico
-  date: '2026-11-28'
-  source: otempo.com.br
 - title: New  State of the Woman  Report Snapshots Pennsylvania Experience | Harrisburg
   description: No description available.
   url: https://www.weny.com/news/harrisburg/new-state-of-the-woman-report-snapshots-pennsylvania-experience/article_094ff716-bfc2-572c-bfc9-25765e991396.html
   date: '2026-11-28'
   source: weny.com
-- title: Praca Pracownik Sprzątania / Pracownik Utrzymania Czystości / Pracownik Porządkowy
-    ( k / m ) - oferty pracy dostarczone przez Asistwork Sp z o . o .
-  description: No description available.
-  url: https://www.praca.egospodarka.pl/oferty-pracy/asistwork-sp-z-o-o/pracownik-sprzatania-pracownik-utrzymania-czystosci-pracownik-porzadkowy-k-m,69857090.html
-  date: '2026-11-28'
-  source: praca.egospodarka.pl
-- title: Metro de Bogotá impulsa alza de precios en vivienda usada cerca del primer
-    corredor
-  description: No description available.
-  url: https://www.pulzo.com/economia/metro-de-bogota-impulsa-alza-de-precios-en-vivienda-usada-cerca-del-primer-corredor-PP5366730A
-  date: '2026-11-28'
-  source: pulzo.com
-- title: 'International Marketing , Eventi & Media : il Master del Centro Studi Comunicare
-    lImpresa e la cerimonia del Premio Imprese & Talenti alla Fiera del Levante'
-  description: No description available.
-  url: https://trnews.it/2026/11/27/international-marketing-eventi-media-il-master-del-centro-studi-comunicare-limpresa-e-la-cerimonia-del-premio-imprese-talenti-alla-fiera-del-levante
-  date: '2026-11-28'
-  source: trnews.it
-- title: SpaceX построит в Аризоне суперкомпьютерный кампус за $50 млрд с энергопотреблением
-    6 ГВт
-  description: No description available.
-  url: https://www.ixbt.com/news/2026/11/28/spacex-postroit-v-arizone-superkompiuternyi-kampus-za-50-mlrd-s-energopotrebleniem-6-gvt.html
-  date: '2026-11-28'
-  source: ixbt.com
-- title: 'Nog lichtjaren van consensus verwijdert : EU - begrotingstop mislukt , Franse
-    verkiezingen zetten druk op de ketel'
-  description: No description available.
-  url: https://www.vandaagenmorgen.nl/nieuws/13608/nog-lichtjaren-van-consensus-verwijdert-eu-begrotingstop-mislukt-franse-verkiezingen-zetten-druk-op-de-ketel
-  date: '2026-11-28'
-  source: vandaagenmorgen.nl
-- title: Immer mehr Jugendliche scheitern am Übergang in den Beruf – was Arbeitsagentur
-    - Chefin Nahles jetzt von den Schulen erwartet
-  description: No description available.
-  url: https://www.news4teachers.de/2026/11/immer-mehr-jugendliche-scheitern-am-uebergang-in-den-beruf-was-arbeitsagentur-chefin-nahles-jetzt-von-den-schulen-erwartet/
-  date: '2026-11-28'
-  source: news4teachers.de
-- title: Aumento degli stipendi sotto la media europea
-  description: No description available.
-  url: https://www.quotidiano.net/economia/aumento-degli-stipendi-sotto-la-media-europea-6e9fb5c0
-  date: '2026-11-28'
-  source: quotidiano.net
-- title: Imię dla dziecka z grudnia . Zamiast Mikołaja klasyka , o której mało kto
-    pamięta
-  description: No description available.
-  url: https://natemat.pl/677263,imie-dla-dziecka-z-grudnia-zamiast-mikolaja-klasyka-o-ktorej-malo-kto-pamieta
-  date: '2026-11-28'
-  source: natemat.pl
-- title: Estados Unidos negam falhas em plataforma militar na cloud após alegado ataque
-  description: No description available.
-  url: https://pt.euronews.com/2026/11/28/estados-unidos-negam-falhas-em-plataforma-militar-na-cloud-apos-alegado-ataque
-  date: '2026-11-28'
-  source: pt.euronews.com
-- title: Las elecciones locales en Ecuador enfrentan a Noboa con el correísmo bajo
-    inhabilitación
-  description: No description available.
-  url: https://diariocorreo.pe/mundo/las-elecciones-locales-en-ecuador-enfrentan-a-noboa-con-el-correismo-bajo-inhabilitacion-noticia/
-  date: '2026-11-28'
-  source: diariocorreo.pe
 - title: 'India must build domestic AI infrastructure to manufacture tokens : Sarvam
     AI co - founder'
   description: No description available.
   url: https://www.thehindu.com/business/Industry/india-must-build-domestic-ai-infrastructure-to-manufacture-tokens-sarvam-ai-co-founder/article71754741.ece
   date: '2026-11-28'
   source: thehindu.com
-- title: 'Julius Baer : AI , il muro tra Stati Uniti e Cina continua a innalzarsi
-    - PAROLA AL MERCATO'
-  description: No description available.
-  url: https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/julius-baer-ai-il-muro-tra-stati-uniti-e-cina-continua-a-innalzarsi-parola-al-mercato-nRC_28112026_1248_238114528.html
-  date: '2026-11-28'
-  source: borsaitaliana.it
 - title: Critics warn of rights erosion as new crises emerge , echoing COVID - era
     controls – NaturalNews . com
   description: No description available.
@@ -290,51 +44,6 @@ news_items:
   url: https://www.morningstar.com/news/marketwatch/20261128101/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai
   date: '2026-11-28'
   source: morningstar.com
-- title: GS , 1 . 2GW AI 데이터센터 착공 … 허태수  글로벌 AI 허브로
-  description: No description available.
-  url: https://www.busan.com/view/busan/view.php?code=2026112819382253461
-  date: '2026-11-28'
-  source: busan.com
-- title: Sota syttyi ja paniikki iski – Yksi rauhallinen ptös pelasti valtavat rahat
-  description: No description available.
-  url: https://www.iltalehti.fi/talous/a/ec529999-0aeb-4af7-a4eb-fac451d2ae67
-  date: '2026-11-28'
-  source: iltalehti.fi
-- title: '« Les effets sur notre quotidien sont concrets » : pourquoi larrivée des
-    méga - data centers concerne tous les Français'
-  description: No description available.
-  url: https://www.presse-citron.net/les-effets-sur-notre-quotidien-sont-concrets-pourquoi-larrivee-des-mega-data-centers-concerne-tous-les-francais/
-  date: '2026-11-28'
-  source: presse-citron.net
-- title: Κοσμικός εφιάλτης ! - Πως το 1 εκατ . δορυφόροι του Musk γίνονται φυλακή
-    θανάτου για ανθρώπους και Γη
-  description: No description available.
-  url: https://www.bankingnews.gr/ta-paraksena/articles/913816/kosmikos-efialtis-pos-to-1-ekat-doryforoi-tou-musk-ginontai-fylaki-thanatou-gia-anthropous-kai-gi%20title=
-  date: '2026-11-28'
-  source: bankingnews.gr
-- title: 'Julius Baer : AI , il muro tra Stati Uniti e Cina continua a innalzarsi
-    - PAROLA AL MERCATO - 2 -'
-  description: No description available.
-  url: https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/julius-baer-ai-il-muro-tra-stati-uniti-e-cina-continua-a-innalzarsi-parola-al-mercato-2-nRC_28112026_1250_239324635.html
-  date: '2026-11-28'
-  source: borsaitaliana.it
-- title: OpenAI contrademanda a Apple por « trampas » y « bulling »
-  description: No description available.
-  url: https://www.lavozdeasturias.es/noticia/actualidad/2026/11/28/openai-contrademanda-apple-trampas-bulling/00031795858987308151180.htm
-  date: '2026-11-28'
-  source: lavozdeasturias.es
-- title: 'Le Redmi Note 17 Pro tombe à - 50 % : Xiaomi fait le grand ménage au Black
-    Friday 🧹'
-  description: No description available.
-  url: https://www.presse-citron.net/le-redmi-note-17-pro-tombe-a-50-xiaomi-fait-le-grand-menage-au-black-friday/
-  date: '2026-11-28'
-  source: presse-citron.net
-- title: Nxënësit e shkollave të mesme garojnë me ide për biznese të ardhshme , për
-    realizimin e idesë fituesi do të përfitojë mbështetje financiare
-  description: No description available.
-  url: https://tetovasot.com/2026/11/nxenesit-e-shkollave-te-mesme-garojne-me-ide-per-biznese-te-ardhshme-per-realizimin-e-idese-fituesi-do-te-perfitoje-mbeshtetje-financiare/
-  date: '2026-11-28'
-  source: tetovasot.com
 - title: KIMS conclave highlights AI growing role in transforming future of healthcare
   description: No description available.
   url: https://aninews.in/news/national/general-news/kims-conclave-highlights-ais-growing-role-in-transforming-future-of-healthcare20261128185157/
@@ -345,17 +54,6 @@ news_items:
   url: https://salinapost.com/posts/fe60eb1f-413d-4544-9782-e8920db8d9ff
   date: '2026-11-28'
   source: salinapost.com
-- title: Obezite hastalığında dijital takibin rolü öne çıkıyor
-  description: No description available.
-  url: https://www.dha.com.tr/saglik-yasam/obezite-hastaliginda-dijital-takibin-rolu-one-cikiyor-2990386
-  date: '2026-11-28'
-  source: dha.com.tr
-- title: Urólogos de la región abordan avances en el Mancha Centro | Noticias La Tribuna
-    de Toledo
-  description: No description available.
-  url: https://www.latribunadetoledo.es/noticia/zacdf63e8-f143-4d1c-80fec30f442caad8/202611/urologos-de-la-region-abordan-avances-en-el-mancha-centro
-  date: '2026-11-28'
-  source: latribunadetoledo.es
 - title: CAG audit interventions lead to Rs 4 , 251 crore recoveries in FY26
   description: No description available.
   url: https://aninews.in/news/business/cag-audit-interventions-lead-to-rs-4251-crore-recoveries-in-fy2620261128201755/
@@ -383,18 +81,6 @@ news_items:
   url: https://www.openpr.com/news/4702545/what-is-aim-agent-a-complete-beginner-s-guide-2027
   date: '2026-11-28'
   source: openpr.com
-- title: 'Janevska : Mbi 650 ide biznesi nga të rinjtë , dëshmi e kreativitetit dhe
-    sipërmarrjes'
-  description: No description available.
-  url: https://shenja.tv/janevska-mbi-650-ide-biznesi-nga-te-rinjte-deshmi-e-kreativitetit-dhe-sipermarrjes/
-  date: '2026-11-28'
-  source: shenja.tv
-- title: 'Yapay zekâya göre Türkiyedeki şehirlerin Avrupadaki ikizleri belli oldu
-    : Kırşehir Viyana , Şanlıurfa Atina çıktı'
-  description: No description available.
-  url: https://www.sozcu.com.tr/yapay-zekaya-gore-turkiye-deki-sehirlerin-avrupa-daki-ikizleri-belli-oldu-kirsehir-viyana-sanliurfa-p385112
-  date: '2026-11-28'
-  source: sozcu.com.tr
 - title: Nvidia halts server shipments to four Southeast Asian nations amid new U
     . S . export curbs and CEO scandal – NaturalNews . com
   description: No description available.
@@ -417,271 +103,46 @@ news_items:
   url: https://www.miragenews.com/escwa-reaffirms-support-for-mauritanias-1785122/
   date: '2026-11-28'
   source: miragenews.com
-- title: 'Fossil lanza su colección limitada de relojes de Avengers : Doomsday dedicada
-    a Doctor Doom , Thor , Gambito y Mr . Fantástico'
-  description: No description available.
-  url: https://www.larazon.es/tecnologia-consumo/fossil-relojes-avengers-doomsday-marvel-edicion-limitada-precio-europa_202611286b0967f6c0d5c85b96c8ddf3.html
-  date: '2026-11-28'
-  source: larazon.es
-- title: 이 대통령 , 주문진시장 깜짝 방문 … 온누리상품권으로 노가리 · 오징어 구입
-  description: No description available.
-  url: https://www.hani.co.kr/arti/politics/bluehouse/1289541.html
-  date: '2026-11-28'
-  source: hani.co.kr
-- title: Monjas de Florencia crean MonanchIA , un avatar digital para evangelizar
-    en las redes
-  description: No description available.
-  url: https://www.lavozdegalicia.es/noticia/sociedad/2026/11/28/monjas-florencia-crean-monanchia-avatar-digital-evangelizar-redes/00031795867903958606970.htm
-  date: '2026-11-28'
-  source: lavozdegalicia.es
-- title: OpenAI contra - ataca e processa Apple por roubo de segredos comerciais
-  description: No description available.
-  url: https://veja.abril.com.br/economia/openai-contra-ataca-e-processa-apple-por-roubo-de-segredos-comerciais/
-  date: '2026-11-28'
-  source: veja.abril.com.br
 - title: AI data center boom strains construction workers in Texas
   description: No description available.
   url: https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html
   date: '2026-11-28'
   source: cnbc.com
-- title: OpenAI contra - processa Apple e ambas trocam acusaes de roubo de segredos
-    comerciais
-  description: No description available.
-  url: https://pt.euronews.com/2026/11/28/openai-contra-processa-apple-e-ambas-trocam-acusacoes-de-roubo-de-segredos-comerciais
-  date: '2026-11-28'
-  source: pt.euronews.com
-- title: AI 데이터센터 메가프로젝트 시동 … GS , 1 . 2GW 동해센터 첫삽
-  description: No description available.
-  url: https://www.etnews.com/20261128000032
-  date: '2026-11-28'
-  source: etnews.com
 - title: Greece , an EU Laggard on AI , Bets $174 Million on Small Businesses
   description: No description available.
   url: https://www.inewsgr.com/184/Greece-an-EU-Laggard-on-AI-Bets-174-Million-on-Small-Businesses.htm
   date: '2026-11-28'
   source: inewsgr.com
-- title: 'Ciarlatani , cristiani e non , affollano social e tv per rubare consensi
-    : bisogna starne lontani nella Chiesa e nel mondo'
-  description: No description available.
-  url: https://www.globalist.it/tendenze/2026/11/28/ciarlatani-cristiani-e-non-affollano-social-e-tv-per-rubare-consensi-bisogna-starne-lontani-nella-chiesa-e-nel-mondo/
-  date: '2026-11-28'
-  source: globalist.it
-- title: 'Мъск : Google се интересува от добавяне на още изчислителен капацитет от
-    SpaceX'
-  description: No description available.
-  url: https://www.investor.bg/a/566-novini-i-analizi/440215-mask-google-se-interesuva-ot-dobavyane-na-oshte-izchislitelen-kapatsitet-ot-spacex
-  date: '2026-11-28'
-  source: investor.bg
-- title: Empresa alemã investiga suspeita de ataque cibernético
-  description: No description available.
-  url: https://correiodobrasil.com.br/a/empresa-alema-investiga-suspeita-ataque-cibernetico
-  date: '2026-11-28'
-  source: correiodobrasil.com.br
-- title: 李 ,  亞 최대  GS 동해 AIDC 착공식 참석 … 강원 , AI 핵심 거점 도약
-  description: No description available.
-  url: https://www.etnews.com/20261128000021
-  date: '2026-11-28'
-  source: etnews.com
-- title: जिस भारतीय AI kid की पुतिन ने की तारीफ वो 5 लाख लोगों को सिखा चुका है AI
-    , रूस भी हुआ भारतीय दिमाग का कायल
-  description: No description available.
-  url: https://hindi.webdunia.com/national-hindi-news/who-is-indias-ai-kid-raul-john-aju-who-impressed-president-putin-in-moscow-126112800054_1.html
-  date: '2026-11-28'
-  source: hindi.webdunia.com
-- title: स्‍पीड कंट्रोल नहीं की तो 2030 तक मानवता खत्‍म कर देगा AI , बेकाबू होने पर
-    हो सकती हैं लाखों मौतें
-  description: No description available.
-  url: https://hindi.webdunia.com/explainer/ai-could-wipe-out-humanity-by-2030-by-2027-ai-could-become-a-threat-even-more-dangerous-than-covid-126112800058_1.html
-  date: '2026-11-28'
-  source: hindi.webdunia.com
-- title: Pourquoi les années 2000 simposent comme un véritable phénomène de sociét
-    ?
-  description: No description available.
-  url: https://www.marieclaire.fr/pourquoi-les-annees-2000-s-imposent-comme-un-veritable-phenomene-de-societe,1523806.asp
-  date: '2026-11-28'
-  source: marieclaire.fr
-- title: Con Thewaico la configurazione dei bioreattori diventa più semplice e personalizzata
-  description: No description available.
-  url: https://lavocedeltrentino.it/dalle-valli/con-thewaico-la-configurazione-dei-bioreattori-diventa-piu-semplice-e-personalizzata/
-  date: '2026-11-28'
-  source: lavocedeltrentino.it
-- title: 'Websim : mercato EGM , redditivita  in accelerazione e valutazioni a sconto
-    - PAROLA AL MERCATO'
-  description: No description available.
-  url: https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/websim-mercato-egm-redditivita--in-accelerazione-e-valutazioni-a-sconto-parola-al-mercato-nRC_28112026_1248_236114528.html
-  date: '2026-11-28'
-  source: borsaitaliana.it
-- title: Especialistas defendem papel mais estratégico dos profissionais no ensino
-    superior
-  description: No description available.
-  url: https://www.diarioleiria.pt/2026/11/28/especialistas-defendem-papel-mais-estrategico-dos-profissionais-no-ensino-superior/
-  date: '2026-11-28'
-  source: diarioleiria.pt
-- title: 'Alberghi più pieni e più cari : lintelligenza artificiale ridisegna la ricerca
-    · Quotidiano Nazionale'
-  description: No description available.
-  url: https://www.quotidiano.net/economia/alberghi-piu-pieni-e-piu-cari-lintelligenza-artificiale-ridisegna-la-ricerca-ucrgfk8p
-  date: '2026-11-28'
-  source: quotidiano.net
 - title: OpenAI countersues Apple in ongoing trade secrets fight
   description: No description available.
   url: https://www.kcci.com/article/openai-countersues-apple-trade-secrets-fight/74554049
   date: '2026-11-28'
   source: kcci.com
-- title: Smart TV Samsung 55  Mini LED 4K M75H despenca 46 % com cupom no AliExpress
-  description: No description available.
-  url: https://canaltech.com.br/tv/smart-tv-samsung-55-mini-led-4k-m75h-despenca-46-com-cupom-no-aliexpress/
-  date: '2026-11-28'
-  source: canaltech.com.br
-- title: 李대통령  7대 시드 프로젝트 , 조금 더 속도 내야
-  description: No description available.
-  url: https://www.etnews.com/20261126000373
-  date: '2026-11-28'
-  source: etnews.com
-- title: एआई को सौंपें कोर्ट के  नीरस  काम , 5 . 64 करोड़ लंबित मुकदमों पर चंद्रचूड़
-    ने जताई चिंता - hand over mundane court tasks to ai foremr cji dy chandrachud
-    expresses concern over million pending cases
-  description: No description available.
-  url: https://www.jagran.com/news/national-hand-over-mundane-court-tasks-to-ai-foremr-cji-dy-chandrachud-expresses-concern-over-million-pending-cases-40451585.html
-  date: '2026-11-28'
-  source: jagran.com
 - title: TRENDS concludes participation in Kuwait International Book Fair
   description: No description available.
   url: http://www.middleeaststar.com/news/279470933/trends-concludes-participation-in-kuwait-international-book-fair
   date: '2026-11-28'
   source: middleeaststar.com
-- title: 'Bakan Kacır :  42 İstanbul , Sirkecide çok daha geniş bir yuvaya kavuştu'
-  description: No description available.
-  url: https://www.yeniakit.com.tr/haber/bakan-kacir-42-istanbul-sirkecide-cok-daha-genis-bir-yuvaya-kavustu-2036178.html
-  date: '2026-11-28'
-  source: yeniakit.com.tr
-- title: 'Italiani e fiducia : regge in famiglia e fra gli amici , crolla fra i colleghi
-    di lavoro'
-  description: No description available.
-  url: https://www.vita.it/italiani-e-fiducia-regge-in-famiglia-e-fra-gli-amici-crolla-fra-i-colleghi-di-lavoro/
-  date: '2026-11-28'
-  source: vita.it
-- title: 'Laffondo di Schlein :  Inaccettabile lintimidazione di La Russa alla Consulta  ·
-    Quotidiano Nazionale'
-  description: No description available.
-  url: https://www.quotidiano.net/politica/laffondo-di-schlein-inaccettabile-lintimidazione-di-la-russa-alla-consulta-vgxdw13b
-  date: '2026-11-28'
-  source: quotidiano.net
-- title: Κυβερνοεπίθεση στην πολεμική αεροπορία των ΗΠΑ – Παραβιάστηκε πλατφόρμα που
-    παρακολουθεί ραντάρ και πυραύλους
-  description: No description available.
-  url: https://www.imerazante.gr/2026/11/28/407152
-  date: '2026-11-28'
-  source: imerazante.gr
-- title: Líder do PS acusa primeiro - ministro de afrontar os portugueses
-  description: No description available.
-  url: https://www.dnoticias.pt/2026/11/28/514606-lider-do-ps-acusa-primeiro-ministro-de-afrontar-os-portugueses/
-  date: '2026-11-28'
-  source: dnoticias.pt
-- title: Η φαντασία διεκδικεί τη δική της θέση στην εκπαίδευση και μια παγκόσμια ημέρα
-    - Δηλώστε συμμετοχή για το σχολείο σας
-  description: No description available.
-  url: https://eleftheriaonline.gr/new/item/363682-pros-tin-kathierosi-tis-pagkosmias-imeras-fantasias
-  date: '2026-11-28'
-  source: eleftheriaonline.gr
 - title: Outdated courses could leave graduates jobless , warns CM
   description: No description available.
   url: https://www.thehindu.com/news/national/kerala/outdated-courses-could-leave-graduates-jobless-warns-cm/article71754905.ece
   date: '2026-11-28'
   source: thehindu.com
-- title: 'J . Safra Sarasin : lEurozona cresce , ma la Francia resta sotto osservazione
-    - PAROLA AL MERCATO'
-  description: No description available.
-  url: https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/j-safra-sarasin-l-eurozona-cresce-ma-la-francia-resta-sotto-osservazione-parola-al-mercato-nRC_28112026_1241_228285479.html
-  date: '2026-11-28'
-  source: borsaitaliana.it
-- title: 'Formazione professionale e politiche del lavoro dopo il Pnrr : lIsors di
-    Agrigento protagonista a Verona'
-  description: No description available.
-  url: https://www.agrigentonotizie.it/economia/verona-job-orienta-isors-agrigento.html
-  date: '2026-11-28'
-  source: agrigentonotizie.it
 - title: 82 Anti - AI Movement Posts That Just Seem To Make Sense
   description: No description available.
   url: https://2.boredpanda.com/anti-ai-posts/?cexp_id=165495&_f=homepage_featured&cexp_var=33
   date: '2026-11-28'
   source: 2.boredpanda.com
-- title: Santuário de Fátima debate relao dos jovens com a Igreja
-  description: No description available.
-  url: https://www.diarioleiria.pt/2026/11/28/santuario-de-fatima-debate-relacao-dos-jovens-com-a-igreja/
-  date: '2026-11-28'
-  source: diarioleiria.pt
-- title: Pirelli e Abet Hts , dallaccordo sulle tecnologie allipotesi quota di minoranza
-  description: No description available.
-  url: https://www.bresciaoggi.it/argomenti/economia/economia-nazionale/pirelli-e-abet-hts-dall-accordo-sulle-tecnologie-all-ipotesi-quota-di-minoranza-1.13197331
-  date: '2026-11-28'
-  source: bresciaoggi.it
-- title: « التربية » تدرج 12 أداة للذكاء الاصطناعي لدعم التعلم وإنتاج المحتوى
-  description: No description available.
-  url: https://www.emaratalyoum.com/local-section/education/GRPMLUYJZNEDNK7H47QGZY2HLM/
-  date: '2026-11-28'
-  source: emaratalyoum.com
-- title: 'Amani : au pays dogon , le village qui nourrit ses crocodiles sacrés – Mali
-    Actu'
-  description: No description available.
-  url: https://maliactu.net/amani-au-pays-dogon-le-village-qui-nourrit-ses-crocodiles-sacres/
-  date: '2026-11-28'
-  source: maliactu.net
-- title: 'T . Rowe Price : la capacita  di finanziare lIA conta ormai quasi quanto
-    la domanda . Ecco perche  - PAROLA AL MERCATO'
-  description: No description available.
-  url: https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/t-rowe-price-la-capacita--di-finanziare-l-ia-conta-ormai-quasi-quanto-la-domanda-ecco-perche--parola-al-mercato-nRC_28112026_1245_234776795.html
-  date: '2026-11-28'
-  source: borsaitaliana.it
-- title: 'Janevska : Mbi 650 ide biznesi nga të rinjtë , dëshmi e kreativitetit dhe
-    sipërmarrjes'
-  description: No description available.
-  url: https://www.ora24.tv/janevska-mbi-650-ide-biznesi-nga-te-rinjte-deshmi-e-kreativitetit-dhe-sipermarrjes/
-  date: '2026-11-28'
-  source: ora24.tv
-- title: মহাকাশে মাস্কের ১০ লাখ স্যাটেলাইট পরিকল্পনা কতটা বাস্তব ?
-  description: No description available.
-  url: https://bangla.bdnews24.com/tech/h4nt8akixp
-  date: '2026-11-28'
-  source: bangla.bdnews24.com
-- title: '« Свет мой , зеркальце , скажи »: размышления учителя о школе , обществе
-    и будущем – Учительская газета'
-  description: No description available.
-  url: https://ug.ru/svet-moj-zerkalcze-skazhi-razmyshleniya-uchitelya-o-shkole-obshhestve-i-budushhem/
-  date: '2026-11-28'
-  source: ug.ru
 - title: Taiwan opposition keeps Taipei mayor role in elections
   description: No description available.
   url: https://www.theadvocate.com.au/story/9399903/taiwan-opposition-keeps-taipei-mayor-role-in-elections/
   date: '2026-11-28'
   source: theadvocate.com.au
-- title: 'Mãe de Viih Tube nega ser invasiva após críticas de Eliezer em reality e
-    se explica :  Nem sabia que incomodava'
-  description: No description available.
-  url: https://revistaquem.globo.com/entretenimento/reality-show/noticia/2026/11/mae-de-viih-tube-nega-ser-invasiva-apos-criticas-de-eliezer-em-reality-e-se-explica-nem-sabia-que-incomodava.ghtml
-  date: '2026-11-28'
-  source: revistaquem.globo.com
-- title: Este juego de supervivencia inspirado en Fallout está disponible gratis en
-    Steam , pero pronto se acabará la promoción y se hará de paga
-  description: No description available.
-  url: https://www.levelup.com/noticias/este-juego-de-supervivencia-inspirado-en-fallout-esta-disponible-gratis-en-steam-pero-pronto-se-acabara-la-promocion-y-se-hara-de-paga/
-  date: '2026-11-28'
-  source: levelup.com
 - title: Greece First Astronaut Tells Students in Trikala to Aim for the Stars
   description: No description available.
   url: https://www.iefimerida.gr/english/greeces-first-astronaut-tells-students-trikala-aim-stars
   date: '2026-11-28'
   source: iefimerida.gr
-- title: El resultado ya seguro , los botines son de los blackrocks
-  description: No description available.
-  url: https://www.tercerainformacion.es/opinion/28/11/2026/el-resultado-ya-seguro-los-botines-son-de-los-blackrocks/
-  date: '2026-11-28'
-  source: tercerainformacion.es
-- title: ملک میں مصنوعی ذہانت کے سند یافتہ ماہر استاد کی تعداد صفر
-  description: No description available.
-  url: https://www.express.pk/story/2846737/the-number-of-certified-ai-expert-teachers-in-the-country-is-zero-2846737
-  date: '2026-11-28'
-  source: express.pk
 - title: Crucial high - tech funding boost for cancer researchers
   description: No description available.
   url: https://www.westernadvocate.com.au/story/9399935/crucial-high-tech-funding-boost-for-cancer-researchers/
@@ -693,12 +154,6 @@ news_items:
   url: https://www.fox10phoenix.com/news/data-centers-space-fcc-clears-spacex-1m-satellites-extend-americas-lead-superintelligence
   date: '2026-11-28'
   source: fox10phoenix.com
-- title: 'Taiwan , il KMT conquista Taipei ma il DPP recupera terreno : Pechino guarda
-    al 2028'
-  description: No description available.
-  url: https://www.laprimapagina.it/2026/11/28/taiwan-il-kmt-conquista-taipei-ma-il-dpp-recupera-terreno-pechino-guarda-al-2028/
-  date: '2026-11-28'
-  source: laprimapagina.it
 - title: Hackers got into the Air Force cloud computing system but critical parts
     not impacted
   description: No description available.
@@ -720,34 +175,12 @@ news_items:
   url: https://www.merimbulanewsweekly.com.au/story/9399935/crucial-high-tech-funding-boost-for-cancer-researchers/
   date: '2026-11-28'
   source: merimbulanewsweekly.com.au
-- title: Cosa racconta NAZA
-  description: No description available.
-  url: https://www.ilpost.it/2026/09/28/naza-uscito-sale-italiane/?homepagePosition=19.2&referrerPost=3744785
-  date: '2026-11-28'
-  source: ilpost.it
-- title: 'Helsing , Quantum Systems und Co .: Warum München zum Rüstungs - Hotspot
-    wird der Freitag'
-  description: No description available.
-  url: https://www.freitag.de/autoren/thomas-trares/helsing-quantum-systems-und-co-warum-muenchen-zum-ruestungs-hotspot-wird
-  date: '2026-11-28'
-  source: freitag.de
 - title: Why Buy Growth Stocks During the Nasdaq Correction When This Dividend King
     Is Quietly Paying Investors More Every Year ?
   description: No description available.
   url: https://www.fool.com/investing/2026/11/28/why-buy-growth-stocks-during-the-nasdaq-correction-when-this-dividend-king-is-quietly-paying-investors-more-every-year/
   date: '2026-11-28'
   source: fool.com
-- title: Educación en Tamaulipas UAT forma especialistas digitales con ética y compromiso
-  description: No description available.
-  url: https://www.hoytamaulipas.net/notas/634322/Educacion-en-Tamaulipas-UAT-forma-especialistas-digitales-con-etica-y-compromiso.html
-  date: '2026-11-28'
-  source: hoytamaulipas.net
-- title: 'Ukraine - Krieg im Liveticker : +++ 22 : 15 Russland meldet Tote nach ukrainischen
-    Angriffen in besetzten Gebieten +++'
-  description: No description available.
-  url: https://www.n-tv.de/politik/22-15-Russland-meldet-Tote-nach-ukrainischen-Angriffen-in-besetzten-Gebieten-id30859357.html
-  date: '2026-11-28'
-  source: n-tv.de
 - title: Saudi Arabia expects strong economic recovery in 2027
   description: No description available.
   url: https://tradearabia.com:443/News/490439/Saudi-Arabia-expects-strong-economic-recovery-in-2027
@@ -758,30 +191,9 @@ news_items:
   url: http://www.bignewsnetwork.com/news/279471748/emirati-cadres-harness-ai-to-enhance-efficiency-across-key-sectors
   date: '2026-11-28'
   source: bignewsnetwork.com
-- title: 'Mammootty : నేను డ్యాన్స్‌ చేసినా నమ్మరేమో : మమ్ముట్టి'
-  description: No description available.
-  url: https://www.eenadu.net/telugu-news/movies/if-i-dance-now-people-might-think-it-is-ai/0201/126217070
-  date: '2026-11-28'
-  source: eenadu.net
-- title: 'Leone XIV : per Agostino la Verità è Cristo , e proprio per questo non si
-    possiede come un oggetto ma si cerca insieme'
-  description: No description available.
-  url: http://www.fides.org/it/news/78490-Leone_XIV_per_Agostino_la_Verita_e_Cristo_e_proprio_per_questo_non_si_possiede_come_un_oggetto_ma_si_cerca_insieme
-  date: '2026-11-28'
-  source: fides.org
 - title: Redington to highlight an AI - powered future at GITEX Global
   description: No description available.
   url: https://tradearabia.com:443/News/490441/Redington-to-highlight-an-AI-powered-future-at-GITEX-Global/IT
-  date: '2026-11-28'
-  source: tradearabia.com
-- title: Digital Mena to help shape regional digital economy policy
-  description: No description available.
-  url: https://tradearabia.com:443/News/490449/Digital-Mena-to-help-shape-regional-digital-economy-policy/IT
-  date: '2026-11-28'
-  source: tradearabia.com
-- title: Digital Mena to help shape regional digital economy policy
-  description: No description available.
-  url: https://tradearabia.com:443/News/490449/Digital-Mena-to-help-shape-regional-digital-economy-policy
   date: '2026-11-28'
   source: tradearabia.com
 - title: Crucial high - tech funding boost for cancer researchers
@@ -789,49 +201,22 @@ news_items:
   url: https://www.easternriverinachronicle.com.au/story/9399935/crucial-high-tech-funding-boost-for-cancer-researchers/
   date: '2026-11-28'
   source: easternriverinachronicle.com.au
-- title: На AI Journey обсудили , как научить нейросети понимать российскую культуру
-  description: No description available.
-  url: https://www.ng.ru/news/851843.html
-  date: '2026-11-28'
-  source: ng.ru
 - title: Taiwan opposition keeps Taipei mayor role in elections
   description: No description available.
   url: https://www.merimbulanewsweekly.com.au/story/9399903/taiwan-opposition-keeps-taipei-mayor-role-in-elections/
   date: '2026-11-28'
   source: merimbulanewsweekly.com.au
-- title: Конкурс AI Challenge 2026 объединил еще больше молодых ИИ - талантов со всего
-    мира
-  description: No description available.
-  url: https://www.ng.ru/news/851842.html
-  date: '2026-11-28'
-  source: ng.ru
 - title: APSU Science on Tap Explores What Roadside Cameras Know About Cars - Clarksville
     Online - Clarksville News , Sports , Events and Information
   description: No description available.
   url: https://www.clarksvilleonline.com/2026/11/28/apsu-science-on-tap-explores-what-roadside-cameras-know-about-cars/
   date: '2026-11-28'
   source: clarksvilleonline.com
-- title: Новый оптоэлектронный тензорный процессор Сбера выполняет триллион операций
-    в секунду
-  description: No description available.
-  url: https://www.ng.ru/news/851841.html
-  date: '2026-11-28'
-  source: ng.ru
 - title: Taiwan opposition keeps Taipei mayor role in elections
   description: No description available.
   url: https://www.westernadvocate.com.au/story/9399903/taiwan-opposition-keeps-taipei-mayor-role-in-elections/
   date: '2026-11-28'
   source: westernadvocate.com.au
-- title: 노란 은행잎 비처럼 쏟아지는  만추  의 아다지오 [. txt ]
-  description: No description available.
-  url: https://www.hani.co.kr/arti/culture/book/1289548.html
-  date: '2026-11-28'
-  source: hani.co.kr
-- title: ＜主張＞ネットいじめ 深刻化防止へ早期発見を 社説
-  description: No description available.
-  url: https://www.sankei.com/article/20261129-VGJT7UQ335P5BK3DU6JKHZT4LM/
-  date: '2026-11-28'
-  source: sankei.com
 - title: Crucial high - tech funding boost for cancer researchers
   description: No description available.
   url: https://www.juneesoutherncross.com.au/story/9399935/crucial-high-tech-funding-boost-for-cancer-researchers/
@@ -869,76 +254,16 @@ news_items:
   url: https://tradearabia.com:443/News/490441/Redington-to-highlight-an-AI-powered-future-at-GITEX-Global
   date: '2026-11-28'
   source: tradearabia.com
-- title: La  máscara cómica  de Aristótelesy la inapelable sentencia de las urnas
-  description: No description available.
-  url: https://www.elmundo.es/opinion/columnistas/2026/11/28/6b0af910e4d4d8c4258b4597.html
-  date: '2026-11-28'
-  source: elmundo.es
 - title: UK biggest - spending government department confirms it was hit by a cyberattack
   description: No description available.
   url: https://www.therecord.com/business/uk-s-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/article_813f21a9-e9e2-5c0b-8e5d-2ae09d64272e.html
   date: '2026-11-28'
   source: therecord.com
-- title: 'Menos sexo y más porno : que revela el último informe nacional sobre la
-    sexualidad de los británicos'
-  description: No description available.
-  url: https://www.elmostrador.cl/braga/2026/11/28/menos-sexo-y-mas-porno-que-revela-el-ultimo-informe-nacional-sobre-la-sexualidad-de-los-britanicos/
-  date: '2026-11-28'
-  source: elmostrador.cl
-- title: Estudiantes chilenos crean un sensor de CO₂ y un nebulizador portátil como
-    aprendizaje digital
-  description: No description available.
-  url: https://www.elmostrador.cl/agenda-pais/agenda-innovacion/2026/11/28/estudiantes-chilenos-crean-un-sensor-de-co2-y-un-nebulizador-portatil-como-aprendizaje-digital/
-  date: '2026-11-28'
-  source: elmostrador.cl
-- title: 'NASSCOM : సంప్రదాయ ఐటీ కార్యకలాపాలు తగ్గుతాయ్‌'
-  description: No description available.
-  url: https://www.eenadu.net/telugu-news/business/traditional-it-operations-will-decline/0199/126217118
-  date: '2026-11-28'
-  source: eenadu.net
 - title: Israel built the Iron Dome - now , it needs to build its own AI
   description: No description available.
   url: http://www.jpost.com/opinion/article-916185
   date: '2026-11-28'
   source: jpost.com
-- title: Dalla ricerca alla pratica clinica , esperti a confronto sul futuro del microbiota
-    - il Fatto Nisseno - Caltanissetta notizie , cronaca , attualità
-  description: No description available.
-  url: https://www.ilfattonisseno.it/2026/11/dalla-ricerca-alla-pratica-clinica-esperti-a-confronto-sul-futuro-del-microbiota/
-  date: '2026-11-28'
-  source: ilfattonisseno.it
-- title: Digital Mena to help shape regional digital economy policy
-  description: No description available.
-  url: https://tradearabia.com:443/News/490449/Digital-Mena-to-help-shape-regional-digital-economy-policy/IND
-  date: '2026-11-28'
-  source: tradearabia.com
-- title: 'Gen Z und KI : 47 % würden alle Weihnachtsgeschenke der KI überlassen'
-  description: No description available.
-  url: https://www.20min.ch/story/gen-z-im-weihnachtsstress-jeder-zweite-moechte-paeckli-fuer-die-liebsten-von-ki-kaufen-lassen-103674785
-  date: '2026-11-28'
-  source: 20min.ch
-- title: '​Commerce extérieur : Après un bond en 2026 , le commerce de biens de lAfrique
-    marque le pas en 2027'
-  description: No description available.
-  url: https://www.pressafrik.com/%E2%80%8BCommerce-exterieur-Apres-un-bond-en-2026-le-commerce-de-biens-de-l-Afrique-marque-le-pas-en-2027_a315233.html
-  date: '2026-11-28'
-  source: pressafrik.com
-- title: Co è l  arma laser Blysk con cui l  Ucraina ha abbattuto per la prima volta
-    un drone russo
-  description: No description available.
-  url: https://www.zazoom.it/2026-11-28/cose-larma-laser-blysk-con-cui-lucraina-ha-abbattuto-per-la-prima-volta-un-drone-russo-come-funziona/19989598/
-  date: '2026-11-28'
-  source: zazoom.it
-- title: AIの活用は 「 女性にとってチャンス 」… 國本知里さんに聞くジェンダー格差解消への道 ： 東京新聞デジタル
-  description: No description available.
-  url: https://www.tokyo-np.co.jp:443/article/531386
-  date: '2026-11-28'
-  source: tokyo-np.co.jp
-- title: ChatGPT , Android telefonlarda arama yapıp mesaj gönderebilecek
-  description: No description available.
-  url: https://www.donanimhaber.com/chatgpt-android-telefonlarda-arama-yapip-mesaj-gonderebilecek--213493
-  date: '2026-11-28'
-  source: donanimhaber.com
 - title: UK government department confirms it was hit by cyberattack
   description: No description available.
   url: https://www.wsbradio.com/news/business/uks-biggest-spending/JUAE3QE7ZU4XFEBOLR45E2B7BQ/
@@ -950,27 +275,11 @@ news_items:
   url: https://www.novinite.com/view_news.php?id=241810
   date: '2026-11-28'
   source: novinite.com
-- title: Kısadan Hisse Kısa Film Festivalinde  Pirlerin Düğünü  en iyi belgesel seçildi
-  description: No description available.
-  url: https://www.haberler.com/guncel/kisa-dan-hisse-kisa-film-festivali-nde-pirlerin-20472512-haberi/
-  date: '2026-11-28'
-  source: haberler.com
 - title: Inside the coalition that powered Democrat midterm victory
   description: No description available.
   url: https://www.wtxl.com/politics/inside-the-coalition-that-powered-democrats-midterm-victory
   date: '2026-11-28'
   source: wtxl.com
-- title: Robot dopiero po 150 operacjach rocznie . Nie każda inwestycja szpitala ma
-    sens
-  description: No description available.
-  url: https://www.rynekzdrowia.pl/Inwestycje/Robot-dopiero-po-150-operacjach-rocznie-Nie-kazda-inwestycja-szpitala-ma-sens,291564,3.html
-  date: '2026-11-28'
-  source: rynekzdrowia.pl
-- title: El Pentágono da detalles sobre el hackeo a la Fuerza Aérea
-  description: No description available.
-  url: https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/fuerza-aerea-pentagono-hackeo-ciberataque-rcna611708
-  date: '2026-11-28'
-  source: telemundo.com
 - title: Air Force computing platform breach didnt impact any mission critical or
     classified systems
   description: No description available.
@@ -983,134 +292,27 @@ news_items:
   url: https://leadership.ng/inecs-failure-to-enlighten-public-responsible-for-poor-mock-exercise-turnout-sabo/
   date: '2026-11-28'
   source: leadership.ng
-- title: Η Anthropic απορρίπτει τις καταγγελίες ότι το Claude σαμποτάρει εργασίες
-    χρηστών
-  description: No description available.
-  url: https://www.sbctv.gr/2026/11/%CE%B7-anthropic-%CE%B1%CF%80%CE%BF%CF%81%CF%81%CE%B9%CF%80%CF%84%CE%B5%CE%B9-%CF%84%CE%B9%CF%82-%CE%BA%CE%B1%CF%84%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%B9%CE%B5%CF%82-%CE%BF%CF%84%CE%B9/
-  date: '2026-11-28'
-  source: sbctv.gr
-- title: Δεκάδες δικαστικές υποθέσεις με ανακριβές υλικό παραγόμενο από AI στη Βρετανία
-  description: No description available.
-  url: https://www.inewsgr.com/500/dekades-dikastikes-ypotheseis-me-anakrives-yliko-paragomeno-apo-AI-sti-vretania.htm
-  date: '2026-11-28'
-  source: inewsgr.com
 - title: 18 Young Professionals Graduate As ESG Forum Pushes AI Skills , Inclusion
   description: No description available.
   url: https://leadership.ng/18-young-professionals-graduate-as-esg-forum-pushes-ai-skills-inclusion/
   date: '2026-11-28'
   source: leadership.ng
-- title: Ukrayna , Rus jet motorlu İHA ını ilk kez lazer silahıyla düşürdü
-  description: No description available.
-  url: https://www.donanimhaber.com/ukrayna-rus-jet-motorlu-iha-sini-ilk-kez-lazer-silahiyla-dusurdu--213509
-  date: '2026-11-28'
-  source: donanimhaber.com
-- title: 'Nvidia : Τα απαγορευμένα τσιπ βρέθηκαν στη Σαγκάη - Η Άλις Χουάνγκ και το
-    θρίλερ κατασκοπείας'
-  description: No description available.
-  url: https://www.newsbomb.gr/kosmos/story/1779688/nvidia-ta-apagorevmena-tsip-vrethikan-sti-sagkai-i-alis-xouangk-kai-to-thriler-kataskopeias
-  date: '2026-11-28'
-  source: newsbomb.gr
-- title: 'Θρίλερ με τσιπ της Nvidia : Έρευνα για τη διακίνηση προηγμένων επεξεργαστών
-    στην Κίνα'
-  description: No description available.
-  url: https://www.madata.gr/epikairotita/world/997977-thriler-me-tsip-tis-nvidia-ereyna-gia-ti-diakinisi-proigmenon-epexergaston-stin-kina.html
-  date: '2026-11-28'
-  source: madata.gr
 - title: Hackers infiltrated the Air Force cloud computing system
   description: No description available.
   url: https://www.wsbradio.com/news/politics/hackers-got-into-air/PKI2SVNZJYYFRDOW3JVRR7OQDU/
   date: '2026-11-28'
   source: wsbradio.com
-- title: 'Qué lugar tiene la IA en la literatura : la opinión de editores argentinos
-    - Almomento | Noticias , información nacional e internacional'
-  description: No description available.
-  url: https://almomento.mx/que-lugar-tiene-la-ia-en-la-literatura-la-opinion-de-editores-argentinos/
-  date: '2026-11-28'
-  source: almomento.mx
-- title: Северна Кореја претстави сопствен ChatGPT , но политичките прашања се забранети
-  description: No description available.
-  url: https://makfax.com.mk/svet/severna-koreja-pretstavi-sopstven-chatgpt-no-politichkite-prashanja-se-zabraneti/
-  date: '2026-11-28'
-  source: makfax.com.mk
-- title: YouTube , yeni tasarımıyla ana sayfada beğeni dönemini başlatıyor
-  description: No description available.
-  url: https://www.donanimhaber.com/youtube-yeni-tasarimiyla-ana-sayfada-begeni-donemini-baslatiyor--213521
-  date: '2026-11-28'
-  source: donanimhaber.com
-- title: Tesla FSD v15  in en büyük özelliği Avrupada yasaklanabilir
-  description: No description available.
-  url: https://www.donanimhaber.com/tesla-fsd-v15-in-en-buyuk-ozelligi-avrupa-da-yasaklanabilir--213522
-  date: '2026-11-28'
-  source: donanimhaber.com
-- title: یک میلیون ماهواره در مدار زمین ؛ طرح تازه اسپیس‌ایکس چیست و چه پیامدهایی
-    دارد ؟
-  description: No description available.
-  url: https://www.radiofarda.com/a/spacex-starmind-million-satellites-environment-night-sky/33907611.html
-  date: '2026-11-28'
-  source: radiofarda.com
-- title: 'Finanza , Giorgetti inaugura lanno accademico :  I dati sono la ricchezza
-    strategica da difendere'
-  description: No description available.
-  url: https://www.lastampa.it/economia/2026/11/28/news/accademia_finanza_bergamo_giorgetti_lectio_magistralis-15812750/
-  date: '2026-11-28'
-  source: lastampa.it
-- title: 'Elena Esposito :  LIA è una tecnologia della comunicazione , più che una
-    forma di pensiero'
-  description: No description available.
-  url: https://www.repubblica.it/tecnologia/2026/11/28/news/elena_esposito_l_ia_e_una_tecnologia_della_comunicazione_piu_che_una_forma_di_pensiero-425752060/
-  date: '2026-11-27'
-  source: repubblica.it
 - title: Florida man who used AI to impersonate popular online streamer to steal $260K
     sentenced to prison
   description: No description available.
   url: https://www.fox13news.com/news/florida-man-who-used-ai-impersonate-popular-online-streamer-steal-260k-sentenced-prison
   date: '2026-11-27'
   source: fox13news.com
-- title: Melhores condies de trabalho para os artistas e os trabalhadores da cultura
-  description: No description available.
-  url: https://sapo.pt/artigo/melhores-condicoes-de-trabalho-para-os-artistas-e-os-trabalhadores-da-cultura-atualidade-6b0a07f451c078463f6d4f77
-  date: '2026-11-27'
-  source: sapo.pt
-- title: Open Fiber , allANCI di Verona la fibra come strumento di sviluppo per i
-    territori
-  description: No description available.
-  url: https://www.reggio2000.it/2026/11/27/open-fiber-allanci-di-verona-la-fibra-come-strumento-di-sviluppo-per-i-territori/
-  date: '2026-11-27'
-  source: reggio2000.it
 - title: Arab News | OpenAI countersues Apple in row over trade secrets , suppliers
   description: No description available.
   url: https://www.arabnews.com/world/openai-countersues-apple-in-row-over-trade-secrets-suppliers-3014328
   date: '2026-11-27'
   source: arabnews.com
-- title: 'Polen wil sneller Russische drones en raketten kunnen neerhalen :  We kunnen
-    niet wachten'
-  description: No description available.
-  url: https://nos.nl/artikel/2641325-polen-wil-sneller-russische-drones-en-raketten-kunnen-neerhalen-we-kunnen-niet-wachten
-  date: '2026-11-27'
-  source: nos.nl
-- title: 'Diktatorët e inteligjencës artificiale , Der Spiegel : Musk , Altman dhe
-    miliarderët e teknologjisë synojnë ndikim që u takon qeverive – 24 ore'
-  description: No description available.
-  url: https://24-ore.com/diktatoret-e-inteligjences-artificiale-der-spiegel-musk-altman-dhe-miliarderet-e-teknologjise-synojne-ndikim-qe-u-takon-qeverive/
-  date: '2026-11-27'
-  source: 24-ore.com
-- title: OpenAI подала встречный иск против Apple
-  description: No description available.
-  url: https://korrespondent.net/business/companies/4932723-OpenAI-podala-vstrechnyi-ysk-protyv-Apple
-  date: '2026-11-27'
-  source: korrespondent.net
-- title: Ibovespa anda de lado , mas tem melhor semana desde o 1º turno ; dólar recua
-    4 %
-  description: No description available.
-  url: https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/
-  date: '2026-11-27'
-  source: infomoney.com.br
-- title: ఏఐతో ఐదేళ్లలో 2 . 4 కోట్ల ఉద్యోగాలకు ఎసరు ! | AI May Eliminate 24 Million
-    Jobs Worldwide in Five Years Warns JPMorgan
-  description: No description available.
-  url: https://www.andhrajyothy.com/2026/national/ai-may-eliminate-24-million-jobs-worldwide-in-five-years-warns-jpmorgan-1580465.html
-  date: '2026-11-27'
-  source: andhrajyothy.com
 - title: Roughly $1 trillion in holiday shopping returns impacts shoppers , Tampa
     Bay supply chain
   description: No description available.
@@ -1135,55 +337,18 @@ news_items:
   url: https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/
   date: '2026-11-27'
   source: abc7.com
-- title: Musk , via libera united states a un milione di data center in orbita
-  description: No description available.
-  url: https://www.lastampa.it/economia/2026/11/27/news/musk_e_l_invasione_dei_satelliti_ok_degli_usa_a_un_milione_di_datacenter_in_orbita-15810803/
-  date: '2026-11-27'
-  source: lastampa.it
-- title: روسیه اولین کشور جهان که رباتیک ، باله و نمایش یخی را با هم ترکیب کرد
-  description: No description available.
-  url: https://spnfa.ir/20261127/32442551.html
-  date: '2026-11-27'
-  source: spnfa.ir
 - title: I let Siri listen to my conversations for weeks . Here what it got right
     and very wrong | <span class=  tnt - section - tag no - link  >News< / span>
   description: No description available.
   url: https://www.wpsdlocal6.com/news/i-let-siri-listen-to-my-conversations-for-weeks-here-s-what-it-got-right/article_ccfdbbe7-d3b6-463a-b70f-5fdbe151159c.html
   date: '2026-11-27'
   source: wpsdlocal6.com
-- title: 'CAPACITAO : Instituto Energisa e IBM oferecem cursos gratuitos de tecnologia'
-  description: No description available.
-  url: https://www.rondoniaovivo.com/noticia/geral/2026/11/27/capacitacao-instituto-energisa-e-ibm-oferecem-cursos-gratuitos-de-tecnologia.html
-  date: '2026-11-27'
-  source: rondoniaovivo.com
-- title: Ministerio de la Presidencia
-  description: No description available.
-  url: https://presidencia.gob.bo/index.php/nota_prensa/bolivia-da-pasos-firmes-en-su-lucha-contra-la-corrupcion-a-traves-de-politicas-que-fortalecen-la-transparencia/
-  date: '2026-11-27'
-  source: presidencia.gob.bo
 - title: As Google threatens to cut school search access , LAUSD blocks AI features
     – San Bernardino Sun
   description: No description available.
   url: https://www.sbsun.com/2026/11/27/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features/
   date: '2026-11-27'
   source: sbsun.com
-- title: Après un an à la barre de Saint - Georges , Manon Bougie fait le point
-  description: No description available.
-  url: https://www.enbeauce.com/actualites/municipal/678562/apres-un-an-a-la-barre-de-saint-georges-manon-bougie-fait-le-point
-  date: '2026-11-27'
-  source: enbeauce.com
-- title: OpenAI , criadora do ChatGPT , acusa Apple de roubo de segredos e de pressionar
-    seus fornecedores
-  description: No description available.
-  url: https://jornaldebrasilia.com.br/noticias/mundo/openai-criadora-do-chatgpt-acusa-apple-de-roubo-de-segredos-e-de-pressionar-seus-fornecedores/
-  date: '2026-11-27'
-  source: jornaldebrasilia.com.br
-- title: El costo de la tecnología sigue subiendo y las empresas debe | DIARIO DEL
-    SUR
-  description: No description available.
-  url: http://diariodelsur.com.co/noticias/el-costo-de-la-tecnologia-sigue-subiendo-y-las-empresas-deben-replantear-como-invierten
-  date: '2026-11-27'
-  source: diariodelsur.com.co
 - title: 'Qualikeeper wins US$75 , 000 Qualcomm for Good Social Impact Fund grant
     – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949'
   description: No description available.
@@ -1212,47 +377,11 @@ news_items:
   url: https://www.pressenza.com/2026/11/the-world-knows-nuclear-weapons-are-dangerous-now-what/
   date: '2026-11-27'
   source: pressenza.com
-- title: AI주 급락에도 투자처 넓히는 운용사들반도체 넘어 로봇 · 인프라로
-  description: No description available.
-  url: https://newsway.co.kr/news/view?ud=2026112714044646672
-  date: '2026-11-27'
-  source: newsway.co.kr
-- title: 'Médias : La sénégalaise Adjoua Rokhya Agnili Bassène élue présidente du
-    Réseau africain des jeunes journalistes ( RAJJ )'
-  description: No description available.
-  url: https://www.dakaractu.com/Medias-La-senegalaise-Adjoua-Rokhya-Agnili-Bassene-elue-presidente-du-Reseau-africain-des-jeunes-journalistes-RAJJ_a278655.html
-  date: '2026-11-27'
-  source: dakaractu.com
-- title: 소비자는 편한데 , 기업은 난색  AI 에이전트  에 빗장거는 이유
-  description: No description available.
-  url: https://newsway.co.kr/news/view?ud=2026112710375210626
-  date: '2026-11-27'
-  source: newsway.co.kr
-- title: Esperti di Cina e Italia riuniti a Xìan per discutere di cooperazione giuridica
-  description: No description available.
-  url: https://www.reggio2000.it/2026/11/27/esperti-di-cina-e-italia-riuniti-a-xian-per-discutere-di-cooperazione-giuridica/
-  date: '2026-11-27'
-  source: reggio2000.it
 - title: Hill named to global AI Advisory Board
   description: No description available.
   url: https://nationnews.com/2026/11/26/hill-named-to-global-ai-advisory-board/
   date: '2026-11-27'
   source: nationnews.com
-- title: '[ 속보 ] 한은 , 올해 성장률 3 . 3→3 . 9 % 상향 … 내년 4 . 1 % 전망'
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261126000333
-  date: '2026-11-26'
-  source: newspim.com
-- title: 매일유업 셀렉스 , 당 낮추고 영양 채운 프로틴바 3종
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261126000369
-  date: '2026-11-26'
-  source: newspim.com
-- title: '[ 특징주 ] 우주 데이터센터 · 재생에너지 확대 기대에 태양광株  강세'
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261126000356
-  date: '2026-11-26'
-  source: newspim.com
 - title: 'Caribbean Beauties Rule Miss Universe 2026 : Puerto Rico Takes Crown , Dominican
     Republic Is First Runner - Up - Grenada Chronicle – Daily Grenada And Caribbean
     News'
@@ -1260,70 +389,12 @@ news_items:
   url: https://grenadachronicle.com/caribbean-beauties-rule-miss-universe-2026-puerto-rico-takes-crown-dominican-republic-is-first-runner-up/
   date: '2026-11-26'
   source: grenadachronicle.com
-- title: AI 토큰 80 % 직접 처리한다 … 뉴타닉스 , 2000만 달러 AI 팩토리 승부수
-  description: No description available.
-  url: https://zdnet.co.kr/view/?no=20261126094649
-  date: '2026-11-26'
-  source: zdnet.co.kr
-- title: Российская газета  сотрудничает с китайскими СМИ в создании суверенной цифровой
-    экосистемы -- главный редактор _ Russian . news . cn
-  description: No description available.
-  url: http://russian.news.cn/20261126/23748ae97c394b6db475cbe2989fe82e/c.html
-  date: '2026-11-26'
-  source: russian.news.cn
-- title: '[ AI 고속도로 ] 美 반도체 수출규제 후폭풍 … 아시아 AI 데이터센터 자금 조달 비상'
-  description: No description available.
-  url: https://zdnet.co.kr/view/?no=20261126090344
-  date: '2026-11-26'
-  source: zdnet.co.kr
-- title: AI 투자 불안에 뉴욕증시 또 출렁나스닥 0 . 62 % ↓
-  description: No description available.
-  url: https://www.newsway.co.kr/news/view?ud=2026112607274321385
-  date: '2026-11-26'
-  source: newsway.co.kr
-- title: 초광역특구법 사회적 대화 … 노동시간 · 건강권 관련 노사 입장 정리
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261117001031
-  date: '2026-11-26'
-  source: newspim.com
 - title: CBS News investigation finds US - based firms with Chinese owners buying
     advanced Nvidia most advanced chips
   description: No description available.
   url: http://www.russiaherald.com/news/279454635/cbs-news-investigation-finds-us-based-firms-with-chinese-owners-buying-advanced-nvidia-most-advanced-chips
   date: '2026-11-26'
   source: russiaherald.com
-- title: Praca Sortowanie paczek – zlecenie dorywcze / 38 , 40 zl brutto / h - oferty
-    pracy Szałsza
-  description: No description available.
-  url: https://www.praca.egospodarka.pl/oferty-pracy/slaskie/sortowanie-paczek-zlecenie-dorywcze-38-40-zl-brutto-h,69854108.html
-  date: '2026-11-26'
-  source: praca.egospodarka.pl
-- title: 포스코그룹 , 산불 취약 지역 4곳에 AI · 철강 기술 지원
-  description: No description available.
-  url: https://zdnet.co.kr/view/?no=20261126085343
-  date: '2026-11-26'
-  source: zdnet.co.kr
-- title: 코스피 , 급락 딛고 1 % 대 반등 … 코스닥도 2 % 상승
-  description: No description available.
-  url: http://www.newstomato.com/ReadNews.aspx?no=1321916
-  date: '2026-11-26'
-  source: newstomato.com
-- title: حساس قومی ڈیٹا کے تحفظ کیلئے ڈیجیٹل خودمختاری ، سول عسکری قیادت کا بڑا اقدام
-    ، ملک کو اربوں ڈالر فائدہ پہنچنے کی توقع
-  description: No description available.
-  url: https://jang.com.pk/news/1636722
-  date: '2026-11-26'
-  source: jang.com.pk
-- title: 'Beige Book : US - Wirtschaft wächst moderat'
-  description: No description available.
-  url: https://www.trend.at/news/beige-book-us-wirtschaft-wachst-leicht-bis-moderat
-  date: '2026-11-26'
-  source: trend.at
-- title: 'El Zorro con anteojos de sol : por qué aparecieron en El Trece'
-  description: No description available.
-  url: https://www.pronto.com.ar/television/2026/11/25/el-zorro-con-anteojos-de-sol-por-que-aparecieron-en-el-trece-266750.html
-  date: '2026-11-26'
-  source: pronto.com.ar
 - title: Vance says Jensen Huang wont need a pardon as scrutiny of Nvidia scandal
     builds in Washington
   description: No description available.
@@ -1336,21 +407,6 @@ news_items:
   url: https://www.saultstar.com/press-releases/newsfile/justin-sun-prize-and-mathdb-award-first-prize-for-lean-formalization-of-the-poincare-conjecture/
   date: '2026-11-26'
   source: saultstar.com
-- title: 23년 전 떠난  FIFA 목소리  돌아온다 … EA , 생성형 AI로 복원
-  description: No description available.
-  url: https://zdnet.co.kr/view/?no=20261126091221
-  date: '2026-11-26'
-  source: zdnet.co.kr
-- title: 솔라나 , 日 금융권과 스테이블코인 동맹 … 결제 · 송금 사업 추진
-  description: No description available.
-  url: https://zdnet.co.kr/view/?no=20261126095342
-  date: '2026-11-26'
-  source: zdnet.co.kr
-- title: PS5 또 가격 인상 ?… 미국 , 추가 관세 추진에 게임 콘솔 가격 재인상 우려
-  description: No description available.
-  url: https://zdnet.co.kr/view/?no=20261126090208
-  date: '2026-11-26'
-  source: zdnet.co.kr
 - title: Broadcom Stock Hasnt Traded This Low Since July 2025 . I Think It a Buy .
   description: No description available.
   url: https://www.fool.com/investing/2026/11/25/broadcom-stock-hasn-t-traded-this-low-since-july-2025-i-think-it-s-a-buy/?source=iedfolrf0000001
@@ -1367,31 +423,11 @@ news_items:
   url: https://www.fool.com/coverage/moneyball/2026/11/25/jfrog-s-2027-outlook-strong-enterprise-adoption-signals-a-widening-moat/?source=iedfolrf0000001
   date: '2026-11-26'
   source: fool.com
-- title: AI技術でベンチャー立ち上げも 起業家精神育てる都立産技高専 [ 東京都 ] [ AIの時代 ]： 朝日新聞
-  description: No description available.
-  url: https://www.asahi.com/articles/ASVCT240WVCTOXIE044M.html
-  date: '2026-11-26'
-  source: asahi.com
-- title: 'Fed Beige Book : US - Wirtschaft wächst leicht , Inflation bleibt'
-  description: No description available.
-  url: https://www.fuw.ch/fed-beige-book-us-wirtschaft-waechst-leicht-inflation-bleibt-540952790154
-  date: '2026-11-26'
-  source: fuw.ch
-- title: '[ IB토마토 ] 네이버 , AI 투자에 FCF 마이너스 … 주주환원  반토막  위기'
-  description: No description available.
-  url: http://www.newstomato.com/ReadNews.aspx?no=1321714
-  date: '2026-11-26'
-  source: newstomato.com
 - title: For CT Dems , avoiding shutdown not the only priority in lame duck
   description: No description available.
   url: https://ctmirror.org/2026/11/25/for-ct-dems-avoiding-shutdown-not-the-only-priority-in-lame-duck/
   date: '2026-11-26'
   source: ctmirror.org
-- title: 이광재 텔레칩스 전무  피지컬 AI 주류는 50톱스 전성비
-  description: No description available.
-  url: https://zdnet.co.kr/view/?no=20261125123837
-  date: '2026-11-26'
-  source: zdnet.co.kr
 - title: GAO warns gaps in cybersecurity checks raise risk of disruptions
   description: No description available.
   url: https://komonews.com/news/nation-world/gao-warns-gaps-in-cybersecurity-checks-raise-risk-of-disruptions-as-attacks-accelerate-online
@@ -1414,12 +450,6 @@ news_items:
   url: https://theconservativetreehouse.com/blog/2026/11/25/nyt-congress-demands-to-see-the-rubio-memo-on-nvidia/
   date: '2026-11-26'
   source: theconservativetreehouse.com
-- title: Casi 183 millones de estadounidenses planean hacer compras durante el festivo
-    de Acción de Gracias
-  description: No description available.
-  url: https://www.globovision.com/internacional/65187/casi-183-millones-de-estadounidenses-planean-hacer-compras-durante-el-festivo-de-accion-de-gracias
-  date: '2026-11-26'
-  source: globovision.com
 - title: Small business margins shrink as cost pressures mount
   description: No description available.
   url: https://www.irrigator.com.au/story/9398670/small-business-margins-shrink-as-cost-pressures-mount/
@@ -1431,33 +461,12 @@ news_items:
   url: http://www.laosnews.net/news/279454635/cbs-news-investigation-finds-us-based-firms-with-chinese-owners-buying-advanced-nvidia-most-advanced-chips
   date: '2026-11-26'
   source: laosnews.net
-- title: 'Do Homem - Aranha à realidade : prancha voadora elétrica'
-  description: No description available.
-  url: https://sapo.pt/artigo/do-homem-aranha-a-realidade-prancha-voadora-eletrica-6b07791051c078463f40476d
-  date: '2026-11-26'
-  source: sapo.pt
-- title: AI · 반도체주 폭락에도 美 투자 열기 여전 … 증시 조기 반등 가능
-  description: No description available.
-  url: https://biz.chosun.com/stock/stock_general/2026/11/26/DEQATDR2ZBE4LIN64BMWRH4BKQ/
-  date: '2026-11-26'
-  source: biz.chosun.com
-- title: Tidal retirará 29 millones de canciones generadas íntegramente con IA
-  description: No description available.
-  url: https://wwwhatsnew.com/2026/11/26/tidal-retira-29-millones-canciones-generadas-ia/
-  date: '2026-11-26'
-  source: wwwhatsnew.com
 - title: Trump heads to Arizona next week for a high - stakes expansion of TSMC computer
     chip factories
   description: No description available.
   url: https://www.dailypress.com/2026/11/25/trump-tsmc/
   date: '2026-11-26'
   source: dailypress.com
-- title: 'La IA como nuevo consultorio : la mitad de las personas ya la utiliza para
-    resolver dudas de salud'
-  description: No description available.
-  url: https://www.latercera.com/nacional/noticia/la-ia-como-nuevo-consultorio-la-mitad-de-las-personas-ya-la-utiliza-para-resolver-dudas-de-salud/
-  date: '2026-11-26'
-  source: latercera.com
 - title: 'GitHub Actions CI / CD for Beginners : Hands - On Pipelines'
   description: No description available.
   url: https://www.chilecomparte.cl/foros/topic/5407711-github-actions-cicd-for-beginners-hands-on-pipelines/
@@ -1469,40 +478,6 @@ news_items:
   url: https://cbs2iowa.com/news/nation-world/common-sense-media-warns-parents-against-ai-toys-for-young-kids-this-holiday-season
   date: '2026-11-26'
   source: cbs2iowa.com
-- title: 코스피 , 급락 딛고 4700선 회복 … 증안펀드 대책 주목
-  description: No description available.
-  url: https://biz.chosun.com/stock/stock_general/2026/11/26/5SNP4CHRABDYNB7RTUUHYV7JYA/
-  date: '2026-11-26'
-  source: biz.chosun.com
-- title: Pasé décadas como agente del FBI y este es el caso que no pude dejar atrás
-  description: No description available.
-  url: https://www.bbc.com/mundo/articles/c6174wy0l54eo
-  date: '2026-11-26'
-  source: bbc.com
-- title: Amazon invierte en IA para que clientes mexicanos compren más seguido en
-    línea – Periódico Zócalo
-  description: No description available.
-  url: https://www.zocalo.com.mx/amazon-invierte-en-ia-para-que-clientes-mexicanos-compren-mas-seguido-en-linea/
-  date: '2026-11-26'
-  source: zocalo.com.mx
-- title: Inflația de bază din SUA a atins cel mai ridicat nivel din ultimii trei ani
-    . Fed ar putea majora din nou dobânzile
-  description: No description available.
-  url: https://www.forbes.ro/inflatia-de-baza-din-sua-a-atins-cel-mai-ridicat-nivel-din-ultimii-trei-ani-fed-ar-putea-majora-din-nou-dobanzile-533806
-  date: '2026-11-26'
-  source: forbes.ro
-- title: Não acho que possamos mais coexistir com bilionário , diz escritora Naomi
-    Klein
-  description: No description available.
-  url: https://www.correiobraziliense.com.br/mundo/2026/11/7544385-nao-acho-que-possamos-mais-coexistir-com-bilionarios-diz-escritora-naomi-klein.html
-  date: '2026-11-26'
-  source: correiobraziliense.com.br
-- title: 'Accidente en El Cairo : al menos 31 muertos tras incendio en autopista de
-    Egipto'
-  description: No description available.
-  url: https://www.pulzo.com/mundo/accidente-en-el-cairo-al-menos-31-muertos-tras-incendio-en-autopista-de-egipto-PP5364669A
-  date: '2026-11-26'
-  source: pulzo.com
 - title: US economy roars ahead in third quarter
   description: No description available.
   url: https://www.canberratimes.com.au/story/9398546/us-economy-roars-ahead-in-third-quarter/
@@ -1519,22 +494,11 @@ news_items:
   url: https://www.dailypress.com/2026/11/25/spacex-fcc-data-centers/
   date: '2026-11-26'
   source: dailypress.com
-- title: La respuesta de Jennifer Barreto en el Miss Universo 2026
-  description: No description available.
-  url: https://www.elheraldo.hn/entretenimiento/respuesta-jennifer-barreto-miss-puerto-rico-ronda-preguntas-miss-universo-2026-OD32756293
-  date: '2026-11-26'
-  source: elheraldo.hn
 - title: Trump Accused of Focusing on  Self - Enrichment  Amid Nvidia Scandal
   description: No description available.
   url: https://radaronline.com/p/the-view-accuse-trump-stock-market-self-enrichments-jensen-huang-nvidia/
   date: '2026-11-26'
   source: radaronline.com
-- title: 'Tráfico ilegal de fauna silvestre en Bogotá : incautados 25 canarios y detenidos
-    cuatro implicados'
-  description: No description available.
-  url: https://www.pulzo.com/nacion/bogota/trafico-ilegal-de-fauna-silvestre-en-bogota-incautados-25-canarios-y-detenidos-cuatro-implicados-PP5364676A
-  date: '2026-11-26'
-  source: pulzo.com
 - title: Looking for holiday deals ? Adobe forecasts peak discounts on electronics
     , toys and more
   description: No description available.
@@ -1552,22 +516,6 @@ news_items:
   url: http://www.stardem.com/ap/nation/fcc-says-spacex-can-deploy-1-million-satellites-for-data-centers-in-space-scientists-are/article_68aa4cab-da06-5c7a-925a-2087bdaefaff.html
   date: '2026-11-26'
   source: stardem.com
-- title: China lidera desarrollo de 78 normas internacionales sobre Inteligencia Artificial
-    – Periódico Zócalo
-  description: No description available.
-  url: https://www.zocalo.com.mx/china-lidera-desarrollo-de-78-normas-internacionales-sobre-inteligencia-artificial/
-  date: '2026-11-26'
-  source: zocalo.com.mx
-- title: '[ 특징주 ] 스페이스X , 우주 AI 데이터센터 발사 승인에 … 관련주 급등'
-  description: No description available.
-  url: https://biz.chosun.com/stock/stock_general/2026/11/26/57SVCSEHPRBL5EYFRQKIPCNJ4A/
-  date: '2026-11-26'
-  source: biz.chosun.com
-- title: 'Pax Silica : Malaysia delicate balancing act'
-  description: No description available.
-  url: https://www.thestar.com.my/business/insight/2026/11/26/pax-silica-malaysias-delicate-balancing-act
-  date: '2026-11-26'
-  source: thestar.com.my
 - title: Trump heads to Arizona next week for a high - stakes expansion of TSMC computer
     chip factories
   description: No description available.
@@ -1579,33 +527,6 @@ news_items:
   url: https://www.shtfplan.com/headline-news/dont-buy-the-dip-yet
   date: '2026-11-26'
   source: shtfplan.com
-- title: 'Compara los programas electorales del 29N : qué propone cada partido , tema
-    a tema'
-  description: No description available.
-  url: https://www.diariosur.es/elecciones/generales/compara-programas-electorales-29n-propone-partido-tema-20261126000514-ntrc.html
-  date: '2026-11-26'
-  source: diariosur.es
-- title: Oxygen Advisors & HelloCFO merge in Australasian push
-  description: No description available.
-  url: https://itbrief.co.nz/story/oxygen-advisors-hellocfo-merge-in-australasian-push
-  date: '2026-11-26'
-  source: itbrief.co.nz
-- title: 한컴위드 , IT 자산 통합 보안관리 플랫폼  한컴 엑사임스  출시
-  description: No description available.
-  url: https://biz.chosun.com/it-science/ict/2026/11/26/HLYZS6VG5FBOLNP5CPC7YXNYEY/
-  date: '2026-11-26'
-  source: biz.chosun.com
-- title: شرطة دبي توظف الذكاء الاصطناعي لإنتاج محاكاة ثلاثية الأبعاد للحوادث المرورية
-  description: No description available.
-  url: https://www.emaratalyoum.com/local-section/accidents/W7G2224HCBMW7LGXUDWN2TDJB4/
-  date: '2026-11-26'
-  source: emaratalyoum.com
-- title: 'Metro de Bogotá : Exploradores Metro enseña seguridad vial y movilidad sostenible
-    a niños'
-  description: No description available.
-  url: https://www.pulzo.com/nacion/bogota/metro-de-bogota-exploradores-metro-ensena-seguridad-vial-y-movilidad-sostenible-a-ninos-PP5364653A
-  date: '2026-11-26'
-  source: pulzo.com
 - title: US approves SpaceX plan to send a million data satellites to space
   description: No description available.
   url: https://www.bbc.co.uk/news/articles/cwp836l8n1jgo
@@ -1616,71 +537,23 @@ news_items:
   url: http://www.dailyrecordnews.com/business/microsoft-explains-tech-failures-that-triggered-global-outage/article_22d9fb73-f5b2-4a06-b081-f461da56a682.html
   date: '2026-11-26'
   source: dailyrecordnews.com
-- title: Presupuesto para armar una cena navideña colombiana este 2026
-  description: No description available.
-  url: https://www.colombia.com/gastronomia/noticias/presupuesto-para-armar-una-cena-navidena-colombiana-este-2026-614193
-  date: '2026-11-26'
-  source: colombia.com
 - title: Dow Jones rises 124 points , as Nasdaq sheds 148
   description: No description available.
   url: http://www.utahindependent.com/news/279454444/dow-jones-rises-124-points-as-nasdaq-sheds-148
   date: '2026-11-26'
   source: utahindependent.com
-- title: Η Wall Street παραμένει αβέβαιη - Ο Dow Jones κινείται ανοδικά
-  description: No description available.
-  url: https://sofokleous10.gr/2026/11/26/%CE%B7-wall-street-%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CE%AD%CE%BD%CE%B5%CE%B9-%CE%B1%CE%B2%CE%AD%CE%B2%CE%B1%CE%B9%CE%B7-%CE%BF-dow-jones-%CE%BA%CE%B9%CE%BD%CE%B5%CE%AF%CF%84%CE%B1%CE%B9-%CE%B1%CE%BD/
-  date: '2026-11-26'
-  source: sofokleous10.gr
 - title: Justin Sun Prize and MathDB Award First Prize for Lean Formalization of the
     Poincaré Conjecture
   description: No description available.
   url: https://www.finanznachrichten.de/nachrichten-2026-11/70231698-justin-sun-prize-and-mathdb-award-first-prize-for-lean-formalization-of-the-poincare-conjecture-296.htm
   date: '2026-11-26'
   source: finanznachrichten.de
-- title: HSMAI debate as novas regras do jogo comercial hoteleiro
-  description: No description available.
-  url: https://hoteliernews.com.br/hsmai-debate-as-novas-regras-do-jogo-comercial-hoteleiro/
-  date: '2026-11-26'
-  source: hoteliernews.com.br
-- title: AI 반도체 품귀  에 머스크도 진땀 … 이재용  뭘 더 해줄 수 있나 - 국제ㅣ한국일보
-  description: No description available.
-  url: https://www.hankookilbo.com/news/article/A2026112622260004083
-  date: '2026-11-26'
-  source: hankookilbo.com
 - title: 'Make Amazon Pay Day 2026 : Amazon workers and supporters to strike and protest
     in over 20 countries as union wins first North American collective agreement'
   description: No description available.
   url: https://uniglobalunion.org/news/map26/
   date: '2026-11-26'
   source: uniglobalunion.org
-- title: 'Москва и Минск договорились о совместных испытаниях технологий ИИ :: Новости
-    дня / ВЗГЛЯД'
-  description: No description available.
-  url: https://vz.ru/news/2026/11/26/1481011.html
-  date: '2026-11-26'
-  source: vz.ru
-- title: LinkedIn in Italia ha oltre 27 milioni di utenti , IA ridefinisce le professioni
-    - Notizie
-  description: No description available.
-  url: https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/26/ansa-linkedin-in-italia-ha-oltre-27-milioni-di-utenti-ia-ridefinisce-le-professioni_dab62c4b-9b18-4f00-b169-e4927c50902b.html
-  date: '2026-11-26'
-  source: ansa.it
-- title: Wie die Schweiz trotz digitaler Abhängigkeiten handlungsfähig bleiben will
-  description: No description available.
-  url: https://www.netzwoche.ch/interviews/2026-11-26/wie-die-schweiz-trotz-digitaler-abhaengigkeiten-handlungsfaehig-bleiben-will
-  date: '2026-11-26'
-  source: netzwoche.ch
-- title: Kazakistan  ın Türkiye Büyükelçisi , reformların rekabet gücünü artıracağını
-    söyledi
-  description: No description available.
-  url: https://www.haberler.com/yerel/kazakistan-in-turkiye-buyukelcisi-reformlarin-20465399-haberi/
-  date: '2026-11-26'
-  source: haberler.com
-- title: Sangen i farens bisettelse ble vendepunktet for Sara Skorgan Teigen
-  description: No description available.
-  url: https://www.tv2.no/underholdning/skydde-oppmerksomhet-etter-jahn-teigens-bisettelse-skjedde-det-noe/19463831/
-  date: '2026-11-26'
-  source: tv2.no
 - title: South Korean police seek arrest warrant for tax accountant exam top scorer
   description: No description available.
   url: https://www.koreaherald.com/article/10950986
@@ -1692,16 +565,6 @@ news_items:
   url: https://www.brantfordexpositor.ca/press-releases/newsfile/unimatrix-announces-launch-of-citadel-managed-cybersecurity-solution-for-canadian-businesses/
   date: '2026-11-26'
   source: brantfordexpositor.ca
-- title: Hyundai , arriva negli Stati Uniti la nuova Tucson - Novità e Anticipazioni
-  description: No description available.
-  url: https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/11/26/hyundai-arriva-negli-stati-uniti-la-nuova-tucson_c52e0b0f-da28-41a0-b71c-a7aa1ce10aad.html
-  date: '2026-11-26'
-  source: ansa.it
-- title: 'Reddit : СОО Джен Вонг считает , что ИИ без людей не имеет « вкуса »'
-  description: No description available.
-  url: https://ru.euronews.com/2026/11/26/the-taste-layer-of-the-internet-reddits-coo-on-why-ai-needs-humans
-  date: '2026-11-26'
-  source: ru.euronews.com
 - title: India Largest Bank Goes Live on Upgraded Pelican Platform
   description: No description available.
   url: https://www.nugget.ca/press-releases/newsfile/indias-largest-bank-goes-live-on-upgraded-pelican-platform/
@@ -1713,243 +576,52 @@ news_items:
   url: https://www.moneymarketing.co.uk/news/the-morning-briefing-consumers-favour-advisers-who-limit-ai-use-to-admin-aberdeen-confirms-magnusson-as-new-chair/
   date: '2026-11-26'
   source: moneymarketing.co.uk
-- title: Трампу байдуже , хто може постраждати . Корпорація  Автократія  виходить
-    на ринок мікрочипів – Енн Епплбом
-  description: No description available.
-  url: https://ipress.ua/articles/trampu_bayduzhe_hto_mozhe_postrazhdaty_korporatsiya_avtokratiya_vyhodyt_na_rynok_mikrochypiv__enn_epplbom_393106.html
-  date: '2026-11-26'
-  source: ipress.ua
-- title: АББ отбелязва 30 години производствена дейност в Петрич
-  description: No description available.
-  url: https://www.plovdiv24.bg/novini/Bylgaria/ABB-otbelyazva-30-godini-proizvodstvena-deinost-v-Petrich-3062499
-  date: '2026-11-26'
-  source: plovdiv24.bg
 - title: 'Saviour or Devil , India Must Engage With AI : Industry , Government , and
     Global Experts at the Ahmedabad Dialogue Call for Impact Over Pilots'
   description: No description available.
   url: http://www.indiagazette.com/news/279455114/saviour-or-devil-india-must-engage-with-ai-industry-government-and-global-experts-at-the-ahmedabad-dialogue-call-for-impact-over-pilots
   date: '2026-11-26'
   source: indiagazette.com
-- title: Polacy gotowi na zakupy online z agentami AI . Czy e - commerce jest na to
-    przygotowany ?
-  description: No description available.
-  url: https://www.egospodarka.pl/199536,Polacy-gotowi-na-zakupy-online-z-agentami-AI-Czy-e-commerce-jest-na-to-przygotowany,1,39,1.html
-  date: '2026-11-26'
-  source: egospodarka.pl
-- title: 'S & P500 y 7 Magníficas : Rebota , pero Wall Street Desconfía'
-  description: No description available.
-  url: https://es.dailyforex.com/stock-market-today/2026/11/26-sp500-y-7-magnificas-recuperan-terreno-aunque-siguen-dudas/252229
-  date: '2026-11-26'
-  source: es.dailyforex.com
-- title: قيود التصدير الأمريكية تدفع « إنفيديا » لوقف شحن خوادمها إلى 4 دول
-  description: No description available.
-  url: https://www.elwatannews.com/news/details/8404491
-  date: '2026-11-26'
-  source: elwatannews.com
 - title: 'Romance scams are evolving : A . I . is helping criminals steal hearts and
     money'
   description: No description available.
   url: https://thelinkpaper.ca/romance-scams-are-evolving-a-i-is-helping-criminals-steal-hearts-and-money/
   date: '2026-11-26'
   source: thelinkpaper.ca
-- title: Ποιος αποφασίζει , ποιος δημιουργεί αξία και τι μένει ανθρώπινο στην εποχή
-    της τεχνητής νοημοσύνης ;
-  description: No description available.
-  url: https://www.protothema.gr/advertorial/article/1917414/poios-apofasizei-poios-dimiourgei-axia-kai-ti-menei-anthropino-stin-epohi-tis-tehnitis-noimosunis/
-  date: '2026-11-26'
-  source: protothema.gr
-- title: El CEO de TUI exige reducir la burocracia europea y destaca la resiliencia
-    del grupo tras la guerra de Irán
-  description: No description available.
-  url: https://es.euronews.com/2026/11/26/ceo-tui-exige-reducir-burocracia-europea-destaca-resiliencia-del-grupo-tras-guerra-iran
-  date: '2026-11-26'
-  source: es.euronews.com
 - title: Cops nab scam syndicate members posing as NYPD officers
   description: No description available.
   url: https://www.freemalaysiatoday.com/category/nation/2026/11/26/cops-nab-scam-syndicate-members-posing-as-nypd-officers
   date: '2026-11-26'
   source: freemalaysiatoday.com
-- title: Нечеловеческий прогресс . На МКС доставили робота - аватара  Теледроид
-  description: No description available.
-  url: https://rg.ru/2026/11/26/kosmicheskij-gruzovik-privez-na-mks-robota-avatara-teledroid.html
-  date: '2026-11-26'
-  source: rg.ru
-- title: Nie do przyjęcia . Kolejny taki głos ws . nowego budżetu UE
-  description: No description available.
-  url: https://www.money.pl/gospodarka/nie-do-przyjecia-kolejny-taki-glos-ws-nowego-budzetu-ue-7355137188702368a.html
-  date: '2026-11-26'
-  source: money.pl
-- title: Il campo dei miracoli - Libero Quotidiano
-  description: No description available.
-  url: https://www.liberoquotidiano.it/news/politica/il-campo-dei-miracoli/
-  date: '2026-11-26'
-  source: liberoquotidiano.it
 - title: / R E P E A T - Media advisory - Government of Canada to make announcement
     on AI compute /
   description: No description available.
   url: https://www.northernnews.ca/press-releases/pr-newswire/r-e-p-e-a-t-media-advisory-government-of-canada-to-make-announcement-on-ai-compute/
   date: '2026-11-26'
   source: northernnews.ca
-- title: IA e lavoro , lindagine Cgil Catania
-  description: No description available.
-  url: https://www.cataniatoday.it/cronaca/intelligenza-artificiale-lavoro-catania.html
-  date: '2026-11-26'
-  source: cataniatoday.it
-- title: 'Pagamenti digitali , Asaro ( Polimi ): il futuro non sarà un cambiamento
-    graduale'
-  description: No description available.
-  url: https://finanza.lastampa.it/News/2026/11/26/pagamenti-digitali-asaro-polimi-il-futuro-non-sara-un-cambiamento-graduale/M18yMDI2LTExLTI2X1RMQg
-  date: '2026-11-26'
-  source: finanza.lastampa.it
 - title: 'Networking , communications to dominate India semiconductor market with
     33 . 3 % share by 2030 : CareEdge'
   description: No description available.
   url: http://www.calcuttanews.net/news/279455352/networking-communications-to-dominate-india-semiconductor-market-with-333-share-by-2030-careedge
   date: '2026-11-26'
   source: calcuttanews.net
-- title: USA erlauben SpaceX eine Million Satelliten für Weltraum - Rechenzentren
-  description: No description available.
-  url: https://www.netzwoche.ch/news/2026-11-26/usa-erlauben-spacex-eine-million-satelliten-fuer-weltraum-rechenzentren
-  date: '2026-11-26'
-  source: netzwoche.ch
 - title: Unimatrix Announces Launch of CITADEL Managed Cybersecurity Solution for
     Canadian Businesses
   description: No description available.
   url: https://www.nugget.ca/press-releases/newsfile/unimatrix-announces-launch-of-citadel-managed-cybersecurity-solution-for-canadian-businesses/
   date: '2026-11-26'
   source: nugget.ca
-- title: Российские ученые предложили энергоустановки для обеспечения энергией ЦОДов
-  description: No description available.
-  url: https://1prime.ru/20261126/uchenyj-875584678.html
-  date: '2026-11-26'
-  source: 1prime.ru
-- title: Владимир Путин накануне вечером в Кремле принял президента Казахстана . Новости
-    . Первый канал
-  description: No description available.
-  url: https://www.1tv.ru/news/2026-11-26/559982
-  date: '2026-11-26'
-  source: 1tv.ru
-- title: Le preguntaron a la inteligencia artificial cuál fue el mejor año de la humanidad
-    y su respuesta sorprendió
-  description: No description available.
-  url: https://www.lanacion.com.ar/tecnologia/le-preguntaron-a-la-inteligencia-artificial-cual-fue-el-mejor-ano-de-la-humanidad-y-su-respuesta-nid26112026/
-  date: '2026-11-26'
-  source: lanacion.com.ar
-- title: 'Il caso Nvidia e il capitalismo da casinò : quando la politica è ostaggio
-    della finanza'
-  description: No description available.
-  url: https://www.ilprimatonazionale.it/approfondimenti/nvidia-intelligenza-artificiale-capitalismo-finanziario-330225/
-  date: '2026-11-26'
-  source: ilprimatonazionale.it
-- title: 'Elbilsalget i Europa : Knuser kineserne på topplisten'
-  description: No description available.
-  url: https://www.tv2.no/broom/knuser-kineserne-pa-topplisten/19464102/
-  date: '2026-11-26'
-  source: tv2.no
-- title: Geotimes - სიახლეები
-  description: No description available.
-  url: https://geotimes.ge/?m=5&news_id=133389&cat_id=5
-  date: '2026-11-26'
-  source: geotimes.ge
-- title: Bending Spoons übernimmt Mailchimp für 3 , 68 Milliarden US - Dollar
-  description: No description available.
-  url: https://www.netzwoche.ch/news/2026-11-26/bending-spoons-uebernimmt-mailchimp-fuer-368-milliarden-us-dollar
-  date: '2026-11-26'
-  source: netzwoche.ch
-- title: Nvidia ferma le spedizioni di chip nel sud - est asiatico
-  description: No description available.
-  url: https://it.blastingnews.com/tecnologia/2026/11/nvidia-ferma-le-spedizioni-di-chip-nel-sud-est-asiatico-004211469.html
-  date: '2026-11-26'
-  source: it.blastingnews.com
 - title: India Largest Bank Goes Live on Upgraded Pelican Platform
   description: No description available.
   url: https://www.brantfordexpositor.ca/press-releases/newsfile/indias-largest-bank-goes-live-on-upgraded-pelican-platform/
   date: '2026-11-26'
   source: brantfordexpositor.ca
-- title: 'Круглый стол о трендах в IT и телекоме : прогнозы и вызовы отрасли - 20
-    ноября 2026'
-  description: No description available.
-  url: https://www.fontanka.ru/2026/11/20/76779535/
-  date: '2026-11-26'
-  source: fontanka.ru
-- title: 'Marketing unter Druck : CXOs erwarten neue Aufgaben für die Marketingleitung'
-  description: No description available.
-  url: https://www.presseportal.de/pm/32053/6398559
-  date: '2026-11-26'
-  source: presseportal.de
-- title: 'Não é Inteligência Artificial : veja a  cascata de nuvens  a descer pelo
-    Cristo Redentor no Rio de Janeiro'
-  description: No description available.
-  url: https://sapo.pt/artigo/nao-e-inteligencia-artificial-veja-a-cascata-de-nuvens-a-descer-pelo-cristo-redentor-no-rio-de-janeiro-6b0820d6c5870b6e08514ba2
-  date: '2026-11-26'
-  source: sapo.pt
-- title: Se o seu sistema contábil travar ou vazar amanhã , quem paga a conta ?
-  description: No description available.
-  url: https://www.contabeis.com.br/noticias/81124/se-o-seu-sistema-contabil-travar-ou-vazar-amanha-quem-paga-a-conta/
-  date: '2026-11-26'
-  source: contabeis.com.br
-- title: O que está travando a economia mais industrializada da África ? – Lelethu
-    Sobekwa – Brasil 247
-  description: No description available.
-  url: https://www.brasil247.com/blog/o-que-esta-travando-a-economia-mais-industrializada-da-africa/
-  date: '2026-11-26'
-  source: brasil247.com
 - title: Morocco King Chairs Signing Ceremony of Two Framework Agreements on Financing
     Roadmap of Defense & Security Industry – The North Africa Post
   description: No description available.
   url: https://northafricapost.com/101880-moroccos-king-chairs-signing-ceremony-of-two-framework-agreements-on-financing-roadmap-of-defense-security-industry.html
   date: '2026-11-26'
   source: northafricapost.com
-- title: Una spin - off de la Universidad de Granada es elegida como la mejor de Andalucía
-  description: No description available.
-  url: https://www.ideal.es/miugr/spinoff-universidad-granada-elegida-mejor-andalucia-20261126112842-nt.html
-  date: '2026-11-26'
-  source: ideal.es
-- title: Life Bycatch per proteggere delfini , tartarughe , squali , foche e uccelli
-    marini
-  description: No description available.
-  url: https://www.greenreport.it/news/natura-e-biodiversita/65151-life-bycatch-per-proteggere-delfini-tartarughe-squali-foche-e-uccelli-marini
-  date: '2026-11-26'
-  source: greenreport.it
-- title: Путин и Токаев встретились на выставке про искусственный интеллект
-  description: No description available.
-  url: https://rg.ru/2026/11/26/putin-i-tokaev-vstretilis-na-vystavke-pro-iskusstvennyj-intellekt.html
-  date: '2026-11-26'
-  source: rg.ru
-- title: Peso se deprecia y alcanza nivel máximo de 19 . 85 por dólar
-  description: No description available.
-  url: https://www.razon.com.mx/negocios/2026/11/26/peso-se-deprecia-y-alcanza-nivel-maximo-de-1985-por-dolar/
-  date: '2026-11-26'
-  source: razon.com.mx
-- title: 'Deepfakes sexuais : a nova ameaça que pode silenciar mulheres na política
-    ao transformar fotografias em pornografia'
-  description: No description available.
-  url: https://sapo.pt/artigo/deepfakes-sexuais-a-nova-ameaca-que-pode-silenciar-mulheres-na-politica-ao-transformar-fotografias-em-pornografia-6b0821bb51c078463f4c0034
-  date: '2026-11-26'
-  source: sapo.pt
-- title: Harjavallassa seisoo kallis tehdas , joka alkaa kyllästytt saksalaista kemianjätti
-  description: No description available.
-  url: https://www.kauppalehti.fi/uutiset/a/542c2d33-9876-478a-889f-890ed5d4a876
-  date: '2026-11-26'
-  source: kauppalehti.fi
-- title: Natale , scatole di panettoni e carte regalo , il 7 % chiede allIA per differenziare
-    - Green & Blue
-  description: No description available.
-  url: https://www.ansa.it/ansa2030/notizie/green_blue/2026/11/26/natale-scatole-di-panettoni-e-carte-regalo-il-7-chiede-allia-per-differenziare_9bf8b791-5e93-4f8e-81d3-18a4004d28fb.html
-  date: '2026-11-26'
-  source: ansa.it
-- title: AI przyspieszyło programowanie . Dlaczego firmy wciąż nie widzą oszczędności
-    ?
-  description: No description available.
-  url: https://www.money.pl/gospodarka/ai-przyspieszylo-programowanie-dlaczego-firmy-wciaz-nie-widza-oszczednosci-7354863264098400a.html
-  date: '2026-11-26'
-  source: money.pl
-- title: El  carro inteligente  que traerá a los supermercados de España una nueva
-    compra con más ahorro
-  description: No description available.
-  url: https://www.ideal.es/sociedad/carro-inteligente-traera-supermercados-espana-nueva-compra-20261126123442-nt.html
-  date: '2026-11-26'
-  source: ideal.es
 - title: / R E P E A T - Media advisory - Government of Canada to make announcement
     on AI compute /
   description: No description available.
@@ -1961,105 +633,6 @@ news_items:
   url: https://www.stratfordbeaconherald.com/press-releases/newsfile/indias-largest-bank-goes-live-on-upgraded-pelican-platform/
   date: '2026-11-26'
   source: stratfordbeaconherald.com
-- title: '517 mil idosos vivem sozinhos em Portugal : a IA que lhes telefona já funciona
-    num município'
-  description: No description available.
-  url: https://executivedigest.sapo.pt/517-mil-idosos-vivem-sozinhos-em-portugal-a-ia-que-lhes-telefona-ja-funciona-num-municipio/
-  date: '2026-11-26'
-  source: executivedigest.sapo.pt
-- title: Materijal neobičnih svojstava donosi novu generaciju mikročipova
-  description: No description available.
-  url: https://www.telegram.hr/zivot/materijal-neobicnih-svojstava-mogao-bi-donijeti-novu-generaciju-mikrocipova/
-  date: '2026-11-26'
-  source: telegram.hr
-- title: 'Raumfahrtunternehmen : KI - Rechenzentren im All : Was hinter den SpaceX
-    - Plänen steckt'
-  description: No description available.
-  url: https://www.rhein-zeitung.de/deutschland-welt/netzwelt/ki-rechenzentren-im-all-was-hinter-den-spacex-plaenen-steckt_arid-4173255.html
-  date: '2026-11-26'
-  source: rhein-zeitung.de
-- title: '„ Aufstieg , Absturz , Auferstehung : MDR erzählt spektakuläre Geschichte
-    von Mey & ...'
-  description: No description available.
-  url: https://www.presseportal.de/pm/7880/6398605
-  date: '2026-11-26'
-  source: presseportal.de
-- title: Le podcast du 26 novembre 2026
-  description: No description available.
-  url: https://www.lafranceagricole.fr/podcasts/article/906616/le-podcast-du-26-novembre-2026
-  date: '2026-11-26'
-  source: lafranceagricole.fr
-- title: ABDli FCC , SpaceXe uzayda veri merkezi için 1 milyon uydu fırlatma izni
-    verdi
-  description: No description available.
-  url: https://www.haberler.com/3-sayfa/abd-li-fcc-spacex-e-uzayda-veri-merkezi-icin-1-20465374-haberi/
-  date: '2026-11-26'
-  source: haberler.com
-- title: 'Bakan Memişoğlu : 995 bin vatandaşımızın raporlarını hastaneye gitmelerine
-    gerek kalmadan yeniledik'
-  description: No description available.
-  url: https://www.etikhaber.com/bakan-memisoglu-995-bin-vatandasimizin-raporlarini-hastaneye-gitmelerine-gerek-kalmadan-yeniledik
-  date: '2026-11-26'
-  source: etikhaber.com
-- title: Elisa presenta il nuovo album  Kintsugi  e racconta il dolore come rinascita
-  description: No description available.
-  url: https://it.blastingnews.com/cultura-spettacoli/2026/11/elisa-presenta-il-nuovo-album-kintsugi-e-racconta-il-dolore-come-rinascita-004211419.html
-  date: '2026-11-26'
-  source: it.blastingnews.com
-- title: 'Vida sexual dos jovens : menos sexo e mais pornografia no Reino Unido'
-  description: No description available.
-  url: https://g1.globo.com/saude/noticia/2026/11/26/menos-sexo-mais-pornografia-o-que-pesquisa-revela-sobre-jovens-britanicos.ghtml
-  date: '2026-11-26'
-  source: g1.globo.com
-- title: 'Nvidia : Μπλόκο σε αποστολές servers σε τέσσερις ασιατικές χώρες'
-  description: No description available.
-  url: https://www.philenews.com/kosmos/article/1800846/nvidia-bloko-stis-apostoles-servers-se-tesseris-asiatikes-chores-stochos-ton-ipa-i-kina-ston-aera-ependisis-disekatommirion/
-  date: '2026-11-26'
-  source: philenews.com
-- title: США разрешили SpaceX вывести до миллиона спутников для дата - центров в космосе
-  description: No description available.
-  url: https://ru.euronews.com/2026/11/26/the-us-says-spacex-can-deploy-1-million-satellites-to-build-data-centres-in-space
-  date: '2026-11-26'
-  source: ru.euronews.com
-- title: Za 24 hodín navrhli „ šiesty zmysel  pre nepočujúcich . Huawei ich dostal
-    až do Číny
-  description: No description available.
-  url: https://www.24hod.sk/za-24-hodin-navrhli-siesty-zmysel-pre-nepocujucich-huawei-ich-dostal-az-do-ciny-cl834780.html
-  date: '2026-11-26'
-  source: 24hod.sk
-- title: Илон Маск пообещал каждому ребёнку в США по две акции SpaceX
-  description: No description available.
-  url: https://ru.euronews.com/2026/11/26/musk-says-he-will-give-two-spacex-shares-to-every-child-in-america
-  date: '2026-11-26'
-  source: ru.euronews.com
-- title: 'جو 24 : الذكاء الاصطناعي يفتح سوقًا لتجارة الوجوه .. أرباح وفرص ومخاوف'
-  description: No description available.
-  url: https://jo24.net/article/584058
-  date: '2026-11-26'
-  source: jo24.net
-- title: 'Ministrul Bogdan Dumitru , la conferința Grupului Băncii Mondiale : „ Folosim
-    inteligența artificială în mod pragmatic pentru a elimina drumurile inutile ale
-    cetățenilor între instituții'
-  description: No description available.
-  url: https://curierulnational.ro/ministrul-bogdan-dumitru-la-conferinta-grupului-bancii-mondiale-folosim-inteligenta-artificiala-in-mod-pragmatic-pentru-a-elimina-drumurile-inutile-ale-cetatenilor-intre-institutii/
-  date: '2026-11-26'
-  source: curierulnational.ro
-- title: Путин приехал на конференцию Сбера по искусственному интеллекту в Москве
-  description: No description available.
-  url: https://1prime.ru/20261126/putin-875587292.html
-  date: '2026-11-26'
-  source: 1prime.ru
-- title: 위험성 크지 않은 규제 과감히 풀고 7대 시드 프로젝트 좀 더 속도 내야
-  description: No description available.
-  url: https://www.kmib.co.kr/article/20261126501703
-  date: '2026-11-26'
-  source: kmib.co.kr
-- title: 'CNBC : CrowdStrike cumpără Zscaler pentru 43 , 9 miliarde de dolari , într
-    - o tranzacţie integrală cu acţiuni'
-  description: No description available.
-  url: https://www.bursa.ro/cnbc-crowdstrike-cumpara-zscaler-pentru-43-9-miliarde-de-dolari-intr-o-tranzactie-integrala-cu-actiuni-67941168
-  date: '2026-11-24'
-  source: bursa.ro
 - title: 'AI adoption to sustain demand for Indian IT services firms ; labour - based
     models face pressure : Report'
   description: No description available.
@@ -2072,65 +645,6 @@ news_items:
   url: http://www.greekherald.com/news/279451416/domestic-stock-markets-closed-for-guru-nanak-jayanti-mcx-to-resume-trading-in-evening-session
   date: '2026-11-24'
   source: greekherald.com
-- title: 삼성바이오로직스 · 에피스 , 글로벌 경쟁력 강화 위한 핵심 인재 중용
-  description: No description available.
-  url: https://www.insight.co.kr/news/583387
-  date: '2026-11-24'
-  source: insight.co.kr
-- title: 'Reuters : Anthropic lansează Claude Ship , un set de instrumente AI pentru
-    verificarea şi aprobarea codului software'
-  description: No description available.
-  url: https://www.bursa.ro/reuters-anthropic-lanseaza-claude-ship-un-set-de-instrumente-ai-pentru-verificarea-si-aprobarea-codului-software-62941163
-  date: '2026-11-24'
-  source: bursa.ro
-- title: SKT  AI 케어 , 시슐랭 스타 10선 선정 … 산업부 장관상
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261124001264
-  date: '2026-11-24'
-  source: newspim.com
-- title: 'Nvidia - Aktie mit Kursfeuerwerk : Der Markt feiert Huang , doch die heiklen
-    Fragen bleiben'
-  description: No description available.
-  url: https://www.deraktionaer.de/artikel/aktien/nvidia-aktie-mit-kursfeuerwerk-der-markt-feiert-huang-doch-die-heiklen-fragen-bleiben-20449380.html
-  date: '2026-11-24'
-  source: deraktionaer.de
-- title: 'Ataque con explosivos en Gobernación de Meta : 21 heridos en Villavicencio
-    , Colombia'
-  description: No description available.
-  url: https://www.pulzo.com/nacion/ataque-con-explosivos-en-gobernacion-de-meta-21-heridos-en-villavicencio-colombia-PP5362739A
-  date: '2026-11-24'
-  source: pulzo.com
-- title: '[ 2027 삼성전자 인사 ]  HBM4 주역  전면에 … 반도체가 승진자 절반 넘었다'
-  description: No description available.
-  url: https://www.etnews.com/20261124000378
-  date: '2026-11-24'
-  source: etnews.com
-- title: Cómo TikTok mató el mitin de domingo
-  description: No description available.
-  url: https://www.leonoticias.com/elecciones/generales/tiktok-mato-mitin-domingo-20261124001202-ntrc.html
-  date: '2026-11-24'
-  source: leonoticias.com
-- title: '[ 2026 민 · 관 R & D 혁신포럼 ] 산업계가 바라는 R _ xB294 _… 212개 기술 수요 도출'
-  description: No description available.
-  url: https://www.etnews.com/20261124000127
-  date: '2026-11-24'
-  source: etnews.com
-- title: 32 مليار دولار في يوم واحد .. قفزة جنونية في ثروة مؤسس إنفيديا
-  description: No description available.
-  url: https://www.albayan.ae/economy/business/companies/1567271
-  date: '2026-11-24'
-  source: albayan.ae
-- title: 조정식 의장 , 다카이치 日 총리와 회담 … 첨단산업 · 공급망 · 에너지 협력 확대
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261124001238
-  date: '2026-11-24'
-  source: newspim.com
-- title: 'REPORTAGE .  Maître , ce que vous avez fait , ChatGPT me la fait en cinq
-    minutes    : comment lintelligence artificielle bouscule la profession davocat'
-  description: No description available.
-  url: https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-maitre-ce-que-vous-avez-fait-chatgpt-me-l-a-fait-en-cinq-minutes-comment-l-intelligence-artificielle-bouscule-la-profession-d-avocat_8275346.html
-  date: '2026-11-24'
-  source: franceinfo.fr
 - title: Technology helps spread cultural values , connect heritage
   description: No description available.
   url: https://vietnamnet.vn/en/technology-helps-spread-cultural-values-connect-heritage-2578138.html
@@ -2142,60 +656,17 @@ news_items:
   url: http://www.greekherald.com/news/279451643/us-recession-fears-rise-as-falling-household-wealth-and-market-turmoil-point-to-25-risk-report
   date: '2026-11-24'
   source: greekherald.com
-- title: Huang se vratio na čelo Nvidije . Dionice zabilježile najveći rast od 2003
-    .
-  description: No description available.
-  url: https://www.index.hr/vijesti/clanak/povratak-jensena-huanga-na-celo-nvidije-uzrokovao-potres-na-burzama/2860126.aspx?index_ref=homepage_comment_box_d&commentId=12562047
-  date: '2026-11-24'
-  source: index.hr
 - title: Uday Kotak on Jensen Huang Return as Nvidia CEO and the $1 Trillion Market
     Rebound
   description: No description available.
   url: https://openthemagazine.com/business/when-elephants-dance-uday-kotak-on-jensen-huangs-nvidia-return-and-its-1-trillion-rebound
   date: '2026-11-24'
   source: openthemagazine.com
-- title: Huang se vratio na čelo Nvidije . Dionice zabilježile najveći rast od 2003
-    .
-  description: No description available.
-  url: https://www.index.hr/vijesti/clanak/povratak-jensena-huanga-na-celo-nvidije-uzrokovao-potres-na-burzama/2860126.aspx?index_ref=homepage_comment_box_d&commentId=12561701
-  date: '2026-11-24'
-  source: index.hr
-- title: అమెరికా చిప్ ఆంక్షలతో చైనాతో సంబంధాలకు ఎలాంటి ఇబ్బంది లేదు
-  description: No description available.
-  url: https://www.suryaa.com/telugu-news/international/amerikaa-chip-amkshalato-chainaato-smbmdhaalaku-elamti-ibbmdi-ledu
-  date: '2026-11-24'
-  source: suryaa.com
-- title: 'Ομιλία της Σ . Διγενή σε εκδήλωση των Οργανώσεων του ΚΚΕ στον Βύρωνα : Ενεργειακή
-    ακρίβεια , λαϊκό εισόδημα , πολεμική οικονομία και οι σύγχρονες ανάγκες του λαού'
-  description: No description available.
-  url: https://www.902.gr/eidisi/politiki/433658/omilia-tis-s-digeni-se-ekdilosi-ton-organoseon-toy-kke-ston-vyrona-energeiaki
-  date: '2026-11-24'
-  source: 902.gr
-- title: 대웅제약  씽크 , 간호 · 간병통합병동 30병상 도입 … 실시간 생체신호 관리
-  description: No description available.
-  url: https://www.edaily.co.kr/News/Read?newsId=03801526645649000&mediaCodeNo=257
-  date: '2026-11-24'
-  source: edaily.co.kr
-- title: MORNING BRIEFING - Deutschland / Europa
-  description: No description available.
-  url: https://www.finanznachrichten.de/nachrichten-2026-11/70211174-morning-briefing-deutschland-europa-015.htm
-  date: '2026-11-24'
-  source: finanznachrichten.de
-- title: '[ 일본 증시 ] 닛케이 , 젠슨 황 복귀 소식에 4 % 가까이 급등'
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261124001252
-  date: '2026-11-24'
-  source: newspim.com
 - title: HCMC seeks special policies to develop science and technology
   description: No description available.
   url: https://vietnamnet.vn/en/hcmc-seeks-special-policies-to-develop-science-and-technology-2578131.html
   date: '2026-11-24'
   source: vietnamnet.vn
-- title: Çaycumada yapay zekâ destekli radar uygulaması 26 hız ihlali ortaya çıkardı
-  description: No description available.
-  url: https://www.haberport.com/haber/caycumada-yapay-zeka-destekli-radar-uygulamasi-26-hiz-ihlali-ortaya-cikardi/75193
-  date: '2026-11-24'
-  source: haberport.com
 - title: Microsoft steps up efforts to build advanced AI models with its in - house  Rocket  system
   description: No description available.
   url: http://www.sierraleonetimes.com/news/279451476/microsoft-steps-up-efforts-to-build-advanced-ai-models-with-its-in-house-rocket-system
@@ -2213,164 +684,34 @@ news_items:
   url: http://www.nepalnational.com/news/279451573/beyond-imagination-into-visualisation-ultimate-smile-ai-is-making-your-future-smile-visible-in-just-10-seconds
   date: '2026-11-24'
   source: nepalnational.com
-- title: Nvidiada Huang kararı Asya borsalarını uçurdu ! - Ekonomi Haberleri EKONOMİ
-  description: No description available.
-  url: https://ekonomi.haber7.com/ekonomi/haber/3679361-nvidiada-huang-karari-asya-borsalarini-ucurdu
-  date: '2026-11-24'
-  source: ekonomi.haber7.com
-- title: 'Έρχονται τα ζελεδάκια του Γιάννη Αντετοκούνμπο ^ οι καταθέσεις στο εξωτερικό
-    και οι ευθύνες των τραπεζών ^ επιτόκια - ψίχουλα για τους αποταμιευτές ^ Ryanair
-    : Μετά το κλείσιμο της βάσης , νέες θέσεις ^ γιατί ΔΕΗ και ΓΕΚ ΤΕΡΝΑ πάνε Σίδνεϋ
-    ^ με φρένο ...'
-  description: No description available.
-  url: https://www.newsit.gr/blogs/apocryptografos/erxontai-ta-zeledakia-tou-gianni-antetokounmpo-oi-katatheseis-sto-eksoteriko-kai-oi-eythynes-ton-trapezon-epitokia-psixoula-gia-tous-apotamieytes-ryanair-meta-to-kleisimo-tis-vasis-nees-theseis-giati/4830135/
-  date: '2026-11-24'
-  source: newsit.gr
-- title: 태성 , 안산에 복합동박 신소재공장 준공식 개최
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261124001257
-  date: '2026-11-24'
-  source: newspim.com
-- title: 'Reuters : Bursele asiatice au crescut puternic după revenirea Nvidia'
-  description: No description available.
-  url: https://www.bursa.ro/reuters-bursele-asiatice-au-crescut-puternic-dupa-revenirea-nvidia-09941160
-  date: '2026-11-24'
-  source: bursa.ro
-- title: 'Trump y Silicon Valley detrás del regreso de Huang a Nvidia : las claves
-    del caso que sacudió la industria de la IA'
-  description: No description available.
-  url: https://www.elpais.com.uy/mundo/estados-unidos/trump-y-silicon-valley-detras-del-regreso-de-huang-a-nvidia-las-claves-del-caso-que-sacudio-la-industria-de-la-ia
-  date: '2026-11-24'
-  source: elpais.com.uy
-- title: 'Руководители боятся пузыря ИИ , но денег не жалеют : ставки сделаны на выживание
-    компаний'
-  description: No description available.
-  url: https://www.pravda.ru/news/economics/2448442-accenture-ai-investments-report/
-  date: '2026-11-24'
-  source: pravda.ru
 - title: Vietnam top leader calls for culture to drive national development
   description: No description available.
   url: https://vietnamnet.vn/en/vietnam-s-top-leader-calls-for-culture-to-drive-national-development-2578139.html
   date: '2026-11-24'
   source: vietnamnet.vn
-- title: 'LA RIFLESSIONE : NON ABBIAMO CAPITO IL GRAVE MOMENTO STORICO CHE STIAMO
-    VIVENDO'
-  description: No description available.
-  url: https://www.imgpress.it/culture/la-riflessione-non-abbiamo-capito-il-grave-momento-storico-che-stiamo-vivendo/
-  date: '2026-11-24'
-  source: imgpress.it
 - title: Want Digital Health Funding ? Start With the Conversation After the Panel
   description: No description available.
   url: https://www.ictworks.org/want-digital-health-funding-start-with-the-conversation-after-the-panel/
   date: '2026-11-24'
   source: ictworks.org
-- title: Svi komentari - U Rusiji ove godine otkriveno 250 nalazišta strateških sirovina
-  description: No description available.
-  url: https://www.b92.net/svi-komentari/287409
-  date: '2026-11-24'
-  source: b92.net
 - title: 'US recession fears rise as falling household wealth and market turmoil point
     to 25 % risk : Report'
   description: No description available.
   url: http://www.zimbabwestar.com/news/279451643/us-recession-fears-rise-as-falling-household-wealth-and-market-turmoil-point-to-25-risk-report
   date: '2026-11-24'
   source: zimbabwestar.com
-- title: 'AP : Democraţii îl acuză pe Trump că amestecă interesele guvernului cu cele
-    ale companiilor de inteligenţă artificială'
-  description: No description available.
-  url: https://www.bursa.ro/ap-democratii-il-acuza-pe-trump-ca-amesteca-interesele-guvernului-cu-cele-ale-companiilor-de-inteligenta-artificiala-60051163
-  date: '2026-11-24'
-  source: bursa.ro
-- title: 'AI trka u Centralnoj Aziji : Velike ambicije , još veći rizici'
-  description: No description available.
-  url: https://www.slobodnaevropa.org/a/centralna-azija-trka-vestacka-inteligencija/33899071.html
-  date: '2026-11-24'
-  source: slobodnaevropa.org
-- title: 한동훈 , 장동혁  징계 개입  발언 정조준 … 배후 조종 자백한 셈
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261124001248
-  date: '2026-11-24'
-  source: newspim.com
-- title: 'Майор ( о . з .) инж . Калин Христов пред ФАКТИ : Украйна няма ресурсите
-    на Русия , когато става дума за жива сила , но компенсира с иновации ᐉ Новини
-    от Fakti . bg - България'
-  description: No description available.
-  url: https://fakti.bg/bulgaria/1104092-maior-oz-inj-kalin-hristov-pred-fakti-ukraina-nama-resursite-na-rusia-kogato-stava-duma-za-jiva-sila-no-kompensira-s-inovacii
-  date: '2026-11-24'
-  source: fakti.bg
-- title: 엔키화이트햇  보안 점검 수요 확대올해 매출 70 % 증가 예상
-  description: No description available.
-  url: https://www.newsway.co.kr/news/view?ud=2026112413374347933
-  date: '2026-11-24'
-  source: newsway.co.kr
-- title: 더 나은 CEO 될 것  젠슨 황 복귀에 엔비디아 리더십 공백 해소 … 국내외 증시 급등
-  description: No description available.
-  url: https://www.etnews.com/20261124000359
-  date: '2026-11-24'
-  source: etnews.com
-- title: AI 음원 쏟아지는데 판별법은 제각각 … 음원 플랫폼 기준마련 서둘러야
-  description: No description available.
-  url: https://www.etnews.com/20261124000358
-  date: '2026-11-24'
-  source: etnews.com
-- title: ABDden teknoloji þirketine ticaret ambargosu ! Megaspeed þirketi kara listeye
-    alýndý
-  description: No description available.
-  url: https://www.star.com.tr/dunya/abdden-teknoloji-sirketine-ticaret-ambargosu-megaspeed-sirketi-kara-listeye-alindi-haber-2055352/
-  date: '2026-11-24'
-  source: star.com.tr
-- title: À Vence , deux lycéens créent Lucid , une appli dIA qui fait réfléchir les
-    élèves
-  description: No description available.
-  url: https://www.ici.fr/emissions/ici-ca-marche-sur-la-cote-d-azur/a-vence-deux-lyceens-creent-lucid-une-appli-d-ia-qui-fait-reflechir-les-eleves-7869502
-  date: '2026-11-24'
-  source: ici.fr
 - title: States sue Musk companies over flood of sexualized images made with AI chatbot
     Grok
   description: No description available.
   url: http://www.thedailytimes.com/news/states-sue-musk-companies-over-flood-of-sexualized-images-made-with-ai-chatbot-grok/article_81a3a832-7064-558b-b8cc-1fa1a66b930f.html
   date: '2026-11-24'
   source: thedailytimes.com
-- title: 'Скандалът с чиповете се разраства : Сингапур разследва свързаната с Nvidia
-    компания Megaspeed'
-  description: No description available.
-  url: https://www.vesti.bg/sviat/skandalyt-s-chipovete-se-razrastva-singapur-razsledva-svyrzanata-s-nvidia-kompaniia-megaspeed-6277091
-  date: '2026-11-24'
-  source: vesti.bg
-- title: 'PROFESOR EDHEM TAĆI , MEĐUNARODNI STRUČNJAK ZA SIGURNOST CIVILNOG ZRAKOPLOVSTVA
-    : Uspjeh jednog aerodroma ne mjeri se samo brojem putnika ili finansijskim rezultatima
-    ...'
-  description: No description available.
-  url: https://www.slobodna-bosna.ba/vijest/517016/profesor_edhem_taci_medjunarodni_struchnjak_za_sigurnost_civilnog_zrakoplovstva_uspjeh_jednog_aerodroma_ne_mjeri_se_samo_brojem_putnika_ili_finansijskim_rezultatima.html
-  date: '2026-11-24'
-  source: slobodna-bosna.ba
-- title: Mehr als jedes dritte Unternehmen nutzt 2026 künstliche Intelligenz
-  description: No description available.
-  url: https://www.presseportal.de/pm/32102/6396557
-  date: '2026-11-24'
-  source: presseportal.de
-- title: 한화 , 10조원 들여 국방 AI 인프라 구축창원에 180MW 센터 구축
-  description: No description available.
-  url: https://www.newsway.co.kr/news/view?ud=2026112415551523661
-  date: '2026-11-24'
-  source: newsway.co.kr
 - title: Asian Equities Rally Sharply as Nvidia CEO Return Revives AI Trade – Thailand
     Business News
   description: No description available.
   url: https://www.thailand-business-news.com/finance/341951-asian-equities-rally-sharply-as-nvidia-ceo-return-revives-ai-trade
   date: '2026-11-24'
   source: thailand-business-news.com
-- title: 'Scandale chez Nvidia : soupçonnée despionnage , la maîtresse de Jensen Huang
-    en était lactionnaire majoritaire ... La société Megaspeed placée sur liste noire'
-  description: No description available.
-  url: https://www.lindependant.fr/2026/11/24/scandale-chez-nvidia-soupconnee-despionnage-la-maitresse-de-jensen-huang-en-etait-lactionnaire-majoritaire-la-societe-megaspeed-placee-sur-liste-noire-13668415.php
-  date: '2026-11-24'
-  source: lindependant.fr
-- title: Cómo TikTok mató el mitin de domingo
-  description: No description available.
-  url: https://www.elcorreo.com/elecciones/generales/tiktok-mato-mitin-domingo-20261124001202-ntrc.html
-  date: '2026-11-24'
-  source: elcorreo.com
 - title: Japan Makes Investor Information AI - Friendly
   description: No description available.
   url: https://newsonjapan.com/article/151512.php
@@ -2382,55 +723,12 @@ news_items:
   url: http://www.srilankasource.com/news/279451573/beyond-imagination-into-visualisation-ultimate-smile-ai-is-making-your-future-smile-visible-in-just-10-seconds
   date: '2026-11-24'
   source: srilankasource.com
-- title: '[ GAM ] 젠슨 황 퇴진에 반색했던 앤스로픽 … 백악관 결정에 헛물켰다'
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261124001251
-  date: '2026-11-24'
-  source: newspim.com
-- title: U Rusiji ove godine otkriveno 250 nalazišta strateških sirovina
-  description: No description available.
-  url: https://www.b92.net/biz/svet/vesti/287409/u-rusiji-ove-godine-otkriveno-250-nalazista-strateskih-sirovina/vest
-  date: '2026-11-24'
-  source: b92.net
-- title: 'Михаил Задорнов : ждать снижения ставки ЦБ до лета не стоит'
-  description: No description available.
-  url: https://ria.ru/20261124/zadornov-2133546583.html
-  date: '2026-11-24'
-  source: ria.ru
 - title: SBI says 25 bps rate hike may be enough , cautions RBI amid calls for jumbo
     50 bps hike
   description: No description available.
   url: http://www.greekherald.com/news/279451486/sbi-says-25-bps-rate-hike-may-be-enough-cautions-rbi-amid-calls-for-jumbo-50-bps-hike
   date: '2026-11-24'
   source: greekherald.com
-- title: 'Скандалът в Nvidia : Натискът на Тръмп за връщането на Хуанг и залогът за
-    Европа'
-  description: No description available.
-  url: https://frognews.bg/novini/skandalat-nvidia-natiskat-tramp-vrashtaneto-huang-zalogat-evropa.html
-  date: '2026-11-24'
-  source: frognews.bg
-- title: Taïwan estime quun accord commercial pourrait contribuer à protéger le Canada
-  description: No description available.
-  url: https://www.lecourriersud.com/nouvelles-nationales/taiwan-estime-quun-accord-commercial-pourrait-contribuer-a-proteger-le-canada/
-  date: '2026-11-24'
-  source: lecourriersud.com
-- title: Huang se vratio na čelo Nvidije . Dionice zabilježile najveći rast od 2003
-    .
-  description: No description available.
-  url: https://www.index.hr/vijesti/clanak/povratak-jensena-huanga-na-celo-nvidije-uzrokovao-potres-na-burzama/2860126.aspx?index_ref=homepage_comment_box_d&commentId=12562070
-  date: '2026-11-24'
-  source: index.hr
-- title: 'Редкий день в ООН : резолюцию Израиля поддержали 145 стран'
-  description: No description available.
-  url: https://www.9tv.co.il/item/309103
-  date: '2026-11-24'
-  source: 9tv.co.il
-- title: Huang se vratio na čelo Nvidije . Dionice zabilježile najveći rast od 2003
-    .
-  description: No description available.
-  url: https://www.index.hr/vijesti/clanak/povratak-jensena-huanga-na-celo-nvidije-uzrokovao-potres-na-burzama/2860126.aspx?index_ref=homepage_comment_box_d&commentId=12562068
-  date: '2026-11-24'
-  source: index.hr
 - title: Nvidia CEO Jensen Huang pulls off an unlikely comeback in just 11 days
   description: No description available.
   url: https://mymotherlode.com/news/national/11334714/jensen-huangs-return-to-nvidia-caps-a-comeback-bid-that-stumbled-before-white-house-helped.html
@@ -2442,28 +740,12 @@ news_items:
   url: https://www.eurasiareview.com/24112026-never-again-media-darkness-time-for-a-new-european-charter-on-the-economic-and-professional-rights-of-journalists-essay/
   date: '2026-11-24'
   source: eurasiareview.com
-- title: 東証大引け 日経平均は反発 AI半導体関連に買い 米エヌビディア急伸で
-  description: No description available.
-  url: https://www.nikkei.com/article/DGXZQOFL244L90U6A121C2000000/
-  date: '2026-11-24'
-  source: nikkei.com
 - title: 'Global banking sector retains stable outlook for 2027 , but risks to credit
     quality persist : Moody'
   description: No description available.
   url: https://aninews.in/news/business/global-banking-sector-retains-stable-outlook-for-2027-but-risks-to-credit-quality-persist-moody8217s20261124114631/
   date: '2026-11-24'
   source: aninews.in
-- title: '[ 중국증시 마감 ] 엔비디아에 반도체주 뛰고 , 콩고 수출중단에 코발트주 들썩'
-  description: No description available.
-  url: https://www.newspim.com/news/view/20261124001107
-  date: '2026-11-24'
-  source: newspim.com
-- title: Delhi - NCR emerges as India robotic heart surgery hub ; India eyes US lead
-    by 2031 | Delhi News
-  description: No description available.
-  url: https://timesofindia.indiatimes.com/city/delhi/delhi-ncr-emerges-as-indias-robotic-heart-surgery-hub-india-eyes-us-lead-by-2031/articleshow/136110450.cms
-  date: '2026-11-24'
-  source: timesofindia.indiatimes.com
 - title: Domestic stock markets closed for Guru Nanak Jayanti ; MCX to resume trading
     in evening session
   description: No description available.
@@ -4899,14 +3181,6 @@ news_items:
   url: https://timesofindia.indiatimes.com/education/news/he-wrote-about-artificial-intelligence-in-1969-meet-ranan-bihari-banerji-the-indian-scholar-who-was-also-a-hindu-priest-and-quaker/articleshow/134481052.cms
   date: '2026-09-25'
   source: The Times of India
-- title: The "2026 Sri Lanka Artificial Intelligence Week" begins today (25)
-  description: ඩිජිටල් ආර්ථික අමාත්‍යාංශය සහ SLT-Mobitel ආයතනය එක්ව සංවිධානය කරනු
-    ලබන "2026 ශ්‍රී ලංකා කෘත්‍රිම බුද්ධි සතිය" (Sri Lanka AI Week 2026) සැප්තැම්බර්
-    25 වැනිදා සිට 30 වැනිදා දක්වා පැවැත්වීමට කටයුතු යොදා ඇත. කොළඹ නගරය මූලික කරගනිමින්
-    පැවැත්වෙන මෙම සුවිශේ
-  url: https://english.gossiplankanews.com/2026/09/the-2026-sri-lanka-artificial.html
-  date: '2026-09-25'
-  source: Gossiplankanews.com
 - title: Pope’s artificial intelligence guru admits he doesn’t use AI
   description: Cardinal Michael Czerny who leads an AI commission at the Vatican says
     he just hasn’t had time to try it out.

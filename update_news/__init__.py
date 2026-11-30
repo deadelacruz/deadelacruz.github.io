@@ -900,6 +900,9 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
     query = f'"{title_query}"'
     if source_language:
         query += f' sourcelang:{source_language}'
+    language_aliases = {
+        "english": {"english", "en", "eng"},
+    }.get(source_language, {source_language})
 
     params = {
         "query": query,
@@ -960,8 +963,13 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
 
     processed_articles = []
     seen_urls = set()
+    filtered_language_count = 0
     for article in articles:
         if not isinstance(article, dict):
+            continue
+        article_language = str(article.get("language") or "").strip().lower()
+        if source_language and article_language and article_language not in language_aliases:
+            filtered_language_count += 1
             continue
         seen_date = article.get("seendate", "")
         try:
@@ -989,6 +997,8 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
             processed_articles.append(processed)
 
     _log_processed_articles(processed_articles, config)
+    if filtered_language_count:
+        logger.info(f"Filtered {filtered_language_count} non-{source_language} GDELT result(s) for {topic}")
     return processed_articles, True
 
 def fetch_from_newsapi(topic: str, api_key: str, config: Dict, metrics: MetricsTracker, api_call_count: Dict) -> Tuple[List[Dict], bool]:
