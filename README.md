@@ -16,7 +16,7 @@ It ships with a dynamic news system, blog, gallery, and deployment tooling that 
 ---
 
 ## Dynamic News System
-- Pulls recent English-language AI/ML coverage indexed by GDELT from global news sources.
+- Pulls recent English-language AI/ML coverage indexed by GDELT from global news sources; each tab only shows headlines containing its configured topic phrase.
 - Topics are defined in `_data/news_config.yml` (Deep Learning, Machine Learning, Artificial Intelligence by default).  
 - **No API key required**: GDELT searches the latest 24 hours, with the workflow scheduled every six hours.
 - Articles are fetched with `update_news.py`, deduplicated, stored under `_data/news/*.yml`, and rendered by the Jekyll UI.

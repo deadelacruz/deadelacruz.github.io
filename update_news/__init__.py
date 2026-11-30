@@ -884,6 +884,12 @@ def _log_processed_articles(articles: List[Dict], config: Dict, prefix: str = ""
     for item in articles[:debug_limit]:
         logger.info(f"{prefix}{MSG_OK_ADDED.format(title=item['title'][:max_title_length])}")
 
+def title_contains_exact_phrase(title: str, phrase: str) -> bool:
+    """Return True when a title contains the configured phrase, case-insensitively."""
+    if not title or not phrase:
+        return False
+    return re.search(rf"(?<!\w){re.escape(phrase.strip())}(?!\w)", title, re.IGNORECASE) is not None
+
 def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
                      api_call_count: Dict) -> Tuple[List[Dict], bool]:
     """Fetch recent article headlines from GDELT DOC without an API key."""
@@ -964,12 +970,17 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
     processed_articles = []
     seen_urls = set()
     filtered_language_count = 0
+    filtered_title_count = 0
     for article in articles:
         if not isinstance(article, dict):
             continue
         article_language = str(article.get("language") or "").strip().lower()
         if source_language and article_language and article_language not in language_aliases:
             filtered_language_count += 1
+            continue
+        article_title = (article.get("title") or "").strip()
+        if not title_contains_exact_phrase(article_title, title_query):
+            filtered_title_count += 1
             continue
         seen_date = article.get("seendate", "")
         try:
@@ -978,7 +989,7 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
             published_at = None
 
         normalized_article = {
-            "title": (article.get("title") or "").strip(),
+            "title": article_title,
             "url": article.get("url") or "",
             "description": article.get("description") or "",
             "publishedAt": published_at,
@@ -999,6 +1010,8 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
     _log_processed_articles(processed_articles, config)
     if filtered_language_count:
         logger.info(f"Filtered {filtered_language_count} non-{source_language} GDELT result(s) for {topic}")
+    if filtered_title_count:
+        logger.info(f"Filtered {filtered_title_count} GDELT result(s) without '{title_query}' in the title for {topic}")
     return processed_articles, True
 
 def fetch_from_newsapi(topic: str, api_key: str, config: Dict, metrics: MetricsTracker, api_call_count: Dict) -> Tuple[List[Dict], bool]:

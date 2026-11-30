@@ -67,7 +67,7 @@ ui:
   show_all_option: true  # Show "Show All" button to display all articles at once
 
 # News Sources Configuration
-# Each topic searches for exact phrase only (case-insensitive)
+# Each topic only keeps English headlines containing its exact phrase (case-insensitive).
 # - "Deep Learning" or "deep learning" only
 # - "Machine Learning" or "machine learning" only  
 # - "Artificial Intelligence" or "artificial intelligence" only
