@@ -1048,10 +1048,3 @@ news_items:
   url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0357561
   date: '2026-09-01'
   source: Plos.org
-- title: Feasibility of radiomics and deep learning methods for prognosis of non–small
-    cell lung cancer using 18F-FDG PET/CT
-  description: Scientific Reports - Feasibility of radiomics and deep learning methods
-    for prognosis of non–small cell lung cancer using 18F-FDG PET/CT
-  url: https://www.nature.com/articles/s41598-026-69083-4.pdf
-  date: '2026-08-30'
-  source: Nature.com
