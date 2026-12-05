@@ -3,9 +3,9 @@
 
 # News source configuration
 api:
-  provider: "gdelt"  # Keyless, near-real-time source for the published site.
+  provider: "thenewsapi"  # Uses THENEWSAPI_KEY; falls back to GDELT when the secret is absent.
   base_url: "https://newsapi.org/v2/everything"  # Used only if provider is changed to newsapi.
-  timeout_seconds: 45  # GDELT searches can take longer than a small API response.
+  timeout_seconds: 45
   max_page_size: 100
   language: "en"
   sort_by: "publishedAt"
@@ -14,7 +14,7 @@ api:
   # Legacy NewsAPI pagination settings.
   max_pages: 5  # Maximum pages to fetch per topic when not using combined mode (range: 1-10, default: 5)
   rate_limit_delay_seconds: 1.0  # Delay between page requests to avoid rate limits (range: 0-10, default: 1.0)
-  topic_delay_seconds: 6.0  # Stay below GDELT's public endpoint request rate.
+  topic_delay_seconds: 6.0  # Spaces requests to public news endpoints.
   
   # Legacy NewsAPI pagination settings.
   # These settings help optimize API usage by stopping pagination early when enough articles are found
@@ -32,7 +32,14 @@ api:
   # With 3 topics, this uses 3 API calls (still well under the 45 limit) but provides much better article coverage
   combine_topics_in_single_request: false
 
-# GDELT DOC API Configuration (no API key required)
+# TheNewsAPI Free plan: maximum three articles per request. One request is made
+# per topic per run (12 requests/day for three topics on the six-hour schedule).
+thenewsapi:
+  base_url: "https://api.thenewsapi.com/v1/news/all"
+  max_articles_per_request: 3
+  max_requests_per_run: 3
+
+# GDELT fallback configuration (no API key required)
 gdelt:
   base_url: "https://api.gdeltproject.org/api/v2/doc/doc"
   source_language: "english"  # Only include articles originally published in English.

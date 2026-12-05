@@ -51,6 +51,8 @@ jobs:
 
       - name: Update news
         id: update-news
+        env:
+          THENEWSAPI_KEY: ${{ secrets.THENEWSAPI_KEY }}
         run: |
           if python -m update_news; then
             echo "did_update=true" >> "$GITHUB_OUTPUT"
@@ -60,14 +62,18 @@ jobs:
             if [ "$update_status" -eq 2 ]; then
               echo "did_update=false" >> "$GITHUB_OUTPUT"
               echo "used_cache_fallback=true" >> "$GITHUB_OUTPUT"
-              echo "::warning::GDELT was rate limited or unavailable. Existing news was preserved; no fresh-update timestamp will be written."
+              echo "::warning::The news provider was rate limited or unavailable. Existing news was preserved; no fresh-update timestamp will be written."
+            elif [ "$update_status" -eq 3 ]; then
+              echo "did_update=true" >> "$GITHUB_OUTPUT"
+              echo "used_cache_fallback=true" >> "$GITHUB_OUTPUT"
+              echo "::warning::Some topics used cached news. New articles from successful topics will be saved; the full-update timestamp will not change."
             else
               exit "$update_status"
             fi
           fi
 
       - name: Update timestamp
-        if: steps.update-news.outputs.did_update == 'true'
+        if: steps.update-news.outputs.did_update == 'true' && steps.update-news.outputs.used_cache_fallback != 'true'
         run: |
           timestamp=$(TZ='Asia/Manila' date +'%Y-%m-%d %I:%M:%S %p')" GMT +8"
           echo "last_updated: \"$timestamp\"" > _data/news_last_updated.yml
@@ -112,7 +118,7 @@ jobs:
           done
 
       - name: Commit timestamp only
-        if: steps.update-news.outputs.did_update == 'true' && steps.verify-news-changed-files.outputs.news_changed == 'false'
+        if: steps.update-news.outputs.did_update == 'true' && steps.update-news.outputs.used_cache_fallback != 'true' && steps.verify-news-changed-files.outputs.news_changed == 'false'
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
@@ -149,11 +155,13 @@ jobs:
         run: |
           echo "## News update summary" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
-          if [ "${{ steps.update-news.outputs.did_update }}" = "true" ]; then
-            echo "GDELT update completed without an API key." >> "$GITHUB_STEP_SUMMARY"
+          if [ "${{ steps.update-news.outputs.did_update }}" = "true" ] && [ "${{ steps.update-news.outputs.used_cache_fallback }}" = "true" ]; then
+            echo ":warning: Partial news update: successful topics were saved, failed topics kept their previous articles, and the full-update timestamp was not changed." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "${{ steps.update-news.outputs.did_update }}" = "true" ]; then
+            echo "News sources were checked and the update timestamp was refreshed." >> "$GITHUB_STEP_SUMMARY"
             echo "The schedule runs every six hours; GitHub may delay scheduled runs during busy periods." >> "$GITHUB_STEP_SUMMARY"
           elif [ "${{ steps.update-news.outputs.used_cache_fallback }}" = "true" ]; then
-            echo ":warning: GDELT was rate limited or unavailable. Existing news was preserved, and no new update time was recorded." >> "$GITHUB_STEP_SUMMARY"
+            echo ":warning: The news provider was rate limited or unavailable. Existing news was preserved, and no new update time was recorded." >> "$GITHUB_STEP_SUMMARY"
             echo "The next scheduled run will try again." >> "$GITHUB_STEP_SUMMARY"
           else
             echo "News update did not complete. Check the Update news step for source or network errors." >> "$GITHUB_STEP_SUMMARY"

@@ -105,7 +105,7 @@ try {
         Pop-Location
     }
 
-    Write-SetupLog -Message "The GDELT news source runs without an API key."
+    Write-SetupLog -Message "TheNewsAPI is used when THENEWSAPI_KEY is configured; GDELT remains the keyless fallback."
 
     $venvPython = Join-Path $resolvedRepoRoot ".venv\Scripts\python.exe"
     if (-not $SkipVenvSetup) {

@@ -82,7 +82,9 @@ DEFAULT_COMBINE_TOPICS_IN_SINGLE_REQUEST = True  # Default to combined requests 
 # API Configuration
 NEWSAPI_BASE_URL = "https://newsapi.org/v2/everything"
 GDELT_DOC_BASE_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
+THENEWSAPI_BASE_URL = "https://api.thenewsapi.com/v1/news/all"
 ENV_VAR_NEWSAPI_KEY = "NEWSAPI_KEY"
+ENV_VAR_THENEWSAPI_KEY = "THENEWSAPI_KEY"
 
 # Metrics tracking
 METRICS_SEPARATOR = "=" * 60
@@ -540,13 +542,16 @@ def process_article(article: Dict, exact_phrase: str, seen_urls: set, config: Di
     else:
         source_name = MSG_DEFAULT_SOURCE
 
-    return {
+    processed_article = {
         "title": article_title,
         "description": description,
         "url": article_url,
         "date": article_date,
         "source": source_name
     }
+    if article.get("language"):
+        processed_article["language"] = str(article["language"])
+    return processed_article
 
 # ============================================================================
 # API REQUEST HANDLING
@@ -620,11 +625,11 @@ def route_article_to_topic(article: Dict, topics_config: Dict[str, Dict], config
     return None
 
 def _redact_api_key_in_text(text: str) -> str:
-    """Redact NewsAPI keys from log text to avoid leaking secrets."""
+    """Redact API tokens from log text to avoid leaking secrets."""
     if not text:
         return text
-    redacted = re.sub(r'([?&]apiKey=)[^&\s]+', r'\1REDACTED', text, flags=re.IGNORECASE)
-    redacted = re.sub(r'("apiKey"\s*:\s*")[^"]+(")', r'\1REDACTED\2', redacted, flags=re.IGNORECASE)
+    redacted = re.sub(r'([?&](?:apiKey|api_token)=)[^&\s]+', r'\1REDACTED', text, flags=re.IGNORECASE)
+    redacted = re.sub(r'("(?:apiKey|api_token)"\s*:\s*")[^"]+(")', r'\1REDACTED\2', redacted, flags=re.IGNORECASE)
     return redacted
 
 def _is_result_limit_error(error_code: str, error_message: str, error_text: str) -> bool:
@@ -898,6 +903,23 @@ def title_contains_exact_phrase(title: str, phrase: str) -> bool:
         return False
     return re.search(rf"(?<!\w){re.escape(phrase.strip())}(?!\w)", title, re.IGNORECASE) is not None
 
+def is_english_language(language: str) -> bool:
+    """Recognize English language codes and names returned by news providers."""
+    normalized = str(language or "").strip().lower()
+    return normalized in {"en", "eng", "english"} or normalized.startswith("en-")
+
+def filter_cached_articles_for_topic(
+    articles: List[Dict], title_query: str
+) -> Tuple[List[Dict], int]:
+    """Keep only cached articles with confirmed English metadata and the topic phrase."""
+    filtered = [
+        article for article in articles
+        if isinstance(article, dict)
+        and is_english_language(article.get("language"))
+        and title_contains_exact_phrase(str(article.get("title") or ""), title_query)
+    ]
+    return filtered, len(articles) - len(filtered)
+
 def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
                      api_call_count: Dict, rate_limited_flag: Dict = None) -> Tuple[List[Dict], bool]:
     """Fetch recent article headlines from GDELT DOC without an API key."""
@@ -995,7 +1017,7 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
         if not isinstance(article, dict):
             continue
         article_language = str(article.get("language") or "").strip().lower()
-        if source_language and article_language and article_language not in language_aliases:
+        if source_language and article_language not in language_aliases:
             filtered_language_count += 1
             continue
         article_title = (article.get("title") or "").strip()
@@ -1013,6 +1035,7 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
             "url": article.get("url") or "",
             "description": article.get("description") or "",
             "publishedAt": published_at,
+            "language": article_language,
             "source": {"name": article.get("domain") or MSG_DEFAULT_SOURCE},
         }
         processed = process_article(
@@ -1033,6 +1056,133 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
     if filtered_title_count:
         logger.info(f"Filtered {filtered_title_count} GDELT result(s) without '{title_query}' in the title for {topic}")
     return processed_articles, True
+
+def fetch_from_thenewsapi(
+    topic: str,
+    api_token: str,
+    config: Dict,
+    metrics: MetricsTracker,
+    api_call_count: Dict,
+) -> Tuple[List[Dict], bool, bool]:
+    """Fetch up to three English articles whose titles contain the topic phrase.
+
+    Returns (processed articles, should_stop_for_rate_limit, fetch_succeeded).
+    The API token is sent only as a request parameter and is never included in logs.
+    """
+    news_sources = get_config_value(config, 'news_sources', {})
+    topic_config = news_sources.get(topic, {})
+    title_query = str(topic_config.get("title_query") or "").strip()
+    if not title_query:
+        logger.warning(f"{MSG_WARNING_NO_TITLE_QUERY} {topic}")
+        return [], False, False
+
+    if not api_token:
+        logger.warning("TheNewsAPI token is not configured")
+        return [], False, False
+
+    max_requests = get_config_value(config, 'thenewsapi.max_requests_per_run', 3)
+    if api_call_count['total'] >= max_requests:
+        logger.warning(f"TheNewsAPI per-run request limit reached ({max_requests})")
+        return [], False, False
+
+    max_articles = min(3, int(get_config_value(config, 'thenewsapi.max_articles_per_request', 3)))
+    lookback_days = max(1, int(get_config_value(config, 'date_range.lookback_days', 1)))
+    published_after = (
+        datetime.now(timezone.utc) - timedelta(days=lookback_days)
+    ).strftime("%Y-%m-%dT%H:%M:%S")
+    params = {
+        "api_token": api_token,
+        "search": f'"{title_query}"',
+        "search_fields": "title",
+        "language": "en",
+        "published_after": published_after,
+        "sort": "published_on",
+        "limit": max_articles,
+    }
+
+    api_call_count['total'] += 1
+    started_at = time.time()
+    timeout = get_config_value(config, 'api.timeout_seconds', DEFAULT_TIMEOUT_SECONDS)
+    try:
+        response = requests.get(
+            get_config_value(config, 'thenewsapi.base_url', THENEWSAPI_BASE_URL),
+            params=params,
+            timeout=timeout,
+            headers={"User-Agent": "deadelacruz.github.io news updater"},
+        )
+        response.raise_for_status()
+        response_data = response.json()
+        if not isinstance(response_data, dict) or not isinstance(response_data.get("data"), list):
+            raise ValueError("TheNewsAPI response did not contain a data list")
+    except requests.exceptions.HTTPError as error:
+        response_time_ms = (time.time() - started_at) * 1000
+        status_code = error.response.status_code if error.response is not None else None
+        metrics.record_api_call(topic, response_time_ms, False)
+        logger.error(f"TheNewsAPI request failed for {topic} (HTTP {status_code or 'unknown'})")
+        return [], status_code == 429, False
+    except (requests.RequestException, ValueError, TypeError) as error:
+        response_time_ms = (time.time() - started_at) * 1000
+        metrics.record_api_call(topic, response_time_ms, False)
+        # Do not print exception text: request exceptions can include the tokenized URL.
+        logger.error(f"TheNewsAPI request failed for {topic} ({type(error).__name__})")
+        return [], False, False
+
+    response_time_ms = (time.time() - started_at) * 1000
+    metrics.record_api_call(topic, response_time_ms, True)
+    raw_articles = response_data["data"][:max_articles]
+    processed_articles = []
+    seen_urls = set()
+    filtered_language_count = 0
+    filtered_title_count = 0
+
+    for article in raw_articles:
+        if not isinstance(article, dict):
+            continue
+        article_language = str(article.get("language") or "").strip().lower()
+        if article_language != "en" and not article_language.startswith("en-"):
+            filtered_language_count += 1
+            metrics.record_article_filtered(topic)
+            continue
+
+        article_title = str(article.get("title") or "").strip()
+        if not title_contains_exact_phrase(article_title, title_query):
+            filtered_title_count += 1
+            metrics.record_article_filtered(topic)
+            continue
+
+        source = article.get("source")
+        if isinstance(source, str):
+            source = {"name": source}
+        elif not isinstance(source, dict):
+            source = {"name": MSG_DEFAULT_SOURCE}
+
+        normalized_article = {
+            "title": article_title,
+            "url": article.get("url") or "",
+            "description": article.get("description") or article.get("snippet") or "",
+            "publishedAt": article.get("published_at"),
+            "language": article_language,
+            "source": source,
+        }
+        processed = process_article(
+            normalized_article,
+            title_query,
+            seen_urls,
+            config,
+            metrics,
+            topic,
+            use_exact_phrase=True,
+        )
+        if processed:
+            processed_articles.append(processed)
+
+    logger.info(f"TheNewsAPI returned {len(raw_articles)} recent English result(s) for {topic}")
+    if filtered_language_count:
+        logger.info(f"Filtered {filtered_language_count} non-English or unknown-language result(s) for {topic}")
+    if filtered_title_count:
+        logger.info(f"Filtered {filtered_title_count} result(s) without '{title_query}' in the title for {topic}")
+    _log_processed_articles(processed_articles, config)
+    return processed_articles, False, True
 
 def fetch_from_newsapi(topic: str, api_key: str, config: Dict, metrics: MetricsTracker, api_call_count: Dict) -> Tuple[List[Dict], bool]:
     """
@@ -1516,7 +1666,8 @@ def process_topic(topic: str, topic_config: Dict, api_key: str, config: Dict, me
         new_articles = []
         is_rate_limited = False
         
-        # Use the selected provider. GDELT needs no secret and includes recent coverage.
+        # Use the selected provider. TheNewsAPI is preferred when its secret is configured;
+        # GDELT remains available as a keyless fallback.
         rate_limited = rate_limited_flag.get('value', False) if rate_limited_flag else False
         provider = get_config_value(config, 'api.provider', 'newsapi').lower()
         fetch_succeeded = True
@@ -1536,6 +1687,33 @@ def process_topic(topic: str, topic_config: Dict, api_key: str, config: Dict, me
                             logger.info(f"No matching recent headlines for {topic}; keeping retained articles")
                 except Exception as fetch_err:
                     logger.error(f"{MSG_ERROR_FETCH_FAILED} for {topic}: {fetch_err}")
+                    fetch_succeeded = False
+        elif provider == "thenewsapi":
+            if rate_limited:
+                logger.warning(f"Skipping TheNewsAPI request for {topic} after a rate limit; keeping cached articles")
+                fetch_succeeded = False
+            elif not api_key:
+                logger.error("TheNewsAPI is selected but THENEWSAPI_KEY is not configured")
+                fetch_succeeded = False
+            else:
+                try:
+                    new_articles, is_rate_limited, fetch_succeeded = fetch_from_thenewsapi(
+                        topic, api_key, config, metrics, api_call_count
+                    )
+                    if is_rate_limited:
+                        if rate_limited_flag:
+                            rate_limited_flag['value'] = True
+                        logger.warning("TheNewsAPI rate limit reached; keeping cached articles for remaining topics")
+                    elif fetch_succeeded and new_articles:
+                        logger.info(MSG_OK_FOUND_ARTICLES.format(
+                            count=len(new_articles), query=topic_config.get("title_query", "")
+                        ))
+                    elif fetch_succeeded:
+                        logger.info(f"No matching recent English headlines for {topic}; keeping retained articles")
+                    else:
+                        logger.warning(f"TheNewsAPI did not return fresh data for {topic}; keeping cached articles")
+                except Exception as fetch_err:
+                    logger.error(f"TheNewsAPI fetch failed for {topic} ({type(fetch_err).__name__})")
                     fetch_succeeded = False
         elif api_key and not rate_limited:
             try:
@@ -1562,6 +1740,19 @@ def process_topic(topic: str, topic_config: Dict, api_key: str, config: Dict, me
             logger.info(MSG_INFO_SKIPPING_API)
         else:
             logger.warning(MSG_WARNING_SKIPPING_NO_KEY.format(topic=topic))
+
+        # Older cached articles were saved without a language field. After a
+        # successful English-only provider response, discard unverifiable or
+        # cross-topic cache entries. On provider failure, preserve the cache.
+        if fetch_succeeded and provider in {"gdelt", "thenewsapi"}:
+            existing_articles, removed_cached_count = filter_cached_articles_for_topic(
+                existing_articles, topic_config.get("title_query", "")
+            )
+            if removed_cached_count:
+                logger.info(
+                    f"Removed {removed_cached_count} cached article(s) without confirmed English language "
+                    f"or the exact topic phrase for {topic}"
+                )
         
         # Merge, filter, and save articles using shared function
         success, article_count = merge_filter_and_save_articles(
@@ -1593,10 +1784,20 @@ def main() -> int:
     logger.info(MSG_INFO_FETCHING_DYNAMIC)
     logger.info(MSG_INFO_DATE_RANGE.format(days=lookback_days, from_date=date_range[0], to_date=date_range[1]) + "\n")
     
-    # Check for NewsAPI key in environment variable
-    api_key = os.environ.get(ENV_VAR_NEWSAPI_KEY)
+    # Prefer TheNewsAPI when its repository secret is available. Without it,
+    # fall back to GDELT so local runs and scheduled jobs remain keyless.
     provider = get_config_value(config, 'api.provider', 'newsapi').lower()
-    
+    if provider == "thenewsapi":
+        api_key = os.environ.get(ENV_VAR_THENEWSAPI_KEY)
+        if not api_key:
+            logger.warning("THENEWSAPI_KEY is not configured; using GDELT as the keyless fallback")
+            provider = "gdelt"
+            config.setdefault("api", {})["provider"] = provider
+    elif provider == "newsapi":
+        api_key = os.environ.get(ENV_VAR_NEWSAPI_KEY)
+    else:
+        api_key = None
+
     if provider == "newsapi" and not api_key:
         logger.warning(MSG_WARNING_NO_KEY_ENV)
         logger.info(MSG_INFO_SET_KEY)
@@ -1802,25 +2003,26 @@ def main() -> int:
         json_path = get_config_value(config, 'metrics.json_output_path', DEFAULT_METRICS_JSON_PATH)
         metrics.export_to_json(json_path)
 
-    # Return a distinct status when every topic safely fell back to existing cache.
-    # The workflow can report degraded service without stamping stale data as fresh.
-    if provider == "gdelt" and topics_list:
+    # Return distinct statuses for a full cache fallback and a partial refresh.
+    # The workflow can keep new articles from successful topics without stamping
+    # a partially stale set of feeds as fully fresh.
+    if provider in {"gdelt", "thenewsapi"} and topics_list:
         all_cached_feeds_preserved = all(
             topic in metrics.cached_topics and topic in metrics.saved_topics
             for topic, _ in topics_list
         )
-        no_successful_fetches = all(
-            metrics.topic_metrics[topic]['api_errors'] >= metrics.topic_metrics[topic]['api_calls']
-            and metrics.topic_metrics[topic]['api_calls'] > 0
+        total_api_calls = sum(metrics.topic_metrics[topic]['api_calls'] for topic, _ in topics_list)
+        successful_api_calls = sum(
+            max(0, metrics.topic_metrics[topic]['api_calls'] - metrics.topic_metrics[topic]['api_errors'])
             for topic, _ in topics_list
-        ) or (
-            rate_limited_flag['value']
-            and not any(metrics.topic_metrics[topic]['api_calls'] > metrics.topic_metrics[topic]['api_errors']
-                        for topic, _ in topics_list)
         )
-        if all_cached_feeds_preserved and no_successful_fetches:
-            return 2
-        if total_api_errors >= len(topics_list):
+        if total_api_errors > 0:
+            if successful_api_calls > 0:
+                return 3
+            if all_cached_feeds_preserved and total_api_calls > 0:
+                return 2
+            return 1
+        if error_count > 0:
             return 1
 
     return 0
