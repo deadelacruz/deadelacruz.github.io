@@ -38,7 +38,7 @@ gdelt:
   source_language: "english"  # Only include articles originally published in English.
   timespan: "1d"  # Fetch the latest 24 hours on every scheduled run.
   max_records: 75  # GDELT returns up to 250 records per request.
-  retry_delay_seconds: 6  # Retry once after the public endpoint's rate-limit window.
+  retry_delay_seconds: 30  # Wait longer before retrying the public endpoint after HTTP 429.
 
 # Date Range Configuration
 date_range:

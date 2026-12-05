@@ -324,6 +324,13 @@ class MetricsTracker:
             'api_errors': 0,
             'response_time_ms': []
         })
+        self.cached_topics = set()
+        self.saved_topics = set()
+
+    def record_cached_articles(self, topic: str, count: int):
+        """Record that a topic has cached articles available for outage fallback."""
+        if count > 0:
+            self.cached_topics.add(topic)
     
     def record_api_call(self, topic: str, response_time_ms: float, success: bool = True):
         """Record an API call with response time."""
@@ -343,6 +350,7 @@ class MetricsTracker:
     def record_article_saved(self, topic: str, count: int):
         """Record that articles were saved."""
         self.topic_metrics[topic]['articles_saved'] = count
+        self.saved_topics.add(topic)
     
     def get_total_time(self) -> float:
         """Get total execution time in seconds."""
@@ -891,7 +899,7 @@ def title_contains_exact_phrase(title: str, phrase: str) -> bool:
     return re.search(rf"(?<!\w){re.escape(phrase.strip())}(?!\w)", title, re.IGNORECASE) is not None
 
 def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
-                     api_call_count: Dict) -> Tuple[List[Dict], bool]:
+                     api_call_count: Dict, rate_limited_flag: Dict = None) -> Tuple[List[Dict], bool]:
     """Fetch recent article headlines from GDELT DOC without an API key."""
     news_sources = get_config_value(config, 'news_sources', {})
     topic_config = news_sources.get(topic, {})
@@ -921,10 +929,11 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
     url = get_config_value(config, 'gdelt.base_url', GDELT_DOC_BASE_URL)
     timeout = get_config_value(config, 'api.timeout_seconds', DEFAULT_TIMEOUT_SECONDS)
     started_at = time.time()
-    retry_delay = get_config_value(config, 'gdelt.retry_delay_seconds', 6)
+    retry_delay = get_config_value(config, 'gdelt.retry_delay_seconds', 30)
     response_data = None
     articles = None
     fetch_error = None
+    retrying_after_rate_limit = False
 
     for attempt in range(2):
         api_call_count['total'] += 1
@@ -935,15 +944,23 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
                 timeout=timeout,
                 headers={"User-Agent": "deadelacruz.github.io news updater"},
             )
-            if response.status_code == 429 and attempt == 0:
-                retry_after = response.headers.get("Retry-After", "")
-                try:
-                    retry_delay = max(retry_delay, int(retry_after))
-                except (TypeError, ValueError):
-                    pass
-                logger.warning(f"GDELT rate limited {topic}; retrying after {retry_delay} seconds")
-                time.sleep(retry_delay)
-                continue
+            if response.status_code == 429:
+                if attempt == 0:
+                    retrying_after_rate_limit = True
+                    retry_after = response.headers.get("Retry-After", "")
+                    try:
+                        retry_delay = max(retry_delay, int(retry_after))
+                    except (TypeError, ValueError):
+                        pass
+                    logger.warning(f"GDELT rate limited {topic}; retrying once after {retry_delay} seconds")
+                    time.sleep(retry_delay)
+                    continue
+
+                if rate_limited_flag is not None:
+                    rate_limited_flag['value'] = True
+                fetch_error = requests.HTTPError(f"GDELT returned HTTP 429 for {topic} after retry")
+                logger.warning("GDELT rate limit persists; remaining topic requests will use cached news")
+                break
 
             response.raise_for_status()
             response_data = response.json()
@@ -955,6 +972,9 @@ def fetch_from_gdelt(topic: str, config: Dict, metrics: MetricsTracker,
             break
         except (requests.RequestException, ValueError) as error:
             fetch_error = error
+            if retrying_after_rate_limit and rate_limited_flag is not None:
+                rate_limited_flag['value'] = True
+                logger.warning("GDELT retry after HTTP 429 did not recover; remaining topic requests will use cached news")
             break
 
     if articles is None:
@@ -1492,6 +1512,7 @@ def process_topic(topic: str, topic_config: Dict, api_key: str, config: Dict, me
             return False, False
         if existing_articles:
             logger.info(f"   {MSG_INFO_LOADED_CACHED.format(count=len(existing_articles))}")
+            metrics.record_cached_articles(topic, len(existing_articles))
         new_articles = []
         is_rate_limited = False
         
@@ -1500,15 +1521,22 @@ def process_topic(topic: str, topic_config: Dict, api_key: str, config: Dict, me
         provider = get_config_value(config, 'api.provider', 'newsapi').lower()
         fetch_succeeded = True
         if provider == "gdelt":
-            try:
-                new_articles, fetch_succeeded = fetch_from_gdelt(topic, config, metrics, api_call_count)
-                if new_articles:
-                    logger.info(MSG_OK_FOUND_ARTICLES.format(count=len(new_articles), query=topic_config.get("title_query", "")))
-                elif fetch_succeeded:
-                    logger.info(f"No matching recent headlines for {topic}; keeping retained articles")
-            except Exception as fetch_err:
-                logger.error(f"{MSG_ERROR_FETCH_FAILED} for {topic}: {fetch_err}")
+            if rate_limited:
+                logger.warning(f"Skipping GDELT request for {topic} after rate limit; keeping cached articles")
                 fetch_succeeded = False
+            else:
+                try:
+                    new_articles, fetch_succeeded = fetch_from_gdelt(
+                        topic, config, metrics, api_call_count, rate_limited_flag
+                    )
+                    if fetch_succeeded:
+                        if new_articles:
+                            logger.info(MSG_OK_FOUND_ARTICLES.format(count=len(new_articles), query=topic_config.get("title_query", "")))
+                        else:
+                            logger.info(f"No matching recent headlines for {topic}; keeping retained articles")
+                except Exception as fetch_err:
+                    logger.error(f"{MSG_ERROR_FETCH_FAILED} for {topic}: {fetch_err}")
+                    fetch_succeeded = False
         elif api_key and not rate_limited:
             try:
                 new_articles, is_rate_limited = fetch_from_newsapi(topic, api_key, config, metrics, api_call_count)
@@ -1774,10 +1802,26 @@ def main() -> int:
         json_path = get_config_value(config, 'metrics.json_output_path', DEFAULT_METRICS_JSON_PATH)
         metrics.export_to_json(json_path)
 
-    # Keep the workflow green on partial outages, but do not stamp entirely stale
-    # cached data as freshly checked when every GDELT request failed.
-    if provider == "gdelt" and topics_list and total_api_errors >= len(topics_list):
-        return 1
+    # Return a distinct status when every topic safely fell back to existing cache.
+    # The workflow can report degraded service without stamping stale data as fresh.
+    if provider == "gdelt" and topics_list:
+        all_cached_feeds_preserved = all(
+            topic in metrics.cached_topics and topic in metrics.saved_topics
+            for topic, _ in topics_list
+        )
+        no_successful_fetches = all(
+            metrics.topic_metrics[topic]['api_errors'] >= metrics.topic_metrics[topic]['api_calls']
+            and metrics.topic_metrics[topic]['api_calls'] > 0
+            for topic, _ in topics_list
+        ) or (
+            rate_limited_flag['value']
+            and not any(metrics.topic_metrics[topic]['api_calls'] > metrics.topic_metrics[topic]['api_errors']
+                        for topic, _ in topics_list)
+        )
+        if all_cached_feeds_preserved and no_successful_fetches:
+            return 2
+        if total_api_errors >= len(topics_list):
+            return 1
 
     return 0
 

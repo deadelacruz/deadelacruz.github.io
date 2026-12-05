@@ -52,8 +52,19 @@ jobs:
       - name: Update news
         id: update-news
         run: |
-          python -m update_news
-          echo "did_update=true" >> "$GITHUB_OUTPUT"
+          if python -m update_news; then
+            echo "did_update=true" >> "$GITHUB_OUTPUT"
+            echo "used_cache_fallback=false" >> "$GITHUB_OUTPUT"
+          else
+            update_status=$?
+            if [ "$update_status" -eq 2 ]; then
+              echo "did_update=false" >> "$GITHUB_OUTPUT"
+              echo "used_cache_fallback=true" >> "$GITHUB_OUTPUT"
+              echo "::warning::GDELT was rate limited or unavailable. Existing news was preserved; no fresh-update timestamp will be written."
+            else
+              exit "$update_status"
+            fi
+          fi
 
       - name: Update timestamp
         if: steps.update-news.outputs.did_update == 'true'
@@ -141,6 +152,9 @@ jobs:
           if [ "${{ steps.update-news.outputs.did_update }}" = "true" ]; then
             echo "GDELT update completed without an API key." >> "$GITHUB_STEP_SUMMARY"
             echo "The schedule runs every six hours; GitHub may delay scheduled runs during busy periods." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "${{ steps.update-news.outputs.used_cache_fallback }}" = "true" ]; then
+            echo ":warning: GDELT was rate limited or unavailable. Existing news was preserved, and no new update time was recorded." >> "$GITHUB_STEP_SUMMARY"
+            echo "The next scheduled run will try again." >> "$GITHUB_STEP_SUMMARY"
           else
             echo "News update did not complete. Check the Update news step for source or network errors." >> "$GITHUB_STEP_SUMMARY"
           fi
