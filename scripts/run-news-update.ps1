@@ -224,18 +224,26 @@ try {
         Invoke-External -FilePath $gitExe -Arguments @("pull", "--rebase", "origin", $Branch) -Description "Pulling latest commits (rebase fallback)"
     }
 
-    Invoke-External -FilePath $pythonExe -Arguments @("-m", "update_news") -Description "Running news updater"
-
-    try {
-        $manilaTimeZone = [System.TimeZoneInfo]::FindSystemTimeZoneById("Singapore Standard Time")
-        $manilaTime = [System.TimeZoneInfo]::ConvertTime((Get-Date), $manilaTimeZone)
-    } catch {
-        $manilaTime = (Get-Date).ToUniversalTime().AddHours(8)
+    Invoke-External -FilePath $pythonExe -Arguments @("-m", "update_news") -Description "Running news updater" -AllowFailure
+    $newsUpdateStatus = $script:LastExternalExitCode
+    if ($newsUpdateStatus -notin @(0, 2, 3)) {
+        throw "News updater failed with exit code $newsUpdateStatus."
     }
-    $timestampText = $manilaTime.ToString("yyyy-MM-dd hh:mm:ss tt") + " GMT +8"
-    $timestampFile = Join-Path $resolvedRepoRoot "_data/news_last_updated.yml"
-    Set-Content -Path $timestampFile -Value "last_updated: `"$timestampText`"" -Encoding UTF8
-    Write-Log -Message "Updated timestamp file: $timestampText"
+
+    if ($newsUpdateStatus -eq 0) {
+        try {
+            $manilaTimeZone = [System.TimeZoneInfo]::FindSystemTimeZoneById("Singapore Standard Time")
+            $manilaTime = [System.TimeZoneInfo]::ConvertTime((Get-Date), $manilaTimeZone)
+        } catch {
+            $manilaTime = (Get-Date).ToUniversalTime().AddHours(8)
+        }
+        $timestampText = $manilaTime.ToString("yyyy-MM-dd hh:mm:ss tt") + " GMT +8"
+        $timestampFile = Join-Path $resolvedRepoRoot "_data/news_last_updated.yml"
+        Set-Content -Path $timestampFile -Value "last_updated: `"$timestampText`"" -Encoding UTF8
+        Write-Log -Message "Updated timestamp file: $timestampText"
+    } else {
+        Write-Log -Level "WARN" -Message "News fetch was degraded; expired articles were pruned and the full-update timestamp was left unchanged."
+    }
 
     Invoke-External -FilePath $gitExe -Arguments @("add", "_data/news", "_data/news_last_updated.yml") -Description "Staging news updates"
 

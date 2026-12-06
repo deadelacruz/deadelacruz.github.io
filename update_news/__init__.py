@@ -57,7 +57,7 @@ DATETIME_FORMAT = "%Y-%m-%d %H:%M:%S"
 # Default values (used if config file is missing)
 DEFAULT_LOOKBACK_DAYS = 30
 DEFAULT_EXCLUDE_TODAY_OFFSET = 1
-DEFAULT_RETENTION_DAYS = 60
+DEFAULT_RETENTION_DAYS = 10
 DEFAULT_TIMEOUT_SECONDS = 15
 DEFAULT_MAX_PAGE_SIZE = 100
 DEFAULT_MAX_PAGES = 5
@@ -551,6 +551,8 @@ def process_article(article: Dict, exact_phrase: str, seen_urls: set, config: Di
     }
     if article.get("language"):
         processed_article["language"] = str(article["language"])
+    if isinstance(published_at, str) and published_at:
+        processed_article["published_at"] = published_at
     return processed_article
 
 # ============================================================================
@@ -1469,10 +1471,29 @@ def filter_articles_by_retention(news_items: List[Dict], retention_days: int) ->
     if not news_items or retention_days <= 0:
         return news_items
     
-    cutoff_date = (datetime.now(timezone.utc) - timedelta(days=retention_days)).date()
+    now_utc = datetime.now(timezone.utc)
+    cutoff_datetime = now_utc - timedelta(days=retention_days)
+    # Legacy entries have only a date. Use the last N calendar dates for those;
+    # newer entries use their full timestamp for a precise rolling window.
+    cutoff_date = now_utc.date() - timedelta(days=retention_days - 1)
     filtered_items = []
     
     for item in news_items:
+        published_at = item.get("published_at")
+        if published_at:
+            try:
+                published_datetime = datetime.fromisoformat(
+                    str(published_at).replace("Z", "+00:00")
+                )
+                if published_datetime.tzinfo is None:
+                    published_datetime = published_datetime.replace(tzinfo=timezone.utc)
+                if published_datetime.astimezone(timezone.utc) >= cutoff_datetime:
+                    filtered_items.append(item)
+                continue
+            except (ValueError, TypeError):
+                # Fall back to the stored date when the optional timestamp is malformed.
+                pass
+
         article_date_str = item.get("date", "")
         if not article_date_str:
             continue
@@ -1551,33 +1572,22 @@ def merge_filter_and_save_articles(topic: str, topic_config: Dict, existing_arti
     else:
         filtered_articles = []
     
-    # Save the merged and filtered articles
-    # IMPORTANT: Don't overwrite with empty list if we have cached articles!
+    # Save the merged and filtered articles, including an empty list when every
+    # cached item has expired. This ensures stale articles disappear from Pages.
     try:
-        # Only save if we have articles OR if this is a fresh start (no cached articles)
-        if filtered_articles or not existing_articles:
-            success = update_news_file(topic, filtered_articles)
-            if success:
-                metrics.record_article_saved(topic, len(filtered_articles))
-                if filtered_articles:
-                    logger.info(MSG_OK_SAVED.format(count=len(filtered_articles), file=f"{topic}.yml"))
-                else:
-                    logger.info(MSG_INFO_NO_ARTICLES_SAVE)
-                return True, len(filtered_articles)
+        success = update_news_file(topic, filtered_articles)
+        if success:
+            metrics.record_article_saved(topic, len(filtered_articles))
+            if filtered_articles:
+                logger.info(MSG_OK_SAVED.format(count=len(filtered_articles), file=f"{topic}.yml"))
             else:
-                logger.error(f"{MSG_ERROR_SAVE_FAILED} for {topic}")
-                return False, 0
+                logger.info(MSG_INFO_NO_ARTICLES_SAVE)
+            return True, len(filtered_articles)
         else:
-            # API failed but we have cached articles - preserve them, don't overwrite
-            logger.info(MSG_INFO_PRESERVING_CACHED.format(count=len(existing_articles)))
-            metrics.record_article_saved(topic, len(existing_articles))
-            return True, len(existing_articles)
+            logger.error(f"{MSG_ERROR_SAVE_FAILED} for {topic}")
+            return False, 0
     except Exception as save_err:
         logger.error(f"{MSG_ERROR_SAVE_FAILED} for {topic}: {save_err}")
-        # If we have cached articles, still return success (graceful degradation)
-        if existing_articles:
-            logger.info(MSG_INFO_CACHED_AVAILABLE)
-            return True, len(existing_articles)
         return False, 0
 
 def update_news_file(topic: str, news_items: List[Dict]) -> bool:
@@ -2007,8 +2017,8 @@ def main() -> int:
     # The workflow can keep new articles from successful topics without stamping
     # a partially stale set of feeds as fully fresh.
     if provider in {"gdelt", "thenewsapi"} and topics_list:
-        all_cached_feeds_preserved = all(
-            topic in metrics.cached_topics and topic in metrics.saved_topics
+        all_feeds_saved = all(
+            topic in metrics.saved_topics
             for topic, _ in topics_list
         )
         total_api_calls = sum(metrics.topic_metrics[topic]['api_calls'] for topic, _ in topics_list)
@@ -2018,8 +2028,8 @@ def main() -> int:
         )
         if total_api_errors > 0:
             if successful_api_calls > 0:
-                return 3
-            if all_cached_feeds_preserved and total_api_calls > 0:
+                return 3 if all_feeds_saved else 1
+            if all_feeds_saved and total_api_calls > 0:
                 return 2
             return 1
         if error_count > 0:

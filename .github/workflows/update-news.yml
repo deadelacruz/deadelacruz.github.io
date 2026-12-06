@@ -60,9 +60,9 @@ jobs:
           else
             update_status=$?
             if [ "$update_status" -eq 2 ]; then
-              echo "did_update=false" >> "$GITHUB_OUTPUT"
+              echo "did_update=true" >> "$GITHUB_OUTPUT"
               echo "used_cache_fallback=true" >> "$GITHUB_OUTPUT"
-              echo "::warning::The news provider was rate limited or unavailable. Existing news was preserved; no fresh-update timestamp will be written."
+              echo "::warning::All news requests failed. In-window cached articles were kept, expired articles were removed, and no fresh-update timestamp will be written."
             elif [ "$update_status" -eq 3 ]; then
               echo "did_update=true" >> "$GITHUB_OUTPUT"
               echo "used_cache_fallback=true" >> "$GITHUB_OUTPUT"
@@ -156,7 +156,7 @@ jobs:
           echo "## News update summary" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
           if [ "${{ steps.update-news.outputs.did_update }}" = "true" ] && [ "${{ steps.update-news.outputs.used_cache_fallback }}" = "true" ]; then
-            echo ":warning: Partial news update: successful topics were saved, failed topics kept their previous articles, and the full-update timestamp was not changed." >> "$GITHUB_STEP_SUMMARY"
+            echo ":warning: News update was degraded: successful topics were saved, failed topics kept in-window cached articles, articles older than 10 days were removed, and the full-update timestamp was not changed." >> "$GITHUB_STEP_SUMMARY"
           elif [ "${{ steps.update-news.outputs.did_update }}" = "true" ]; then
             echo "News sources were checked and the update timestamp was refreshed." >> "$GITHUB_STEP_SUMMARY"
             echo "The schedule runs every six hours; GitHub may delay scheduled runs during busy periods." >> "$GITHUB_STEP_SUMMARY"

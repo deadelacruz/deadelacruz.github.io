@@ -20,9 +20,9 @@ It ships with a dynamic news system, blog, gallery, and deployment tooling that 
 - Topics are defined in `_data/news_config.yml` (Deep Learning, Machine Learning, Artificial Intelligence by default).  
 - **Free provider**: TheNewsAPI's free plan currently allows 25 requests per day and up to 3 articles per request. Three topics checked every six hours use about 12 requests daily. See [current pricing](https://www.thenewsapi.com/pricing).
 - **English title filtering**: requests ask for English and search titles only; the updater also checks the returned language and exact topic phrase locally.
-- **No-key fallback**: GDELT is used when `THENEWSAPI_KEY` is not configured. Cached headlines are preserved if a provider fails.
+- **No-key fallback**: GDELT is used when `THENEWSAPI_KEY` is not configured. In-window cached headlines are preserved if a provider fails.
 - Articles are fetched with `update_news.py`, deduplicated, stored under `_data/news/*.yml`, and rendered by the Jekyll UI.
-- **Graceful failures**: Cached articles are preserved when the source is temporarily unavailable.
+- **Graceful failures**: In-window cached articles are preserved when the source is temporarily unavailable; expired articles are removed even during an outage.
 - **Reader-friendly pagination**: The UI shows 10 articles per page by default (configurable via `_data/news_config.yml -> ui.articles_per_page`) and provides Previous/Next controls that automatically scroll the reader back to the start of the news section when navigating between pages.  
 - Comprehensive logging, metrics (`_data/news_metrics.json`), and JSON/YAML outputs ensure transparency.
 
@@ -77,7 +77,7 @@ Data lands in `_data/news/<topic>.yml`. Rebuild the Jekyll site to see the cards
 2. Open this GitHub repository's **Settings → Secrets and variables → Actions**.
 3. Select **New repository secret**, set the name to `THENEWSAPI_KEY`, and paste the token as its value.
 
-The workflow reads the token as a secret and does not store it in the repository. The free plan currently allows 25 requests daily, so avoid frequent manual workflow runs. If the secret is absent, GDELT remains the no-key fallback. If a provider fails, the workflow keeps cached news and does not mark stale data as fresh. If only some topics update, their new articles are still saved while the full-update timestamp stays unchanged.
+The workflow reads the token as a secret and does not store it in the repository. The free plan currently allows 25 requests daily, so avoid frequent manual workflow runs. If the secret is absent, GDELT remains the no-key fallback. A provider failure preserves cached articles within the 10-day window, removes expired articles, and leaves the update timestamp unchanged. If only some topics update, their new articles are still saved while the full-update timestamp stays unchanged.
 
 The [API documentation](https://www.thenewsapi.com/documentation) describes the English-language and title-only search parameters. TheNewsAPI's free plan and terms can change; its terms currently limit use to personal, non-commercial projects.
 
@@ -196,7 +196,7 @@ Notes:
   - **English title-only topic search** with TheNewsAPI and a keyless GDELT fallback
   - **Frequent automation**: GitHub Actions checks for news every six hours
   - **Rate limiting**: Spaces topic requests and preserves cached articles on source errors
-  - **Article deduplication** and retention period filtering (default: 90 days)
+  - **Article deduplication** and rolling retention (10 days)
   - **Comprehensive logging** & metrics (`_data/news_metrics.json`) with per-topic statistics
   - **Python CLI entry point** with graceful error handling and exit codes
   - **GitHub Actions automation** (runs every six hours)
