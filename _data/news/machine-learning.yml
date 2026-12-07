@@ -1,4 +1,33 @@
 news_items:
+- title: Machine Learning Blog | ML@CMU | Carnegie Mellon University
+  description: CMU researchers are presenting 246 papers at the Fortieth Annual Conference
+    on Neural Information Processing Systems (NeurIPS 2026), held from December 6-12
+    at ...
+  url: https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/
+  date: '2026-12-07'
+  source: blog.ml.cmu.edu
+  language: en
+  published_at: '2026-12-07T02:54:52.000000Z'
+- title: Temporal validation of machine learning models for air quality index classification
+    and short-term forecasting
+  description: Ambient air pollution causes an estimated 4.2 million premature deaths
+    worldwide each year, and converting noisy, incomplete multi-sensor measurements
+    into reli...
+  url: https://www.nature.com/articles/s41598-026-79599-4?error=cookies_not_supported&code=c85673c4-6293-403c-b60a-4b47172a4ba9
+  date: '2026-12-07'
+  source: nature.com
+  language: en
+  published_at: '2026-12-07T00:00:00.000000Z'
+- title: Ground-level ozone prediction using Bayesian-optimized machine learning across
+    parametric, temporal, CEEMDAN-based, and cross-station scenarios
+  description: Ground-level ozone (O3) has emerged as a major urban air pollutant
+    owing to its adverse impacts on human health and ecosystems, yet accurate and
+    generalizable p...
+  url: https://www.nature.com/articles/s41598-026-83377-7?error=cookies_not_supported&code=73005c1b-d274-4eae-b137-d21463d70bf3
+  date: '2026-12-07'
+  source: nature.com
+  language: en
+  published_at: '2026-12-07T00:00:00.000000Z'
 - title: An Introductory Machine Learning Book For Physicists And Astronomers
   description: No description available.
   url: https://science20.com/tommaso_dorigo/an_introductory_machine_learning_book_for_physicists_and_astronomers-256806
