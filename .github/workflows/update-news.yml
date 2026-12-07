@@ -1,6 +1,13 @@
 name: Update News Every 6 Hours
 
 on:
+  push:
+    branches:
+      - master
+    paths:
+      - ".github/workflows/update-news.yml"
+      - "_data/news_config.yml"
+      - "update_news/**"
   schedule:
     # Run four times daily, away from the top of the hour.
     - cron: '17 */6 * * *'
