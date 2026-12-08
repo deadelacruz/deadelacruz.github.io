@@ -1,1 +1,10 @@
-news_items: []
+news_items:
+- title: '[2612.07085] Forecasting Global Ocean Eddies with Physics-Informed Deep
+    Learning'
+  description: 'Abstract page for arXiv paper 2612.07085: Forecasting Global Ocean
+    Eddies with Physics-Informed Deep Learning'
+  url: https://arxiv.org/abs/2612.07085
+  date: '2026-12-07'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-07T05:00:00.000000Z'
