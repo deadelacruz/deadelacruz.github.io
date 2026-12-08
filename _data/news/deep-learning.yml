@@ -1,4 +1,24 @@
 news_items:
+- title: 'CNN-ResLSTM-ConNet: a novel hybrid deep learning model for peak electricity
+    demand forecasting of national grid'
+  description: Precise forecasting of daily peak electricity demand is fundamental
+    for ensuring the stability, economic operation, and strategic planning of a national
+    power g...
+  url: https://www.nature.com/articles/s41598-026-81363-7?error=cookies_not_supported&code=4bca2a2d-2d9c-4ed0-8a2f-1887a6de9352
+  date: '2026-12-08'
+  source: nature.com
+  language: en
+  published_at: '2026-12-08T00:00:00.000000Z'
+- title: Vascular age estimation from radial pressure waveforms using multi-task deep
+    learning with in silico model-based pretraining
+  description: Vascular age (VA) is the chronological age that best matches an individual's
+    arterial stiffness, and it gives an intuitive indicator of cardiovascular risk.
+    How...
+  url: https://pubmed.ncbi.nlm.nih.gov/43151178/
+  date: '2026-12-08'
+  source: ncbi.nlm.nih.gov
+  language: en
+  published_at: '2026-12-08T11:00:00.000000Z'
 - title: '[2612.07085] Forecasting Global Ocean Eddies with Physics-Informed Deep
     Learning'
   description: 'Abstract page for arXiv paper 2612.07085: Forecasting Global Ocean
