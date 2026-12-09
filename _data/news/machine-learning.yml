@@ -1,4 +1,21 @@
 news_items:
+- title: '[2612.13271] Quantum number based machine learning of observables'
+  description: 'Abstract page for arXiv paper 2612.13271: Quantum number based machine
+    learning of observables'
+  url: https://arxiv.org/abs/2612.13271
+  date: '2026-12-09'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-09T05:00:00.000000Z'
+- title: '[2502.08440] Scenario Analysis with Multivariate Bayesian Machine Learning
+    Models'
+  description: 'Abstract page for arXiv paper 2502.08440: Scenario Analysis with Multivariate
+    Bayesian Machine Learning Models'
+  url: https://arxiv.org/abs/2502.08440
+  date: '2026-12-09'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-09T05:00:00.000000Z'
 - title: Machine learning threat detection in Elastic Security
   description: Elastic Security has seven prebuilt integrations for machine learning
     threat detection, 60 detection rules behind them, and no training data for you

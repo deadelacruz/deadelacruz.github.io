@@ -1,4 +1,29 @@
 news_items:
+- title: '[2612.12284] The Nature of Optimization in Deep Learning'
+  description: 'Abstract page for arXiv paper 2612.12284: The Nature of Optimization
+    in Deep Learning'
+  url: https://arxiv.org/abs/2612.12284
+  date: '2026-12-09'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-09T05:00:00.000000Z'
+- title: '[2612.13660] Why Does Deep Learning Generalize? Coherent Fitting'
+  description: 'Abstract page for arXiv paper 2612.13660: Why Does Deep Learning Generalize?
+    Coherent Fitting'
+  url: https://arxiv.org/abs/2612.13660
+  date: '2026-12-09'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-09T05:00:00.000000Z'
+- title: '[2612.10988] Repurposing Microcontroller Graphics Engines for Deep Learning
+    Inference'
+  description: 'Abstract page for arXiv paper 2612.10988: Repurposing Microcontroller
+    Graphics Engines for Deep Learning Inference'
+  url: https://arxiv.org/abs/2612.10988
+  date: '2026-12-09'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-09T05:00:00.000000Z'
 - title: 'CNN-ResLSTM-ConNet: a novel hybrid deep learning model for peak electricity
     demand forecasting of national grid'
   description: Precise forecasting of daily peak electricity demand is fundamental

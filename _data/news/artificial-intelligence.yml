@@ -1,4 +1,13 @@
 news_items:
+- title: Could artificial intelligence take the learning out of education?
+  description: What does it mean to know something? Studies from schools and colleges
+    suggest that heavy AI use is sharply reducing learning. Genuine learning requires
+    struggl...
+  url: https://www.livemint.com/opinion/online-views/could-artificial-intelligence-take-the-learning-out-of-education-11796729103622.html
+  date: '2026-12-09'
+  source: livemint.com
+  language: en
+  published_at: '2026-12-09T06:31:11.000000Z'
 - title: 'Agentic AI: How Artificial Intelligence Could Transform Retail and Consumer
     Spending'
   description: 'During their recent episode, Taylor, Carlisle, and Ted Wagenknecht
@@ -18,6 +27,15 @@ news_items:
   source: indiatoday.intoday.in
   language: en
   published_at: '2026-12-08T13:59:15.000000Z'
+- title: Enigma’s lesson for artificial intelligence
+  description: One of the most consequential intelligence achievements of World War
+    II rested not only on the Allies' ability to read German encryption, but on Germany's
+    conti...
+  url: https://www.washingtontimes.com/news/2026/dec/8/enigmas-lesson-artificial-intelligence/
+  date: '2026-12-08'
+  source: washingtontimes.com
+  language: en
+  published_at: '2026-12-08T22:15:13.000000Z'
 - title: How To Combat The Covert Use Of Artificial Intelligence
   description: Clearly communicate your intentions to employees. Address their fears
     of job loss, highlight the advantages of the new solution and dispel any doubts.
