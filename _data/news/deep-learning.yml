@@ -1,4 +1,32 @@
 news_items:
+- title: '[2612.14083] Creation Method of Komorebi Design Using Deep Learning and
+    Evolutionary Algorithm'
+  description: 'Abstract page for arXiv paper 2612.14083: Creation Method of Komorebi
+    Design Using Deep Learning and Evolutionary Algorithm'
+  url: https://arxiv.org/abs/2612.14083
+  date: '2026-12-10'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-10T05:00:00.000000Z'
+- title: Deep learning-driven interactive digital media scene layout and aesthetic
+    assessment system
+  description: Manual scene layout in digital media production is slow, drifts in
+    style between iterations, and gives designers little quantitative purchase on
+    aesthetic quali...
+  url: https://www.nature.com/articles/s41598-026-81714-4?error=cookies_not_supported&code=74084141-a1f0-4dee-b078-3b3e120cc69e
+  date: '2026-12-10'
+  source: nature.com
+  language: en
+  published_at: '2026-12-10T00:00:00.000000Z'
+- title: '[2612.05555] A Deep Learning Benchmark of Geometric Crack-Width Estimators
+    for Concrete Inspection'
+  description: 'Abstract page for arXiv paper 2612.05555: A Deep Learning Benchmark
+    of Geometric Crack-Width Estimators for Concrete Inspection'
+  url: https://arxiv.org/abs/2612.05555
+  date: '2026-12-10'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-10T05:00:00.000000Z'
 - title: '[2612.12284] The Nature of Optimization in Deep Learning'
   description: 'Abstract page for arXiv paper 2612.12284: The Nature of Optimization
     in Deep Learning'

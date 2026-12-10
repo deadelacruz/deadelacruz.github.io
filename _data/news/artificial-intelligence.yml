@@ -1,4 +1,30 @@
 news_items:
+- title: Mastering Artificial Intelligence
+  description: AIs are merely tools, not oracles, so you need to treat them with the
+    same skepticism as any other source. Remember these systems are built by corporate
+    empires...
+  url: https://wattsupwiththat.com/2026/12/10/mastering-artificial-intelligence/
+  date: '2026-12-10'
+  source: wattsupwiththat.com
+  language: en
+  published_at: '2026-12-10T18:04:00.000000Z'
+- title: A Pause on Artificial Intelligence Is Not a Policy
+  description: Raising the temperature further in the artificial intelligence (AI)
+    policy debate, Sen. Bernie Sanders (I-Vt.) recently declared that “AI is a national
+    emerge...
+  url: https://www.realclearmarkets.com/articles/2026/12/10/a_pause_on_artificial_intelligence_is_not_a_policy_1225554.html
+  date: '2026-12-10'
+  source: realclearmarkets.com
+  language: en
+  published_at: '2026-12-10T06:00:00.000000Z'
+- title: Religious Leaders Warn Delaware Against Giving Artificial Intelligence Personhood
+  description: Religious leaders in Delaware oppose granting AI legal personhood,
+    emphasizing human dignity and responsibility.
+  url: https://redstate.com/wardclark/2026/12/10/religious-leaders-warn-delaware-against-giving-artificial-intelligence-personhood-n2210346
+  date: '2026-12-10'
+  source: redstate.com
+  language: en
+  published_at: '2026-12-10T18:25:33.000000Z'
 - title: Could artificial intelligence take the learning out of education?
   description: What does it mean to know something? Studies from schools and colleges
     suggest that heavy AI use is sharply reducing learning. Genuine learning requires

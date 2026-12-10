@@ -1,4 +1,30 @@
 news_items:
+- title: Machine learning threat detection in Elastic Security
+  description: Elastic Security has seven prebuilt integrations for machine learning
+    threat detection, 60 detection rules behind them, and no training data for you
+    to…
+  url: https://www.itsecuritynews.info/machine-learning-threat-detection-in-elastic-security-3/
+  date: '2026-12-10'
+  source: itsecuritynews.info
+  language: en
+  published_at: '2026-12-10T18:05:09.000000Z'
+- title: Discovering quantum phenomena with interpretable machine learning
+  description: Interpretable machine learning techniques are becoming essential tools
+    for extracting physical insights from complex quantum data. We build on recent
+    advances i...
+  url: https://www.nature.com/articles/s42005-026-02977-x?error=cookies_not_supported&code=e76ad2f1-6d7b-4fdc-9b0d-09303028fd23
+  date: '2026-12-10'
+  source: nature.com
+  language: en
+  published_at: '2026-12-10T00:00:00.000000Z'
+- title: Meta debuts WhatsApp scam alerts, powered by machine learning
+  description: The optional feature prioritizes user control, no content leaving a
+    device and no automatic reporting, the company said.
+  url: https://www.itsecuritynews.info/meta-debuts-whatsapp-scam-alerts-powered-by-machine-learning-3/
+  date: '2026-12-10'
+  source: itsecuritynews.info
+  language: en
+  published_at: '2026-12-10T14:32:54.000000Z'
 - title: '[2612.13271] Quantum number based machine learning of observables'
   description: 'Abstract page for arXiv paper 2612.13271: Quantum number based machine
     learning of observables'
