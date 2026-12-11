@@ -1,4 +1,13 @@
 news_items:
+- title: Small-molecule data splitting for machine learning in drug design
+  description: Data splitting is a critical determinant of machine-learning performance
+    in small-molecule drug design. Different strategies impose distinct assumptions
+    about s...
+  url: https://www.nature.com/articles/s44386-026-00105-x?error=cookies_not_supported&code=2d6ddf39-fcd4-4f02-b34b-44ad44cc3a82
+  date: '2026-12-11'
+  source: nature.com
+  language: en
+  published_at: '2026-12-11T00:00:00.000000Z'
 - title: Machine learning threat detection in Elastic Security
   description: Elastic Security has seven prebuilt integrations for machine learning
     threat detection, 60 detection rules behind them, and no training data for you

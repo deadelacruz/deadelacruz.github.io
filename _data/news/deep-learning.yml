@@ -1,4 +1,24 @@
 news_items:
+- title: From deterministic to generative deep learning for urban air quality reconstruction
+    from sparse observations
+  description: Full-field reconstruction of air pollution is essential for evaluating
+    pollution exposure and supporting public health decision-making. However, the
+    complex int...
+  url: https://www.nature.com/articles/s44407-026-00118-w?error=cookies_not_supported&code=31a6f97b-f629-4547-a763-e6ab8cddbcb6
+  date: '2026-12-11'
+  source: nature.com
+  language: en
+  published_at: '2026-12-11T00:00:00.000000Z'
+- title: '[2612.17175] Enhanced Scalable, Generalizable, and Transferrable Cross-Domain
+    Invariant Network Analysis and Intrusion Detection System Using Deep Learning'
+  description: 'Abstract page for arXiv paper 2612.17175: Enhanced Scalable, Generalizable,
+    and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection
+    Sy...'
+  url: https://arxiv.org/abs/2612.17175
+  date: '2026-12-11'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-11T05:00:00.000000Z'
 - title: '[2612.14083] Creation Method of Komorebi Design Using Deep Learning and
     Evolutionary Algorithm'
   description: 'Abstract page for arXiv paper 2612.14083: Creation Method of Komorebi

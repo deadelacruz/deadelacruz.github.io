@@ -1,4 +1,13 @@
 news_items:
+- title: Türkiye launches homegrown BILGE artificial intelligence model
+  description: The open-weight Turkish language model is designed to help domestic
+    developers build AI products while allowing sensitive data to remain on secure
+    local systems...
+  url: https://www.trtworld.com/article/da213e56a531
+  date: '2026-12-11'
+  source: trtworld.com
+  language: en
+  published_at: '2026-12-11T12:07:38.000000Z'
 - title: Mastering Artificial Intelligence
   description: AIs are merely tools, not oracles, so you need to treat them with the
     same skepticism as any other source. Remember these systems are built by corporate
@@ -25,6 +34,14 @@ news_items:
   source: redstate.com
   language: en
   published_at: '2026-12-10T18:25:33.000000Z'
+- title: The Real Difference Between Human And Artificial Intelligence
+  description: Organizations often celebrate confidence. But confidence without correction
+    becomes rigidity.
+  url: https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/10/the-real-difference-between-human-and-artificial-intelligence-isnt-what-you-think/
+  date: '2026-12-10'
+  source: flipboard.com
+  language: en
+  published_at: '2026-12-10T17:30:00.000000Z'
 - title: Could artificial intelligence take the learning out of education?
   description: What does it mean to know something? Studies from schools and colleges
     suggest that heavy AI use is sharply reducing learning. Genuine learning requires
