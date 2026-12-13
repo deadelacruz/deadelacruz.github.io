@@ -1,4 +1,28 @@
 news_items:
+- title: 'Crypto’s next reckoning: artificial intelligence, quantum computing, and
+    Washington'
+  description: AI, quantum and a new Congress all test crypto’s trust
+  url: https://fortune.com/2026/12/12/crypto-reckoning-ai-quantum-computing-washington-bitcoin/
+  date: '2026-12-12'
+  source: fortune.com
+  language: en
+  published_at: '2026-12-12T13:00:00.000000Z'
+- title: State Duma member proposes creating global constitution for artificial intelligence
+  description: What is essential, Marina Kim contends, is a cohesive framework that
+    is accessible and comprehensible to all
+  url: https://tass.com/society/2234115
+  date: '2026-12-12'
+  source: tass.com
+  language: en
+  published_at: '2026-12-12T14:53:23.000000Z'
+- title: The quiet transfer of human agency in the age of artificial intelligence.
+  description: The ghost in the machine has changed sides The quiet transfer of human
+    agency in the age of artificial intelligence. https://bigthink.com/business/the-ghost-in-...
+  url: https://stephenslighthouse.com/2026/12/12/the-quiet-transfer-of-human-agency-in-the-age-of-artificial-intelligence/
+  date: '2026-12-12'
+  source: stephenslighthouse.com
+  language: en
+  published_at: '2026-12-12T11:06:01.000000Z'
 - title: Türkiye launches homegrown BILGE artificial intelligence model
   description: The open-weight Turkish language model is designed to help domestic
     developers build AI products while allowing sensitive data to remain on secure

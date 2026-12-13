@@ -1,4 +1,20 @@
 news_items:
+- title: Introduction to Machine Learning in 2019
+  description: Gentle Introduction into machine learning in 2019
+  url: https://incolumitas.com/2018/11/18/introduction-machine-learning-2019/
+  date: '2026-12-13'
+  source: incolumitas.com
+  language: en
+  published_at: '2026-12-13T01:18:33.000000Z'
+- title: Fighting Unwanted Notifications with Machine Learning in Chrome
+  description: Notifications in Chrome are a useful feature to keep up with updates
+    from your favorite sites. However, we know that some notifications may be spammy
+    or even de...
+  url: http://www.blogger.com/feeds/2471378914199150966/posts/default/6194686865561872235
+  date: '2026-12-13'
+  source: blog.chromium.org
+  language: en
+  published_at: '2026-12-13T00:48:07.000000Z'
 - title: Small-molecule data splitting for machine learning in drug design
   description: Data splitting is a critical determinant of machine-learning performance
     in small-molecule drug design. Different strategies impose distinct assumptions
