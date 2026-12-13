@@ -1,4 +1,14 @@
 news_items:
+- title: 'Quantitative inversion of mineral content in complex shale reservoirs driven
+    by interpretable deep learning: a case study of the Mahu depression'
+  description: Fine quantification of mineral composition in complex shale reservoirs
+    is a fundamental prerequisite for unraveling the enrichment mechanisms of unconventional
+    ...
+  url: https://www.nature.com/articles/s41598-026-83717-7?error=cookies_not_supported&code=dd596f27-af66-4275-acec-4aa79f422293
+  date: '2026-12-13'
+  source: nature.com
+  language: en
+  published_at: '2026-12-13T00:00:00.000000Z'
 - title: From deterministic to generative deep learning for urban air quality reconstruction
     from sparse observations
   description: Full-field reconstruction of air pollution is essential for evaluating
