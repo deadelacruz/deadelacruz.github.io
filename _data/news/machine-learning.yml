@@ -1,4 +1,31 @@
 news_items:
+- title: '[2612.17391] A Qualitative Study of Ethical Practices in Production Machine
+    Learning Systems'
+  description: 'Abstract page for arXiv paper 2612.17391: A Qualitative Study of Ethical
+    Practices in Production Machine Learning Systems'
+  url: https://arxiv.org/abs/2612.17391
+  date: '2026-12-14'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-14T05:00:00.000000Z'
+- title: Reimagining desert locust outbreak mitigation with field robotics, machine
+    learning, and community AI
+  description: Climate change will expand suitable breeding areas and increase the
+    likelihood, severity, and frequency of future desert locust (Schistocerca gregaria) outbrea...
+  url: https://www.nature.com/articles/s44434-026-00012-2?error=cookies_not_supported&code=fa9ce4d4-fea5-49ae-84b6-a503155fd6bf
+  date: '2026-12-14'
+  source: nature.com
+  language: en
+  published_at: '2026-12-14T00:00:00.000000Z'
+- title: '[2612.18565] Interpretable machine learning of quantum dynamics reveals
+    slow scars in driven Rydberg arrays'
+  description: 'Abstract page for arXiv paper 2612.18565: Interpretable machine learning
+    of quantum dynamics reveals slow scars in driven Rydberg arrays'
+  url: https://arxiv.org/abs/2612.18565
+  date: '2026-12-14'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-14T05:00:00.000000Z'
 - title: Introduction to Machine Learning in 2019
   description: Gentle Introduction into machine learning in 2019
   url: https://incolumitas.com/2018/11/18/introduction-machine-learning-2019/

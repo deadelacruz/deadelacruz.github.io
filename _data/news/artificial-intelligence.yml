@@ -1,4 +1,22 @@
 news_items:
+- title: '[2612.18534] Agentic Artificial Intelligence for Distributed Large Multimodal
+    Models'
+  description: 'Abstract page for arXiv paper 2612.18534: Agentic Artificial Intelligence
+    for Distributed Large Multimodal Models'
+  url: https://arxiv.org/abs/2612.18534
+  date: '2026-12-14'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-14T05:00:00.000000Z'
+- title: '[2612.18688] Artificial Intelligence for Decision Support in Command and
+    Control Systems'
+  description: 'Abstract page for arXiv paper 2612.18688: Artificial Intelligence
+    for Decision Support in Command and Control Systems'
+  url: https://arxiv.org/abs/2612.18688
+  date: '2026-12-14'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-14T05:00:00.000000Z'
 - title: Artificial Intelligence article in QEX
   description: 'I''ve developed an artificial intelligence OE1GAQ station that calls
     CQ and automatically works QSOs.
