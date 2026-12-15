@@ -1,4 +1,30 @@
 news_items:
+- title: Artificial intelligence for intelligence analysis
+  description: Artificial intelligence can augment intelligence analysis by operationalising
+    psychological theories of violent extremism across individual, interpersonal,
+    and ...
+  url: https://www.nature.com/articles/s44387-026-00174-3?error=cookies_not_supported&code=1390daca-380b-485e-bb83-f2e9d7115bc9
+  date: '2026-12-15'
+  source: nature.com
+  language: en
+  published_at: '2026-12-15T00:00:00.000000Z'
+- title: '[2612.19100] A BIT-TOKEN Theory of Artificial Intelligence'
+  description: 'Abstract page for arXiv paper 2612.19100: A BIT-TOKEN Theory of Artificial
+    Intelligence'
+  url: https://arxiv.org/abs/2612.19100
+  date: '2026-12-15'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-15T05:00:00.000000Z'
+- title: '[2612.21976] Possibilities and Challenges for Artificial Intelligence in
+    Military Applications'
+  description: 'Abstract page for arXiv paper 2612.21976: Possibilities and Challenges
+    for Artificial Intelligence in Military Applications'
+  url: https://arxiv.org/abs/2612.21976
+  date: '2026-12-15'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-15T05:00:00.000000Z'
 - title: '[2612.18534] Agentic Artificial Intelligence for Distributed Large Multimodal
     Models'
   description: 'Abstract page for arXiv paper 2612.18534: Agentic Artificial Intelligence
