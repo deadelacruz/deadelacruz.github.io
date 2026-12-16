@@ -1,4 +1,12 @@
 news_items:
+- title: Artificial intelligence encryption threats are getting seriously out of hand
+  description: Dramatic social media posts from tech leaders like Elon Musk and Cloudflare
+    CEO Matthew Prince amplified panic without offering verifiable evidence.
+  url: https://www.japantimes.co.jp/commentary/2026/12/16/world/ai-encryption-threats-grow/
+  date: '2026-12-16'
+  source: japantimes.co.jp
+  language: en
+  published_at: '2026-12-16T03:06:00.000000Z'
 - title: Artificial intelligence for intelligence analysis
   description: Artificial intelligence can augment intelligence analysis by operationalising
     psychological theories of violent extremism across individual, interpersonal,
@@ -25,6 +33,23 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-15T05:00:00.000000Z'
+- title: Artificial intelligence shifts college computer science options
+  description: A department chair said demand was once so high that senior computer
+    science majors were restricted in how many courses they could take.
+  url: https://vtdigger.org/2026/12/15/artificial-intelligence-shifts-college-computer-science-options/
+  date: '2026-12-15'
+  source: vtdigger.org
+  language: en
+  published_at: '2026-12-15T23:00:27.000000Z'
+- title: McDonaldisation of creativity in the age of artificial intelligence
+  description: While the production and consumption of AI-generated content can lead
+    to the homogenisation of creativity, the choice rests with us as ‘prosumers’,
+    on wheth...
+  url: https://www.thehindu.com/sci-tech/technology/mcdonaldisation-of-creativity-in-the-age-of-artificial-intelligence/article71819540.ece
+  date: '2026-12-15'
+  source: thehindu.com
+  language: en
+  published_at: '2026-12-15T17:04:09.000000Z'
 - title: '[2612.18534] Agentic Artificial Intelligence for Distributed Large Multimodal
     Models'
   description: 'Abstract page for arXiv paper 2612.18534: Agentic Artificial Intelligence

@@ -1,4 +1,13 @@
 news_items:
+- title: DeepWoc - Deep Learning Based Character Controller
+  description: Get the DeepWoc - Deep Learning Based Character Controller package
+    from AiKodex and speed up your game development process. Find this & other Physics
+    options on...
+  url: https://assetstore.unity.com/packages/tools/physics/deepwoc-deep-learning-based-character-controller-445502
+  date: '2026-12-16'
+  source: unity3d.com
+  language: en
+  published_at: '2026-12-16T02:22:10.000000Z'
 - title: '[2612.17634] RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition'
   description: 'Abstract page for arXiv paper 2612.17634: RGB vs. Landmark Based Deep
     Learning for Word Level ASL Recognition'

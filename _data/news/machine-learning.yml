@@ -204,9 +204,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-07T05:00:00.000000Z'
-- title: An Introductory Machine Learning Book For Physicists And Astronomers
-  description: No description available.
-  url: https://science20.com/tommaso_dorigo/an_introductory_machine_learning_book_for_physicists_and_astronomers-256806
-  date: '2026-12-06'
-  source: science20.com
-  language: english
