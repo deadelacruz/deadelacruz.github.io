@@ -7,6 +7,23 @@ news_items:
   source: japantimes.co.jp
   language: en
   published_at: '2026-12-16T03:06:00.000000Z'
+- title: Artificial intelligence drives divergent emission futures
+  description: Artificial intelligence (AI) may affect GHG emissions in beneficial
+    or detrimental ways. These impacts are not represented in recent assessments of
+    climate chan...
+  url: https://www.nature.com/articles/s41558-026-02793-9?error=cookies_not_supported&code=de461dd6-c5f3-4a4a-b408-43995b06e45d
+  date: '2026-12-16'
+  source: app.buzzsumo.com
+  language: en
+  published_at: '2026-12-16T00:00:00.000000Z'
+- title: '[2612.23625] Finding scientific opportunities for artificial intelligence'
+  description: 'Abstract page for arXiv paper 2612.23625: Finding scientific opportunities
+    for artificial intelligence'
+  url: https://arxiv.org/abs/2612.23625
+  date: '2026-12-16'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-16T05:00:00.000000Z'
 - title: Artificial intelligence for intelligence analysis
   description: Artificial intelligence can augment intelligence analysis by operationalising
     psychological theories of violent extremism across individual, interpersonal,
@@ -244,11 +261,3 @@ news_items:
   source: flipboard.com
   language: en
   published_at: '2026-12-07T22:20:02.000000Z'
-- title: King Charles Releases his “Dumfries House Principles” for Artificial Intelligence
-  description: '"... 3. AI must serve human beings and the environment ...", "...
-    8. The benefits of AI and its burdens should be shared fairly ..."'
-  url: https://wattsupwiththat.com/2026/12/06/king-charles-releases-his-dumfries-house-principles-for-artificial-intelligence/
-  date: '2026-12-06'
-  source: wattsupwiththat.com
-  language: en
-  published_at: '2026-12-06T18:00:00.000000Z'

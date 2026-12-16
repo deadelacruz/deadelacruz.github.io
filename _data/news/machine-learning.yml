@@ -1,4 +1,32 @@
 news_items:
+- title: '[2612.24718] Ancient stone inscription character recognition using machine
+    learning'
+  description: 'Abstract page for arXiv paper 2612.24718: Ancient stone inscription
+    character recognition using machine learning'
+  url: https://arxiv.org/abs/2612.24718
+  date: '2026-12-16'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-16T05:00:00.000000Z'
+- title: '[2612.23354] Accelerated thermomechanics of polycrystals with symmetry-aware
+    machine learning'
+  description: 'Abstract page for arXiv paper 2612.23354: Accelerated thermomechanics
+    of polycrystals with symmetry-aware machine learning'
+  url: https://arxiv.org/abs/2612.23354
+  date: '2026-12-16'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-16T05:00:00.000000Z'
+- title: Cascaded machine learning framework enables one-dimensional prediction of
+    battery lifetime
+  description: Lifetime prediction has rapidly evolved into a central theme in battery
+    science from laboratory to real-world deployment. However, prevailing approaches
+    remain ...
+  url: https://www.nature.com/articles/s41467-026-81194-0?error=cookies_not_supported&code=deb733a7-2d93-47fc-9429-6fadfece433f
+  date: '2026-12-16'
+  source: nature.com
+  language: en
+  published_at: '2026-12-16T00:00:00.000000Z'
 - title: '[2503.23616] Interpretable Machine Learning in Physics: A Review'
   description: 'Abstract page for arXiv paper 2503.23616: Interpretable Machine Learning
     in Physics: A Review'

@@ -8,6 +8,24 @@ news_items:
   source: unity3d.com
   language: en
   published_at: '2026-12-16T02:22:10.000000Z'
+- title: '[2605.06395] Consistent Geometric Deep Learning via Hilbert Bundles and
+    Cellular Sheaves'
+  description: 'Abstract page for arXiv paper 2605.06395: Consistent Geometric Deep
+    Learning via Hilbert Bundles and Cellular Sheaves'
+  url: https://arxiv.org/abs/2605.06395
+  date: '2026-12-16'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-16T05:00:00.000000Z'
+- title: '[2612.23970] Enhancing Trust in Automated Banking: An Explainable Deep Learning
+    Approach to Forged Cheque Signature Verification'
+  description: 'Abstract page for arXiv paper 2612.23970: Enhancing Trust in Automated
+    Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification'
+  url: https://arxiv.org/abs/2612.23970
+  date: '2026-12-16'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-16T05:00:00.000000Z'
 - title: '[2612.17634] RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition'
   description: 'Abstract page for arXiv paper 2612.17634: RGB vs. Landmark Based Deep
     Learning for Word Level ASL Recognition'
