@@ -55,6 +55,15 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-17T05:00:00.000000Z'
+- title: Machine learning-guided design of biochar-based carbon materials for sustainable
+    agriculture
+  description: Biochar offers considerable potential for soil remediation and sustainable
+    agriculture, but rational design is limited by complex feedstock-process relationshi...
+  url: https://www.nature.com/articles/s44296-026-00133-8?error=cookies_not_supported&code=76f9180f-7fe3-45d9-8ac3-916ed7a33e4a
+  date: '2026-12-17'
+  source: nature.com
+  language: en
+  published_at: '2026-12-17T00:00:00.000000Z'
 - title: '[2612.24718] Ancient stone inscription character recognition using machine
     learning'
   description: 'Abstract page for arXiv paper 2612.24718: Ancient stone inscription
