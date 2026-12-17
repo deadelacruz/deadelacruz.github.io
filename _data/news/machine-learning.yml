@@ -1,4 +1,32 @@
 news_items:
+- title: Seismic vulnerability assessment of school buildings in Sikkim using rapid
+    visual screening and machine learning
+  description: This study presents Rapid Visual Screening (RVS) based seismic vulnerability
+    assessment of 303 reinforced concrete framed school buildings in the earthquake-pro...
+  url: https://www.nature.com/articles/s41598-026-71435-z?error=cookies_not_supported&code=50228dee-5690-4951-a774-38b7a9882d99
+  date: '2026-12-17'
+  source: nature.com
+  language: en
+  published_at: '2026-12-17T00:00:00.000000Z'
+- title: 'Interpretable machine learning for fatigue life prediction of welded joints:
+    cross-study generalization and materials effects'
+  description: Predicting the fatigue life of welded joints remains challenging because
+    experimental results vary considerably with material properties, joint geometry,
+    weldin...
+  url: https://www.nature.com/articles/s41598-026-82210-5?error=cookies_not_supported&code=3fc30d0c-06a1-4f8b-99fb-08c697c1833f
+  date: '2026-12-17'
+  source: nature.com
+  language: en
+  published_at: '2026-12-17T00:00:00.000000Z'
+- title: A combined computational and machine learning study of functionalized fullerenes
+    for docking-score-based prioritization of cancer-related protein targets
+  description: The identification of functional nanostructures with selective anticancer
+    activity remains a major challenge due to the complexity of protein–ligand interacti...
+  url: https://www.nature.com/articles/s41598-026-84753-z?error=cookies_not_supported&code=24f52581-7eb1-4285-bb10-c1db5ae93be4
+  date: '2026-12-17'
+  source: nature.com
+  language: en
+  published_at: '2026-12-17T00:00:00.000000Z'
 - title: '[2612.24718] Ancient stone inscription character recognition using machine
     learning'
   description: 'Abstract page for arXiv paper 2612.24718: Ancient stone inscription
@@ -185,50 +213,3 @@ news_items:
   source: cyberscoop.com
   language: en
   published_at: '2026-12-08T05:00:00.000000Z'
-- title: Machine Learning Blog | ML@CMU | Carnegie Mellon University
-  description: CMU researchers are presenting 246 papers at the Fortieth Annual Conference
-    on Neural Information Processing Systems (NeurIPS 2026), held from December 6-12
-    at ...
-  url: https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/
-  date: '2026-12-07'
-  source: blog.ml.cmu.edu
-  language: en
-  published_at: '2026-12-07T02:54:52.000000Z'
-- title: Temporal validation of machine learning models for air quality index classification
-    and short-term forecasting
-  description: Ambient air pollution causes an estimated 4.2 million premature deaths
-    worldwide each year, and converting noisy, incomplete multi-sensor measurements
-    into reli...
-  url: https://www.nature.com/articles/s41598-026-79599-4?error=cookies_not_supported&code=c85673c4-6293-403c-b60a-4b47172a4ba9
-  date: '2026-12-07'
-  source: nature.com
-  language: en
-  published_at: '2026-12-07T00:00:00.000000Z'
-- title: Ground-level ozone prediction using Bayesian-optimized machine learning across
-    parametric, temporal, CEEMDAN-based, and cross-station scenarios
-  description: Ground-level ozone (O3) has emerged as a major urban air pollutant
-    owing to its adverse impacts on human health and ecosystems, yet accurate and
-    generalizable p...
-  url: https://www.nature.com/articles/s41598-026-83377-7?error=cookies_not_supported&code=73005c1b-d274-4eae-b137-d21463d70bf3
-  date: '2026-12-07'
-  source: nature.com
-  language: en
-  published_at: '2026-12-07T00:00:00.000000Z'
-- title: '[2612.06612] Model-Free Validation of Machine Learning Surrogate Models
-    Using Regional Sensitivity Analysis'
-  description: 'Abstract page for arXiv paper 2612.06612: Model-Free Validation of
-    Machine Learning Surrogate Models Using Regional Sensitivity Analysis'
-  url: https://arxiv.org/abs/2612.06612
-  date: '2026-12-07'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-07T05:00:00.000000Z'
-- title: '[2612.07437] End-to-End Machine Learning Method of Optimizing Quantum Circuit
-    using ZX-Calculus'
-  description: 'Abstract page for arXiv paper 2612.07437: End-to-End Machine Learning
-    Method of Optimizing Quantum Circuit using ZX-Calculus'
-  url: https://arxiv.org/abs/2612.07437
-  date: '2026-12-07'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-07T05:00:00.000000Z'
