@@ -27,6 +27,34 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-17T00:00:00.000000Z'
+- title: Quantum Machine Learning in Practice
+  description: 'Quantum Machine Learning in Practice: Build hybrid quantum-classical
+    models with Python, Qiskit, PennyLane, and quantum neural networks. Build and
+    evaluate'
+  url: https://www.wowebook.org/quantum-machine-learning-in-practice/
+  date: '2026-12-17'
+  source: wowebook.org
+  language: en
+  published_at: '2026-12-17T09:05:14.000000Z'
+- title: Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling
+    reactions
+  description: Finding efficient substrate–catalyst combinations for palladium-catalyzed
+    cross-coupling reactions remains a critical challenge in synthetic chemistry,
+    with b...
+  url: https://www.nature.com/articles/s43588-026-01106-6?error=cookies_not_supported&code=14db89d4-29bd-4c78-b69f-9a935594d3fb
+  date: '2026-12-17'
+  source: nature.com
+  language: en
+  published_at: '2026-12-17T00:00:00.000000Z'
+- title: '[2612.25198] A Self-Improving Rubric-Generation Agent for Machine Learning
+    Paper Reproduction'
+  description: 'Abstract page for arXiv paper 2612.25198: A Self-Improving Rubric-Generation
+    Agent for Machine Learning Paper Reproduction'
+  url: https://arxiv.org/abs/2612.25198
+  date: '2026-12-17'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-17T05:00:00.000000Z'
 - title: '[2612.24718] Ancient stone inscription character recognition using machine
     learning'
   description: 'Abstract page for arXiv paper 2612.24718: Ancient stone inscription

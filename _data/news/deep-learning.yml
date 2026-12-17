@@ -1,4 +1,13 @@
 news_items:
+- title: '[2612.26624] Fundamentals of Topological Deep Learning: Domains, Operators,
+    and Architectures'
+  description: 'Abstract page for arXiv paper 2612.26624: Fundamentals of Topological
+    Deep Learning: Domains, Operators, and Architectures'
+  url: https://arxiv.org/abs/2612.26624
+  date: '2026-12-17'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-17T05:00:00.000000Z'
 - title: DeepWoc - Deep Learning Based Character Controller
   description: Get the DeepWoc - Deep Learning Based Character Controller package
     from AiKodex and speed up your game development process. Find this & other Physics

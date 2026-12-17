@@ -1,4 +1,27 @@
 news_items:
+- title: '[2612.26960] Generative Artificial Intelligence'
+  description: 'Abstract page for arXiv paper 2612.26960: Generative Artificial Intelligence'
+  url: https://arxiv.org/abs/2612.26960
+  date: '2026-12-17'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-17T05:00:00.000000Z'
+- title: Croatia to invest almost €1 billion in artificial intelligence
+  description: Croatia has adopted a €936 million AI development plan through 2032,
+    featuring 34 measures covering digital skills, infrastructure, research and innovation.
+  url: https://www.croatiaweek.com/croatia-artificial-intelligence-plan-2032-2/
+  date: '2026-12-17'
+  source: croatiaweek.com
+  language: en
+  published_at: '2026-12-17T12:36:11.000000Z'
+- title: 'Skydance: Artificial Intelligence Will Make IPs All The More Valuable'
+  description: Skydance's franchises could be cheaper to monetize if AI cuts film
+    costs by up to 80%, set against $87 billion in debt and union resistance.
+  url: https://seekingalpha.com/article/4978504-skydance-artificial-intelligence-will-make-ips-all-the-more-valuable
+  date: '2026-12-17'
+  source: seekingalpha.com
+  language: en
+  published_at: '2026-12-17T05:44:41.000000Z'
 - title: Artificial intelligence encryption threats are getting seriously out of hand
   description: Dramatic social media posts from tech leaders like Elon Musk and Cloudflare
     CEO Matthew Prince amplified panic without offering verifiable evidence.
@@ -246,14 +269,6 @@ news_items:
   source: washingtontimes.com
   language: en
   published_at: '2026-12-08T22:15:13.000000Z'
-- title: How To Combat The Covert Use Of Artificial Intelligence
-  description: Clearly communicate your intentions to employees. Address their fears
-    of job loss, highlight the advantages of the new solution and dispel any doubts.
-  url: https://www.forbes.com/councils/forbestechcouncil/2026/12/07/how-to-combat-the-covert-use-of-artificial-intelligence/
-  date: '2026-12-07'
-  source: forbes.com
-  language: en
-  published_at: '2026-12-07T12:15:00.000000Z'
 - title: 'Late-breaking Science: Artificial Intelligence in the Diagnosis of Cardiovascular
     Disease'
   description: No description available.
