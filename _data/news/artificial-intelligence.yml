@@ -22,6 +22,16 @@ news_items:
   source: seekingalpha.com
   language: en
   published_at: '2026-12-17T05:44:41.000000Z'
+- title: Artificial Intelligence data centres are getting digital twins before they
+    are built
+  description: AI data centres adopt digital twins to simulate infrastructure before
+    build, driven by Deloitte India, HCLTech, Ola Electric, and partners like NVIDIA
+    Omniverse...
+  url: https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece
+  date: '2026-12-17'
+  source: thehindu.com
+  language: en
+  published_at: '2026-12-17T08:08:11.000000Z'
 - title: Artificial intelligence encryption threats are getting seriously out of hand
   description: Dramatic social media posts from tech leaders like Elon Musk and Cloudflare
     CEO Matthew Prince amplified panic without offering verifiable evidence.
@@ -241,16 +251,6 @@ news_items:
   source: fivebooks.com
   language: en
   published_at: '2026-12-09T15:54:06.000000Z'
-- title: 'Agentic AI: How Artificial Intelligence Could Transform Retail and Consumer
-    Spending'
-  description: 'During their recent episode, Taylor, Carlisle, and Ted Wagenknecht
-    discussed Agentic AI: How Artificial Intelligence Could Transform Retail and Consumer
-    Spendin...'
-  url: https://acquirersmultiple.com/2026/12/agentic-ai-how-artificial-intelligence-could-transform-retail-and-consumer-spending/
-  date: '2026-12-08'
-  source: acquirersmultiple.com
-  language: en
-  published_at: '2026-12-08T00:34:40.000000Z'
 - title: IIT Ropar launches 14-day winter school on applied artificial intelligence
   description: IIT Ropar has launched the 14-day DeployAI 2026 winter school for over
     700 registered participants. The programme combines practical training with calls
@@ -269,12 +269,3 @@ news_items:
   source: washingtontimes.com
   language: en
   published_at: '2026-12-08T22:15:13.000000Z'
-- title: Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock
-    Wall Street Is Underestimating for 2027.
-  description: Taiwan Semiconductor's manufacturing capabilities and bargain valuation
-    could make it one of the biggest AI chip stock winners heading into 2027.
-  url: https://www.aol.com/articles/not-nvidia-not-broadcom-artificial-222002000.html
-  date: '2026-12-07'
-  source: flipboard.com
-  language: en
-  published_at: '2026-12-07T22:20:02.000000Z'

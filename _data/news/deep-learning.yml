@@ -1,4 +1,14 @@
 news_items:
+- title: Physics-informed data augmentation and leakage-free deep learning for supercapacitor
+    capacitance prediction from small experimental datasets
+  description: This study introduces a framework that integrates deep learning architectures
+    with an enhanced multi-method data aug-mentation strategy to predict capacitance
+    i...
+  url: https://www.nature.com/articles/s41598-026-76458-0?error=cookies_not_supported&code=e6292275-85df-43fe-8e1f-8a62d4c416d1
+  date: '2026-12-18'
+  source: nature.com
+  language: en
+  published_at: '2026-12-18T00:00:00.000000Z'
 - title: '[2612.26624] Fundamentals of Topological Deep Learning: Domains, Operators,
     and Architectures'
   description: 'Abstract page for arXiv paper 2612.26624: Fundamentals of Topological
@@ -146,16 +156,6 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-09T05:00:00.000000Z'
-- title: 'CNN-ResLSTM-ConNet: a novel hybrid deep learning model for peak electricity
-    demand forecasting of national grid'
-  description: Precise forecasting of daily peak electricity demand is fundamental
-    for ensuring the stability, economic operation, and strategic planning of a national
-    power g...
-  url: https://www.nature.com/articles/s41598-026-81363-7?error=cookies_not_supported&code=4bca2a2d-2d9c-4ed0-8a2f-1887a6de9352
-  date: '2026-12-08'
-  source: nature.com
-  language: en
-  published_at: '2026-12-08T00:00:00.000000Z'
 - title: Vascular age estimation from radial pressure waveforms using multi-task deep
     learning with in silico model-based pretraining
   description: Vascular age (VA) is the chronological age that best matches an individual's

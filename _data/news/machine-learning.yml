@@ -233,20 +233,3 @@ news_items:
   source: itsecuritynews.info
   language: en
   published_at: '2026-12-08T16:32:12.000000Z'
-- title: Meta debuts WhatsApp scam alerts, powered by machine learning
-  description: The optional feature prioritizes user control, no content leaving a
-    device and no automatic reporting, the company said.
-  url: https://www.itsecuritynews.info/meta-debuts-whatsapp-scam-alerts-powered-by-machine-learning/
-  date: '2026-12-08'
-  source: itsecuritynews.info
-  language: en
-  published_at: '2026-12-08T05:32:00.000000Z'
-- title: Meta debuts WhatsApp scam alerts, powered by machine learning
-  description: Meta is beta testing an optional WhatsApp Scam Alert feature powered
-    by on-device machine learning to flag suspicious chats while preserving end-to-end
-    encrypti...
-  url: https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/
-  date: '2026-12-08'
-  source: cyberscoop.com
-  language: en
-  published_at: '2026-12-08T05:00:00.000000Z'
