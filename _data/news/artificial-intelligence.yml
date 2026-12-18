@@ -1,4 +1,22 @@
 news_items:
+- title: From artificial intelligence to artificial intimacy
+  description: I was reading a fascinating article on Bloomberg about the emergence
+    of robot children in Japan, China and South Korea. As populations age, families
+    are becomin...
+  url: https://thefinanser.com/2026/12/from-artificial-intelligence-to-artificial-intimacy
+  date: '2026-12-18'
+  source: thefinanser.com
+  language: en
+  published_at: '2026-12-18T05:56:25.000000Z'
+- title: '[2612.29296] Executable contracts and version selection govern capability
+    retention in artificial intelligence agents'
+  description: 'Abstract page for arXiv paper 2612.29296: Executable contracts and
+    version selection govern capability retention in artificial intelligence agents'
+  url: https://arxiv.org/abs/2612.29296
+  date: '2026-12-18'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-18T05:00:00.000000Z'
 - title: '[2612.26960] Generative Artificial Intelligence'
   description: 'Abstract page for arXiv paper 2612.26960: Generative Artificial Intelligence'
   url: https://arxiv.org/abs/2612.26960
@@ -32,6 +50,16 @@ news_items:
   source: thehindu.com
   language: en
   published_at: '2026-12-17T08:08:11.000000Z'
+- title: Ten quick tips for releasing trustworthy bioinformatics tools built with
+    artificial intelligence
+  description: Artificial intelligence has changed how scientific software is developed,
+    allowing researchers to produce working prototypes in hours. Coding, however,
+    is only ...
+  url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015015
+  date: '2026-12-17'
+  source: journals.plos.org
+  language: en
+  published_at: '2026-12-17T18:58:33.000000Z'
 - title: Artificial intelligence encryption threats are getting seriously out of hand
   description: Dramatic social media posts from tech leaders like Elon Musk and Cloudflare
     CEO Matthew Prince amplified panic without offering verifiable evidence.

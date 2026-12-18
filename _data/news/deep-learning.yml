@@ -9,6 +9,35 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-18T00:00:00.000000Z'
+- title: '[2612.28875] Decoding the Living Organism: A Deep Learning Digital Twin
+    for Plant Stress Forecasting'
+  description: 'Abstract page for arXiv paper 2612.28875: Decoding the Living Organism:
+    A Deep Learning Digital Twin for Plant Stress Forecasting'
+  url: https://arxiv.org/abs/2612.28875
+  date: '2026-12-18'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-18T05:00:00.000000Z'
+- title: Critical dynamics governs deep learning, enhancing performance, enabling
+    continual learning and mitigating model collapse
+  description: Artificial intelligence advances have largely been driven by scaling
+    deep neural networks in size, data and compute. Yet any network’s performance
+    ultimately ...
+  url: https://www.nature.com/articles/s41467-026-79645-9?error=cookies_not_supported&code=df81e493-71e9-4fb2-96a3-134c617ad970
+  date: '2026-12-18'
+  source: nature.com
+  language: en
+  published_at: '2026-12-18T00:00:00.000000Z'
+- title: '[2612.28306] Surface Position Estimation and Three-Dimensional Shape Reconstruction
+    from Interference Fringe Images Using Deep Learning'
+  description: 'Abstract page for arXiv paper 2612.28306: Surface Position Estimation
+    and Three-Dimensional Shape Reconstruction from Interference Fringe Images Using
+    Deep Lear...'
+  url: https://arxiv.org/abs/2612.28306
+  date: '2026-12-18'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-18T05:00:00.000000Z'
 - title: '[2612.26624] Fundamentals of Topological Deep Learning: Domains, Operators,
     and Architectures'
   description: 'Abstract page for arXiv paper 2612.26624: Fundamentals of Topological
@@ -156,13 +185,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-09T05:00:00.000000Z'
-- title: Vascular age estimation from radial pressure waveforms using multi-task deep
-    learning with in silico model-based pretraining
-  description: Vascular age (VA) is the chronological age that best matches an individual's
-    arterial stiffness, and it gives an intuitive indicator of cardiovascular risk.
-    How...
-  url: https://pubmed.ncbi.nlm.nih.gov/43151178/
-  date: '2026-12-08'
-  source: ncbi.nlm.nih.gov
-  language: en
-  published_at: '2026-12-08T11:00:00.000000Z'

@@ -1,4 +1,20 @@
 news_items:
+- title: '[2612.27620] Inlining MLIR with Machine Learning Guided Optimization'
+  description: 'Abstract page for arXiv paper 2612.27620: Inlining MLIR with Machine
+    Learning Guided Optimization'
+  url: https://arxiv.org/abs/2612.27620
+  date: '2026-12-18'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-18T05:00:00.000000Z'
+- title: '[2612.28743] What Should Students of Machine Learning Still Learn?'
+  description: 'Abstract page for arXiv paper 2612.28743: What Should Students of
+    Machine Learning Still Learn?'
+  url: https://arxiv.org/abs/2612.28743
+  date: '2026-12-18'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-18T05:00:00.000000Z'
 - title: Seismic vulnerability assessment of school buildings in Sikkim using rapid
     visual screening and machine learning
   description: This study presents Rapid Visual Screening (RVS) based seismic vulnerability
