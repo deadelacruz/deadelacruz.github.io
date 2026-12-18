@@ -17,6 +17,23 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-18T05:00:00.000000Z'
+- title: Quebec premier suspends artificial intelligence minister over allegations
+    about CV
+  description: MONTREAL - Quebec Premier Paul St-Pierre Plamondon is suspending his
+    minister responsible for artificial intelligence over allegations she overstated
+    credential...
+  url: https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/18/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv
+  date: '2026-12-18'
+  source: winnipegfreepress.com
+  language: en
+  published_at: '2026-12-18T13:04:36.000000Z'
+- title: How to Combine Emotional and Artificial Intelligence to Outpace the Competition
+  description: This potent mix will take you to the next level professionally.
+  url: https://www.entrepreneur.com/entrepreneurs/how-to-combine-emotional-and-artificial-intelligence-to-outpace-the-competition
+  date: '2026-12-18'
+  source: entrepreneur.com
+  language: en
+  published_at: '2026-12-18T18:00:00.000000Z'
 - title: '[2612.26960] Generative Artificial Intelligence'
   description: 'Abstract page for arXiv paper 2612.26960: Generative Artificial Intelligence'
   url: https://arxiv.org/abs/2612.26960
@@ -279,15 +296,6 @@ news_items:
   source: fivebooks.com
   language: en
   published_at: '2026-12-09T15:54:06.000000Z'
-- title: IIT Ropar launches 14-day winter school on applied artificial intelligence
-  description: IIT Ropar has launched the 14-day DeployAI 2026 winter school for over
-    700 registered participants. The programme combines practical training with calls
-    for sov...
-  url: https://www.indiatoday.in/education-today/news/story/iit-ropar-deployai-2026-winter-school-sovereign-ai-training-3057051-2026-12-08
-  date: '2026-12-08'
-  source: indiatoday.intoday.in
-  language: en
-  published_at: '2026-12-08T13:59:15.000000Z'
 - title: Enigma’s lesson for artificial intelligence
   description: One of the most consequential intelligence achievements of World War
     II rested not only on the Allies' ability to read German encryption, but on Germany's
