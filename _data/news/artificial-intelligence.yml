@@ -34,6 +34,16 @@ news_items:
   source: entrepreneur.com
   language: en
   published_at: '2026-12-18T18:00:00.000000Z'
+- title: Artificial intelligence scaling competes with the clean energy transition
+    for critical minerals
+  description: Data centres’ race for critical minerals threatens the energy transition,
+    risking new mineral and energy lock-ins. We call for demand-oriented management
+    of a...
+  url: https://www.nature.com/articles/s41558-026-02812-9?error=cookies_not_supported&code=64ca5272-e52c-40ef-bcee-d83093698104
+  date: '2026-12-18'
+  source: app.buzzsumo.com
+  language: en
+  published_at: '2026-12-18T15:52:26.000000Z'
 - title: '[2612.26960] Generative Artificial Intelligence'
   description: 'Abstract page for arXiv paper 2612.26960: Generative Artificial Intelligence'
   url: https://arxiv.org/abs/2612.26960
@@ -269,15 +279,6 @@ news_items:
   source: flipboard.com
   language: en
   published_at: '2026-12-10T17:30:00.000000Z'
-- title: Could artificial intelligence take the learning out of education?
-  description: What does it mean to know something? Studies from schools and colleges
-    suggest that heavy AI use is sharply reducing learning. Genuine learning requires
-    struggl...
-  url: https://www.livemint.com/opinion/online-views/could-artificial-intelligence-take-the-learning-out-of-education-11796729103622.html
-  date: '2026-12-09'
-  source: livemint.com
-  language: en
-  published_at: '2026-12-09T06:31:11.000000Z'
 - title: Artificial intelligence also needs a moral compass
   description: Thousands of years after the clash between Greek wisdom and Torah wisdom,
     humanity once again faces the temptation to view human reason as the be-all and

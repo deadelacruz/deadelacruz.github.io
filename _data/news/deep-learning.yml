@@ -1,4 +1,32 @@
 news_items:
+- title: Secure deep learning driven traffic prediction and congestion management
+    in smart transportation systems
+  description: Traffic prediction is a fundamental component of Intelligent Transportation
+    Systems (ITS), enabling early congestion detection and proactive traffic management....
+  url: https://www.nature.com/articles/s41598-026-83725-7?error=cookies_not_supported&code=35a46b7a-668b-4ddb-b148-285118971534
+  date: '2026-12-19'
+  source: nature.com
+  language: en
+  published_at: '2026-12-19T00:00:00.000000Z'
+- title: Optimizing deep learning models for wood energy consumption forecasting using
+    the comment feedback optimization algorithm
+  description: Sustainable energy development requires accurate predictive models
+    to improve wood energy consumption forecasting and support the effective management
+    of biomas...
+  url: https://www.nature.com/articles/s41598-026-77901-y?error=cookies_not_supported&code=d30889c4-1f51-4890-af64-a7a9f1de40ae
+  date: '2026-12-19'
+  source: nature.com
+  language: en
+  published_at: '2026-12-19T00:00:00.000000Z'
+- title: Benchmarking image-domain deep learning approaches for single-excitation
+    Wideband magnetic resonance imaging with its first dedicated human brain dataset
+  description: Single-Excitation Wideband MRI accelerates acquisitions, but its legacy
+    non-Cartesian readouts introduce hardware constraints and parallel imaging incompatibili...
+  url: https://www.nature.com/articles/s41598-026-83913-5?error=cookies_not_supported&code=d9768f2a-a015-4105-ab15-54faa5ca74d0
+  date: '2026-12-19'
+  source: nature.com
+  language: en
+  published_at: '2026-12-19T00:00:00.000000Z'
 - title: Physics-informed data augmentation and leakage-free deep learning for supercapacitor
     capacitance prediction from small experimental datasets
   description: This study introduces a framework that integrates deep learning architectures

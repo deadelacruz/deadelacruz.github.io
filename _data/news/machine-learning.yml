@@ -1,4 +1,14 @@
 news_items:
+- title: Machine learning-based prediction and validation of dry sliding wear in hybrid
+    filler-reinforced LDPE composites
+  description: Reliable prediction of the specific wear rate (SWR) of polymer composites
+    remains difficult because nonlinear interactions among processing parameters often
+    deg...
+  url: https://www.nature.com/articles/s41598-026-84995-x?error=cookies_not_supported&code=5bb38565-0b5f-4bd7-bc5f-a6bd29918a3a
+  date: '2026-12-19'
+  source: nature.com
+  language: en
+  published_at: '2026-12-19T00:00:00.000000Z'
 - title: '[2612.27620] Inlining MLIR with Machine Learning Guided Optimization'
   description: 'Abstract page for arXiv paper 2612.27620: Inlining MLIR with Machine
     Learning Guided Optimization'
