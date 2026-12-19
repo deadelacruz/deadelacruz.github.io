@@ -15,6 +15,16 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-18T05:00:00.000000Z'
+- title: 'Targeted gene expression profiling combined with machine learning to support
+    pathologist in lymphoma diagnosis: a study of 2033 cases from France'
+  description: Lymphoma diagnosis is considered to be challenging for pathologists,
+    due to the large number of existing entities and the numerous markers used for
+    classificati...
+  url: https://pubmed.ncbi.nlm.nih.gov/43211977/
+  date: '2026-12-18'
+  source: ncbi.nlm.nih.gov
+  language: en
+  published_at: '2026-12-18T11:00:00.000000Z'
 - title: Seismic vulnerability assessment of school buildings in Sikkim using rapid
     visual screening and machine learning
   description: This study presents Rapid Visual Screening (RVS) based seismic vulnerability
@@ -214,23 +224,6 @@ news_items:
   source: itsecuritynews.info
   language: en
   published_at: '2026-12-10T14:32:54.000000Z'
-- title: '[2612.13271] Quantum number based machine learning of observables'
-  description: 'Abstract page for arXiv paper 2612.13271: Quantum number based machine
-    learning of observables'
-  url: https://arxiv.org/abs/2612.13271
-  date: '2026-12-09'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-09T05:00:00.000000Z'
-- title: '[2502.08440] Scenario Analysis with Multivariate Bayesian Machine Learning
-    Models'
-  description: 'Abstract page for arXiv paper 2502.08440: Scenario Analysis with Multivariate
-    Bayesian Machine Learning Models'
-  url: https://arxiv.org/abs/2502.08440
-  date: '2026-12-09'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-09T05:00:00.000000Z'
 - title: Machine learning threat detection in Elastic Security
   description: Elastic Security has seven prebuilt integrations for machine learning
     threat detection, 60 detection rules behind them, and no training data for you

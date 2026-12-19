@@ -296,12 +296,3 @@ news_items:
   source: fivebooks.com
   language: en
   published_at: '2026-12-09T15:54:06.000000Z'
-- title: Enigma’s lesson for artificial intelligence
-  description: One of the most consequential intelligence achievements of World War
-    II rested not only on the Allies' ability to read German encryption, but on Germany's
-    conti...
-  url: https://www.washingtontimes.com/news/2026/dec/8/enigmas-lesson-artificial-intelligence/
-  date: '2026-12-08'
-  source: washingtontimes.com
-  language: en
-  published_at: '2026-12-08T22:15:13.000000Z'
