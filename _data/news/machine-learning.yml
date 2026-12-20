@@ -224,20 +224,3 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-11T00:00:00.000000Z'
-- title: Machine learning threat detection in Elastic Security
-  description: Elastic Security has seven prebuilt integrations for machine learning
-    threat detection, 60 detection rules behind them, and no training data for you
-    to…
-  url: https://www.itsecuritynews.info/machine-learning-threat-detection-in-elastic-security-3/
-  date: '2026-12-10'
-  source: itsecuritynews.info
-  language: en
-  published_at: '2026-12-10T18:05:09.000000Z'
-- title: Meta debuts WhatsApp scam alerts, powered by machine learning
-  description: The optional feature prioritizes user control, no content leaving a
-    device and no automatic reporting, the company said.
-  url: https://www.itsecuritynews.info/meta-debuts-whatsapp-scam-alerts-powered-by-machine-learning-3/
-  date: '2026-12-10'
-  source: itsecuritynews.info
-  language: en
-  published_at: '2026-12-10T14:32:54.000000Z'
