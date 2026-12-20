@@ -1,4 +1,20 @@
 news_items:
+- title: 'Comments on Quantitative Trading: Conditional Parameter Optimization: Adapting
+    Parameters to Changing Market Regimes via Machine Learning'
+  description: No description available.
+  url: http://epchan.blogspot.com/feeds/6348613521602762622/comments/default
+  date: '2026-12-20'
+  source: epchan.blogspot.com
+  language: en
+  published_at: '2026-12-20T00:17:38.000000Z'
+- title: 'Comments on Quantitative Trading: Conditional Portfolio Optimization: Using
+    machine learning to adapt capital allocations to market regimes'
+  description: No description available.
+  url: http://epchan.blogspot.com/feeds/8355436721520268594/comments/default
+  date: '2026-12-20'
+  source: epchan.blogspot.com
+  language: en
+  published_at: '2026-12-20T00:17:38.000000Z'
 - title: Machine learning-based prediction and validation of dry sliding wear in hybrid
     filler-reinforced LDPE composites
   description: Reliable prediction of the specific wear rate (SWR) of polymer composites
@@ -217,15 +233,6 @@ news_items:
   source: itsecuritynews.info
   language: en
   published_at: '2026-12-10T18:05:09.000000Z'
-- title: Discovering quantum phenomena with interpretable machine learning
-  description: Interpretable machine learning techniques are becoming essential tools
-    for extracting physical insights from complex quantum data. We build on recent
-    advances i...
-  url: https://www.nature.com/articles/s42005-026-02977-x?error=cookies_not_supported&code=e76ad2f1-6d7b-4fdc-9b0d-09303028fd23
-  date: '2026-12-10'
-  source: nature.com
-  language: en
-  published_at: '2026-12-10T00:00:00.000000Z'
 - title: Meta debuts WhatsApp scam alerts, powered by machine learning
   description: The optional feature prioritizes user control, no content leaving a
     device and no automatic reporting, the company said.
