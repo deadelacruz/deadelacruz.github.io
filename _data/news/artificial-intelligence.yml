@@ -7,6 +7,14 @@ news_items:
   source: themarketherald.com.au
   language: en
   published_at: '2026-12-21T02:06:48.000000Z'
+- title: The Beginning of A New Journey- Sakidaya’s Glossary of Artificial Intelligence
+  description: Quick Recap We, Wikidata Taiwan, set out to make 2026 our year of Artificial
+    Intelligence as a response to all the feedback we’ve collected from our community...
+  url: https://diff.wikimedia.org/2026/12/21/the-beginning-of-a-new-journey-sakidayas-glossary-of-artificial-intelligence/
+  date: '2026-12-21'
+  source: diff.wikimedia.org
+  language: en
+  published_at: '2026-12-21T13:00:00.000000Z'
 - title: Is artificial intelligence becoming a tool of psychological warfare? * WorldNetDaily
     * by Colton Overcash, Real Clear Wire
   description: The 'perception' of technology 'itself could be weaponized'
@@ -256,15 +264,6 @@ news_items:
   source: stephenslighthouse.com
   language: en
   published_at: '2026-12-12T11:06:01.000000Z'
-- title: Türkiye launches homegrown BILGE artificial intelligence model
-  description: The open-weight Turkish language model is designed to help domestic
-    developers build AI products while allowing sensitive data to remain on secure
-    local systems...
-  url: https://www.trtworld.com/article/da213e56a531
-  date: '2026-12-11'
-  source: trtworld.com
-  language: en
-  published_at: '2026-12-11T12:07:38.000000Z'
 - title: First Trust Nasdaq Artificial Intelligence and Robotics ETF declares $0.0219
     dividend
   description: First Trust Nasdaq Artificial Intelligence and Robotics ETF declares

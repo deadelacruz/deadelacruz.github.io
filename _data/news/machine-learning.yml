@@ -9,6 +9,25 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-21T00:00:00.000000Z'
+- title: Machine learning identifies obesity-related indicators for predicting type
+    2 diabetes in Chinese adults
+  description: Type 2 diabetes (T2D) is a growing burden in China. Obesity is a key
+    modifiable risk factor, yet the optimal predictive indicator remains unclear.
+    This study co...
+  url: https://www.nature.com/articles/s41598-026-85157-9?error=cookies_not_supported&code=e987212d-9e9a-498c-8b9a-8183446a0ac3
+  date: '2026-12-21'
+  source: app.buzzsumo.com
+  language: en
+  published_at: '2026-12-21T05:28:51.000000Z'
+- title: '[2612.29946] Machine Learning-Based Physics-Guided Spectral Fusion for Glacier
+    Detection Using Landsat-8 Imagery'
+  description: 'Abstract page for arXiv paper 2612.29946: Machine Learning-Based Physics-Guided
+    Spectral Fusion for Glacier Detection Using Landsat-8 Imagery'
+  url: https://arxiv.org/abs/2612.29946
+  date: '2026-12-21'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-21T05:00:00.000000Z'
 - title: 'Comments on Quantitative Trading: Conditional Parameter Optimization: Adapting
     Parameters to Changing Market Regimes via Machine Learning'
   description: No description available.

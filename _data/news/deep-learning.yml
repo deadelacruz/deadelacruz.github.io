@@ -19,6 +19,16 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-21T00:00:00.000000Z'
+- title: Construction of a deep learning robustness analysis model for red clay slopes
+    considering the coupling effect of spatial variability and rainfall infiltration
+  description: Red clay slopes in the karst terrain of southwest China fail repeatedly
+    under rainfall, yet most stability analyses either ignore parameter spatial variability
+    ...
+  url: https://www.nature.com/articles/s41598-026-83720-y?error=cookies_not_supported&code=d801feeb-49af-4fe7-96ca-65eeff83ecd5
+  date: '2026-12-21'
+  source: nature.com
+  language: en
+  published_at: '2026-12-21T00:00:00.000000Z'
 - title: Secure deep learning driven traffic prediction and congestion management
     in smart transportation systems
   description: Traffic prediction is a fundamental component of Intelligent Transportation
