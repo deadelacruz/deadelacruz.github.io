@@ -1,4 +1,14 @@
 news_items:
+- title: 'A latency-aware lightweight machine learning framework for intrusion detection
+    in IoT network traffic: leakage-aware evaluation and ESP32 enforcement validation'
+  description: For Internet of Things (IoT) networks, lightweight intrusion detection
+    systems have to consider a tradeoff between detection quality, latency and resource
+    consu...
+  url: https://www.nature.com/articles/s41598-026-84391-5?error=cookies_not_supported&code=8fc001a2-1924-45b3-b910-138357da6859
+  date: '2026-12-21'
+  source: nature.com
+  language: en
+  published_at: '2026-12-21T00:00:00.000000Z'
 - title: 'Comments on Quantitative Trading: Conditional Parameter Optimization: Adapting
     Parameters to Changing Market Regimes via Machine Learning'
   description: No description available.
@@ -15,6 +25,15 @@ news_items:
   source: epchan.blogspot.com
   language: en
   published_at: '2026-12-20T00:17:38.000000Z'
+- title: 'Ink into Stars: Machine Learning in 108 Lectures — Kestrel DevTools'
+  description: 'DRM-free single-file offline HTML book: 108 Chinese Machine Learning
+    lectures, 165 inline InkStar geometric figures, and 53,156 native MathML equations.
+    Availab...'
+  url: https://kestreldevtools.site/ml108.html
+  date: '2026-12-20'
+  source: news.ycombinator.com
+  language: en
+  published_at: '2026-12-20T23:54:31.000000Z'
 - title: Machine learning-based prediction and validation of dry sliding wear in hybrid
     filler-reinforced LDPE composites
   description: Reliable prediction of the specific wear rate (SWR) of polymer composites
@@ -215,12 +234,3 @@ news_items:
   source: blog.chromium.org
   language: en
   published_at: '2026-12-13T00:48:07.000000Z'
-- title: Small-molecule data splitting for machine learning in drug design
-  description: Data splitting is a critical determinant of machine-learning performance
-    in small-molecule drug design. Different strategies impose distinct assumptions
-    about s...
-  url: https://www.nature.com/articles/s44386-026-00105-x?error=cookies_not_supported&code=2d6ddf39-fcd4-4f02-b34b-44ad44cc3a82
-  date: '2026-12-11'
-  source: nature.com
-  language: en
-  published_at: '2026-12-11T00:00:00.000000Z'

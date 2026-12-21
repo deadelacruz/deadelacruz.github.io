@@ -1,4 +1,24 @@
 news_items:
+- title: A dual-channel deep learning model for rapid diagnosis and Gleason grading
+    of prostate cancer
+  description: Prostate cancer is the second most common cancer worldwide, and how
+    to implement Gleason grade diagnosis using computer-aided diagnosis and treatment
+    methods ha...
+  url: https://www.nature.com/articles/s41598-026-71985-2?error=cookies_not_supported&code=bc6aaf5a-f895-48cf-859b-ef80fe69ed16
+  date: '2026-12-21'
+  source: nature.com
+  language: en
+  published_at: '2026-12-21T00:00:00.000000Z'
+- title: A hybrid variational mode decomposition and deep learning framework for data-driven
+    fault detection and classification in microgrids
+  description: Rapid and accurate disturbance detection and classification are essential
+    for ensuring uninterrupted power flow, stable operation, and secure protection
+    in mode...
+  url: https://www.nature.com/articles/s41598-026-83586-0?error=cookies_not_supported&code=ca2ccf6f-a702-4c81-94ac-378128f8747f
+  date: '2026-12-21'
+  source: nature.com
+  language: en
+  published_at: '2026-12-21T00:00:00.000000Z'
 - title: Secure deep learning driven traffic prediction and congestion management
     in smart transportation systems
   description: Traffic prediction is a fundamental component of Intelligent Transportation
@@ -140,23 +160,3 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-13T00:00:00.000000Z'
-- title: From deterministic to generative deep learning for urban air quality reconstruction
-    from sparse observations
-  description: Full-field reconstruction of air pollution is essential for evaluating
-    pollution exposure and supporting public health decision-making. However, the
-    complex int...
-  url: https://www.nature.com/articles/s44407-026-00118-w?error=cookies_not_supported&code=31a6f97b-f629-4547-a763-e6ab8cddbcb6
-  date: '2026-12-11'
-  source: nature.com
-  language: en
-  published_at: '2026-12-11T00:00:00.000000Z'
-- title: '[2612.17175] Enhanced Scalable, Generalizable, and Transferrable Cross-Domain
-    Invariant Network Analysis and Intrusion Detection System Using Deep Learning'
-  description: 'Abstract page for arXiv paper 2612.17175: Enhanced Scalable, Generalizable,
-    and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection
-    Sy...'
-  url: https://arxiv.org/abs/2612.17175
-  date: '2026-12-11'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-11T05:00:00.000000Z'
