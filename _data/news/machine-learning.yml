@@ -8,6 +8,24 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-22T05:00:00.000000Z'
+- title: Machine learning predicts pancreatitis risk after extracorporeal shock wave
+    lithotripsy
+  description: Pancreatitis is the most common complication following extracorporeal
+    shock wave lithotripsy (ESWL) for obstructing pancreatic duct stones in patients
+    with chro...
+  url: https://www.news-medical.net/news/20261222/Machine-learning-predicts-pancreatitis-risk-after-extracorporeal-shock-wave-lithotripsy.aspx
+  date: '2026-12-22'
+  source: news-medical.net
+  language: en
+  published_at: '2026-12-22T18:01:12.000000Z'
+- title: '[2612.32461] Machine learning prospects in black hole X-ray modelling'
+  description: 'Abstract page for arXiv paper 2612.32461: Machine learning prospects
+    in black hole X-ray modelling'
+  url: https://arxiv.org/abs/2612.32461
+  date: '2026-12-22'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-22T05:00:00.000000Z'
 - title: 'A latency-aware lightweight machine learning framework for intrusion detection
     in IoT network traffic: leakage-aware evaluation and ESP32 enforcement validation'
   description: For Internet of Things (IoT) networks, lightweight intrusion detection

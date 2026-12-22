@@ -9,6 +9,23 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-22T00:00:00.000000Z'
+- title: Artificial intelligence and the restructuring of news
+  description: Read the Q&A and watch the video of our conversation with the Tow-Knight
+    Center's Gina Chua on how news orgs are using agentic AI.
+  url: https://journalistsresource.org/media/artificial-intelligence-and-the-restructuring-of-news-gina-chua/
+  date: '2026-12-22'
+  source: journalistsresource.org
+  language: en
+  published_at: '2026-12-22T16:02:39.000000Z'
+- title: Artificial intelligence and immigration law – it’s going to be wild
+  description: This sponsored column is by Law Office of James Montana PLLC. All questions
+    about it should be directed to James Montana, Esq., Janice Chen, Esq., and Victoria
+    ...
+  url: https://www.arlnow.com/2026/12/22/artificial-intelligence-and-immigration-law-its-going-to-be-wild-mon1/
+  date: '2026-12-22'
+  source: arlnow.com
+  language: en
+  published_at: '2026-12-22T17:45:00.000000Z'
 - title: 'Money & Investing: Best AI Stocks to Watch in 2027 – How to Identify Real
     Winners and Avoid the Artificial Intelligence Bubble'
   description: This week on Money & Investing, Mitch Olarenshaw and I discuss the…
@@ -266,11 +283,3 @@ news_items:
   source: forums.qrz.com
   language: en
   published_at: '2026-12-13T19:18:52.000000Z'
-- title: State Duma member proposes creating global constitution for artificial intelligence
-  description: What is essential, Marina Kim contends, is a cohesive framework that
-    is accessible and comprehensible to all
-  url: https://tass.com/society/2234115
-  date: '2026-12-12'
-  source: tass.com
-  language: en
-  published_at: '2026-12-12T14:53:23.000000Z'

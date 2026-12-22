@@ -26,6 +26,14 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-22T05:00:00.000000Z'
+- title: '[2509.13623] Deep Learning in the Sequence Space'
+  description: 'Abstract page for arXiv paper 2509.13623: Deep Learning in the Sequence
+    Space'
+  url: https://arxiv.org/abs/2509.13623
+  date: '2026-12-22'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-22T05:00:00.000000Z'
 - title: A dual-channel deep learning model for rapid diagnosis and Gleason grading
     of prostate cancer
   description: Prostate cancer is the second most common cancer worldwide, and how
