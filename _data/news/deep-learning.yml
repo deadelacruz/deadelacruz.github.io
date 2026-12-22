@@ -1,4 +1,31 @@
 news_items:
+- title: '[2612.34526] Robust prediction of colorectal cancer death from histopathology
+    images using deep learning'
+  description: 'Abstract page for arXiv paper 2612.34526: Robust prediction of colorectal
+    cancer death from histopathology images using deep learning'
+  url: https://arxiv.org/abs/2612.34526
+  date: '2026-12-22'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-22T05:00:00.000000Z'
+- title: '[2612.33891] Counting photographs, not images: Duplicate-aware evaluation
+    of deep learning for skin disease classification'
+  description: 'Abstract page for arXiv paper 2612.33891: Counting photographs, not
+    images: Duplicate-aware evaluation of deep learning for skin disease classification'
+  url: https://arxiv.org/abs/2612.33891
+  date: '2026-12-22'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-22T05:00:00.000000Z'
+- title: '[2606.18932] TransitNet: A compact attention-augmented deep learning framework
+    for low-S/N transit blind searches'
+  description: 'Abstract page for arXiv paper 2606.18932: TransitNet: A compact attention-augmented
+    deep learning framework for low-S/N transit blind searches'
+  url: https://arxiv.org/abs/2606.18932
+  date: '2026-12-22'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-22T05:00:00.000000Z'
 - title: A dual-channel deep learning model for rapid diagnosis and Gleason grading
     of prostate cancer
   description: Prostate cancer is the second most common cancer worldwide, and how

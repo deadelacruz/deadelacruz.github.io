@@ -1,4 +1,14 @@
 news_items:
+- title: Evidence-based certification of artificial intelligence in safety-critical
+    systems
+  description: Learned components are entering safety-critical control and decision
+    paths faster than standards absorb them. Those standards assume faults live in
+    code, output...
+  url: https://www.nature.com/articles/s41598-026-83802-x?error=cookies_not_supported&code=76af7b55-1858-4364-80aa-9ca41d3245dc
+  date: '2026-12-22'
+  source: nature.com
+  language: en
+  published_at: '2026-12-22T00:00:00.000000Z'
 - title: 'Money & Investing: Best AI Stocks to Watch in 2027 – How to Identify Real
     Winners and Avoid the Artificial Intelligence Bubble'
   description: This week on Money & Investing, Mitch Olarenshaw and I discuss the…
@@ -256,14 +266,6 @@ news_items:
   source: forums.qrz.com
   language: en
   published_at: '2026-12-13T19:18:52.000000Z'
-- title: 'Crypto’s next reckoning: artificial intelligence, quantum computing, and
-    Washington'
-  description: AI, quantum and a new Congress all test crypto’s trust
-  url: https://fortune.com/2026/12/12/crypto-reckoning-ai-quantum-computing-washington-bitcoin/
-  date: '2026-12-12'
-  source: fortune.com
-  language: en
-  published_at: '2026-12-12T13:00:00.000000Z'
 - title: State Duma member proposes creating global constitution for artificial intelligence
   description: What is essential, Marina Kim contends, is a cohesive framework that
     is accessible and comprehensible to all
@@ -272,11 +274,3 @@ news_items:
   source: tass.com
   language: en
   published_at: '2026-12-12T14:53:23.000000Z'
-- title: The quiet transfer of human agency in the age of artificial intelligence.
-  description: The ghost in the machine has changed sides The quiet transfer of human
-    agency in the age of artificial intelligence. https://bigthink.com/business/the-ghost-in-...
-  url: https://stephenslighthouse.com/2026/12/12/the-quiet-transfer-of-human-agency-in-the-age-of-artificial-intelligence/
-  date: '2026-12-12'
-  source: stephenslighthouse.com
-  language: en
-  published_at: '2026-12-12T11:06:01.000000Z'

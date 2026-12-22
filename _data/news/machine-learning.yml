@@ -1,4 +1,13 @@
 news_items:
+- title: '[2404.02254] On Stronger Computational Separations Between Multimodal and
+    Unimodal Machine Learning'
+  description: 'Abstract page for arXiv paper 2404.02254: On Stronger Computational
+    Separations Between Multimodal and Unimodal Machine Learning'
+  url: https://arxiv.org/abs/2404.02254
+  date: '2026-12-22'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-22T05:00:00.000000Z'
 - title: 'A latency-aware lightweight machine learning framework for intrusion detection
     in IoT network traffic: leakage-aware evaluation and ESP32 enforcement validation'
   description: For Internet of Things (IoT) networks, lightweight intrusion detection
