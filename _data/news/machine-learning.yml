@@ -28,6 +28,24 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-21T05:00:00.000000Z'
+- title: Deep and Shallow Machine Learning in Music and Audio
+  description: 'English | 2023 | ISBN-13 : 978-1000984477 | 770 pages | True PDF |
+    13 MB  Providing an essential and unique bridge between the theories of signal
+    processing, ma...'
+  url: https://audioz.download/tutorials/books/306468-download_deep-and-shallow-machine-learning-in-music-and-audio.html
+  date: '2026-12-21'
+  source: audioz.download
+  language: en
+  published_at: '2026-12-21T19:58:28.000000Z'
+- title: Machine learning shows how nutrition duration impacts neonatal sepsis risks
+  description: A joint research team led by Professor Yoonjung Yoonie Joo of the Samsung
+    Advanced Institute for Health Sciences and Technology, SKKU, and Professor So
+    Yoon Ahn...
+  url: https://www.news-medical.net/news/20261221/Machine-learning-shows-how-nutrition-duration-impacts-neonatal-sepsis-risks.aspx
+  date: '2026-12-21'
+  source: news-medical.net
+  language: en
+  published_at: '2026-12-21T16:33:16.000000Z'
 - title: 'Comments on Quantitative Trading: Conditional Parameter Optimization: Adapting
     Parameters to Changing Market Regimes via Machine Learning'
   description: No description available.
