@@ -1,4 +1,23 @@
 news_items:
+- title: What Is AI? AI vs. Machine Learning vs. Deep Learning
+  description: Does the AI sticker on a toaster mean anything? We sort out AI, machine
+    learning, deep learning, and generative AI, using a bakery's spam filter as our
+    example.
+  url: https://www.kirupa.com/ai_fundamentals/what_is_ai.htm
+  date: '2026-12-23'
+  source: kirupa.com
+  language: en
+  published_at: '2026-12-23T02:16:00.000000Z'
+- title: Development and internal validation of machine learning models for screening
+    positive social-emotional and communication difficulties in infants and toddlers
+  description: Social-emotional and communication difficulties in early childhood
+    warrant timely recognition, but a screen-positive result is not a clinical diagnosis.
+    We deve...
+  url: https://www.nature.com/articles/s41598-026-67115-7?error=cookies_not_supported&code=a2e24104-7640-4b29-90dc-c78783758947
+  date: '2026-12-23'
+  source: nature.com
+  language: en
+  published_at: '2026-12-23T00:00:00.000000Z'
 - title: '[2404.02254] On Stronger Computational Separations Between Multimodal and
     Unimodal Machine Learning'
   description: 'Abstract page for arXiv paper 2404.02254: On Stronger Computational
@@ -282,19 +301,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-14T05:00:00.000000Z'
-- title: Introduction to Machine Learning in 2019
-  description: Gentle Introduction into machine learning in 2019
-  url: https://incolumitas.com/2018/11/18/introduction-machine-learning-2019/
-  date: '2026-12-13'
-  source: incolumitas.com
-  language: en
-  published_at: '2026-12-13T01:18:33.000000Z'
-- title: Fighting Unwanted Notifications with Machine Learning in Chrome
-  description: Notifications in Chrome are a useful feature to keep up with updates
-    from your favorite sites. However, we know that some notifications may be spammy
-    or even de...
-  url: http://www.blogger.com/feeds/2471378914199150966/posts/default/6194686865561872235
-  date: '2026-12-13'
-  source: blog.chromium.org
-  language: en
-  published_at: '2026-12-13T00:48:07.000000Z'

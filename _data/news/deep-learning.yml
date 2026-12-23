@@ -1,4 +1,13 @@
 news_items:
+- title: What Is AI? AI vs. Machine Learning vs. Deep Learning
+  description: Does the AI sticker on a toaster mean anything? We sort out AI, machine
+    learning, deep learning, and generative AI, using a bakery's spam filter as our
+    example.
+  url: https://www.kirupa.com/ai_fundamentals/what_is_ai.htm
+  date: '2026-12-23'
+  source: kirupa.com
+  language: en
+  published_at: '2026-12-23T02:16:00.000000Z'
 - title: '[2612.34526] Robust prediction of colorectal cancer death from histopathology
     images using deep learning'
   description: 'Abstract page for arXiv paper 2612.34526: Robust prediction of colorectal
@@ -195,13 +204,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-14T05:00:00.000000Z'
-- title: 'Quantitative inversion of mineral content in complex shale reservoirs driven
-    by interpretable deep learning: a case study of the Mahu depression'
-  description: Fine quantification of mineral composition in complex shale reservoirs
-    is a fundamental prerequisite for unraveling the enrichment mechanisms of unconventional
-    ...
-  url: https://www.nature.com/articles/s41598-026-83717-7?error=cookies_not_supported&code=dd596f27-af66-4275-acec-4aa79f422293
-  date: '2026-12-13'
-  source: nature.com
-  language: en
-  published_at: '2026-12-13T00:00:00.000000Z'
