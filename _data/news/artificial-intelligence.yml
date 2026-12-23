@@ -1,4 +1,22 @@
 news_items:
+- title: UBOC uses artificial intelligence to improve efficiency at Umid gas field
+  description: Umid-Babak Operating Company (UBOC) is using artificial intelligence
+    (AI) technologies to analyse data collected from the Umid gas field, aiming to
+    improve the ...
+  url: https://www.azernews.az/oil_and_gas/269755.html
+  date: '2026-12-23'
+  source: azernews.az
+  language: en
+  published_at: '2026-12-23T10:57:00.000000Z'
+- title: Engineering process plants as code in the age of agentic artificial intelligence
+  description: Agentic artificial intelligence could shorten process plant engineering
+    from years to weeks, but only if plants are described in a form that machines
+    can read, ...
+  url: https://www.nature.com/articles/s44286-026-00512-x?error=cookies_not_supported&code=b59a1f08-049b-4341-a56c-9d37a1f3192a
+  date: '2026-12-23'
+  source: nature.com
+  language: en
+  published_at: '2026-12-23T00:00:00.000000Z'
 - title: Evidence-based certification of artificial intelligence in safety-critical
     systems
   description: Learned components are entering safety-critical control and decision
@@ -281,14 +299,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-14T05:00:00.000000Z'
-- title: Artificial Intelligence article in QEX
-  description: 'I''ve developed an artificial intelligence OE1GAQ station that calls
-    CQ and automatically works QSOs.
-
-
-    ARRL QEX published an article about it in their...'
-  url: https://forums.qrz.com/index.php?threads/artificial-intelligence-article-in-qex.990604/
-  date: '2026-12-13'
-  source: forums.qrz.com
-  language: en
-  published_at: '2026-12-13T19:18:52.000000Z'

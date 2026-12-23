@@ -18,6 +18,24 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-23T00:00:00.000000Z'
+- title: Fortytwo launches Laser Blue, says it beats frontier models at machine learning
+    research
+  description: Fortytwo launches Laser Blue, says it beats frontier models at machine
+    learning research - SiliconANGLE
+  url: https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/
+  date: '2026-12-23'
+  source: siliconangle.com
+  language: en
+  published_at: '2026-12-23T16:00:30.000000Z'
+- title: '[2612.35573] Physics-Based Scientific Machine Learning Framework for Attenuation-Aware
+    X-ray Fluorescence Tomography'
+  description: 'Abstract page for arXiv paper 2612.35573: Physics-Based Scientific
+    Machine Learning Framework for Attenuation-Aware X-ray Fluorescence Tomography'
+  url: https://arxiv.org/abs/2612.35573
+  date: '2026-12-23'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-23T05:00:00.000000Z'
 - title: '[2404.02254] On Stronger Computational Separations Between Multimodal and
     Unimodal Machine Learning'
   description: 'Abstract page for arXiv paper 2404.02254: On Stronger Computational
