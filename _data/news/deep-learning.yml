@@ -8,6 +8,16 @@ news_items:
   source: kirupa.com
   language: en
   published_at: '2026-12-23T02:16:00.000000Z'
+- title: Interpretable patterning rules by integrating mechanistic modeling and deep
+    learning
+  description: Programming self-organized patterns using living cells is challenging
+    due to the difficulty of navigating a high-dimensional design space. Pattern emergence
+    and...
+  url: https://www.nature.com/articles/s44286-026-00470-4?error=cookies_not_supported&code=35d8e3a0-b21d-4dd0-b2bd-1246e8fc2e55
+  date: '2026-12-23'
+  source: nature.com
+  language: en
+  published_at: '2026-12-23T00:00:00.000000Z'
 - title: '[2612.34526] Robust prediction of colorectal cancer death from histopathology
     images using deep learning'
   description: 'Abstract page for arXiv paper 2612.34526: Robust prediction of colorectal
