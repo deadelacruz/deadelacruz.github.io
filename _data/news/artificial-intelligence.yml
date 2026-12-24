@@ -1,4 +1,24 @@
 news_items:
+- title: 'My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at
+    the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence'
+  description: My new book explores the cybercrime industry, its links to geopolitics
+    and AI, and the global threat it poses to our society. I’m pleased to announce
+    the…
+  url: https://www.itsecuritynews.info/my-new-book-is-out-the-cybercrime-factory-the-new-illegal-industry-at-the-crossroads-of-cybercrime-geopolitics-and-artificial-intelligence-2/
+  date: '2026-12-24'
+  source: itsecuritynews.info
+  language: en
+  published_at: '2026-12-24T02:03:16.000000Z'
+- title: 'IT Security News Hourly Summary 2026-12-24 04h : My New Book is out! THE
+    CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime,
+    Geopolitics and Artificial Intelligence and 3 mor'
+  description: '4 posts published in the last hour, including: My New Book is out!
+    THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime…'
+  url: https://www.itsecuritynews.info/it-security-news-hourly-summary-2026-12-24-04h-my-new-book-is-out-the-cybercrime-factory-the-new-illegal-industry-at-the-crossroads-of-cybercrime-geopolitics-and-artificial-intelligence-and-3-mor/
+  date: '2026-12-24'
+  source: itsecuritynews.info
+  language: en
+  published_at: '2026-12-24T03:00:15.000000Z'
 - title: UBOC uses artificial intelligence to improve efficiency at Umid gas field
   description: Umid-Babak Operating Company (UBOC) is using artificial intelligence
     (AI) technologies to analyse data collected from the Umid gas field, aiming to
@@ -281,21 +301,3 @@ news_items:
   source: thehindu.com
   language: en
   published_at: '2026-12-15T17:04:09.000000Z'
-- title: '[2612.18534] Agentic Artificial Intelligence for Distributed Large Multimodal
-    Models'
-  description: 'Abstract page for arXiv paper 2612.18534: Agentic Artificial Intelligence
-    for Distributed Large Multimodal Models'
-  url: https://arxiv.org/abs/2612.18534
-  date: '2026-12-14'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-14T05:00:00.000000Z'
-- title: '[2612.18688] Artificial Intelligence for Decision Support in Command and
-    Control Systems'
-  description: 'Abstract page for arXiv paper 2612.18688: Artificial Intelligence
-    for Decision Support in Command and Control Systems'
-  url: https://arxiv.org/abs/2612.18688
-  date: '2026-12-14'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-14T05:00:00.000000Z'

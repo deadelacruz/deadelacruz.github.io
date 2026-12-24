@@ -195,31 +195,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-16T05:00:00.000000Z'
-- title: '[2612.17634] RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition'
-  description: 'Abstract page for arXiv paper 2612.17634: RGB vs. Landmark Based Deep
-    Learning for Word Level ASL Recognition'
-  url: https://arxiv.org/abs/2612.17634
-  date: '2026-12-14'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-14T05:00:00.000000Z'
-- title: '[2612.17861] Deep Learning and Causal Inference in Preclinical Drug Discovery:
-    From Prediction to Causal Evidence'
-  description: 'Abstract page for arXiv paper 2612.17861: Deep Learning and Causal
-    Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence'
-  url: https://arxiv.org/abs/2612.17861
-  date: '2026-12-14'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-14T05:00:00.000000Z'
-- title: '[2612.18829] DILITHIUM: Deep Learning with Limited Supervision for the Segmentation
-    of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised
-    and Weakly Supervised Learni'
-  description: 'Abstract page for arXiv paper 2612.18829: DILITHIUM: Deep Learning
-    with Limited Supervision for the Segmentation of Vessels in High-Resolution 7
-    Tesla Magnetic ...'
-  url: https://arxiv.org/abs/2612.18829
-  date: '2026-12-14'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-14T05:00:00.000000Z'
