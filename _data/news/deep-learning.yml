@@ -1,4 +1,30 @@
 news_items:
+- title: '[2606.15268] When to use what Schatten-$p$ norm in deep learning?'
+  description: 'Abstract page for arXiv paper 2606.15268: When to use what Schatten-$p$
+    norm in deep learning?'
+  url: https://arxiv.org/abs/2606.15268
+  date: '2026-12-24'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-24T05:00:00.000000Z'
+- title: '[2612.37983] Deep learning for continuous lead-time prediction of thermoacoustic
+    instabilities in an annular combustor'
+  description: 'Abstract page for arXiv paper 2612.37983: Deep learning for continuous
+    lead-time prediction of thermoacoustic instabilities in an annular combustor'
+  url: https://arxiv.org/abs/2612.37983
+  date: '2026-12-24'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-24T05:00:00.000000Z'
+- title: '[2508.04301] Extreme Event Precursor Detection in Dynamical Systems Using
+    a Recurrence-Based Deep Learning Framework'
+  description: 'Abstract page for arXiv paper 2508.04301: Extreme Event Precursor
+    Detection in Dynamical Systems Using a Recurrence-Based Deep Learning Framework'
+  url: https://arxiv.org/abs/2508.04301
+  date: '2026-12-24'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-24T05:00:00.000000Z'
 - title: What Is AI? AI vs. Machine Learning vs. Deep Learning
   description: Does the AI sticker on a toaster mean anything? We sort out AI, machine
     learning, deep learning, and generative AI, using a bakery's spam filter as our

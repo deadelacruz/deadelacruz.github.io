@@ -8,6 +8,22 @@ news_items:
   source: news-medical.net
   language: en
   published_at: '2026-12-24T04:37:00.000000Z'
+- title: '[2612.38108] Universality and Equivalence Classes in Machine Learning Dynamics'
+  description: 'Abstract page for arXiv paper 2612.38108: Universality and Equivalence
+    Classes in Machine Learning Dynamics'
+  url: https://arxiv.org/abs/2612.38108
+  date: '2026-12-24'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-24T05:00:00.000000Z'
+- title: '[2612.39526] Machine learning holomorphic modular forms via eta products'
+  description: 'Abstract page for arXiv paper 2612.39526: Machine learning holomorphic
+    modular forms via eta products'
+  url: https://arxiv.org/abs/2612.39526
+  date: '2026-12-24'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-24T05:00:00.000000Z'
 - title: What Is AI? AI vs. Machine Learning vs. Deep Learning
   description: Does the AI sticker on a toaster mean anything? We sort out AI, machine
     learning, deep learning, and generative AI, using a bakery's spam filter as our

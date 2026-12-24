@@ -19,6 +19,24 @@ news_items:
   source: itsecuritynews.info
   language: en
   published_at: '2026-12-24T03:00:15.000000Z'
+- title: '[2403.17333] The Pursuit of Fairness in Artificial Intelligence Models:
+    A Survey'
+  description: 'Abstract page for arXiv paper 2403.17333: The Pursuit of Fairness
+    in Artificial Intelligence Models: A Survey'
+  url: https://arxiv.org/abs/2403.17333
+  date: '2026-12-24'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-24T05:00:00.000000Z'
+- title: '[2612.39655] From Artificial Intelligence to Synthesized Intelligence: Toward
+    Honest, Capable, and Deterministic Cognition'
+  description: 'Abstract page for arXiv paper 2612.39655: From Artificial Intelligence
+    to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition'
+  url: https://arxiv.org/abs/2612.39655
+  date: '2026-12-24'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-24T05:00:00.000000Z'
 - title: UBOC uses artificial intelligence to improve efficiency at Umid gas field
   description: Umid-Babak Operating Company (UBOC) is using artificial intelligence
     (AI) technologies to analyse data collected from the Umid gas field, aiming to
