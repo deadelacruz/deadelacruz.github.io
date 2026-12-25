@@ -7,6 +7,23 @@ news_items:
   source: indiatoday.intoday.in
   language: en
   published_at: '2026-12-25T02:30:00.000000Z'
+- title: Artificial Intelligence and Its Uses Dominated the Headlines in 2026
+  description: Artificial intelligence (AI) dominated headlines this year — and not
+    always for good reasons.
+  url: https://www.ncregister.com/news/2026-church-ai-stories
+  date: '2026-12-25'
+  source: ncregister.com
+  language: en
+  published_at: '2026-12-25T11:00:13.000000Z'
+- title: 'WATCH: Pope Leo Sounds Alarm Over Artificial Intelligence in Christmas Day
+    Address'
+  description: Pope Leo XIV devoted a portion of his Christmas Day remarks on Friday
+    to cautioning against the dangers of artificial intelligence.
+  url: https://www.mediaite.com/media/news/watch-pope-leo-sounds-alarm-over-artificial-intelligence-in-christmas-day-address/
+  date: '2026-12-25'
+  source: mediaite.com
+  language: en
+  published_at: '2026-12-25T15:03:38.000000Z'
 - title: 'My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at
     the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence'
   description: My new book explores the cybercrime industry, its links to geopolitics
@@ -292,12 +309,3 @@ news_items:
   source: vtdigger.org
   language: en
   published_at: '2026-12-15T23:00:27.000000Z'
-- title: McDonaldisation of creativity in the age of artificial intelligence
-  description: While the production and consumption of AI-generated content can lead
-    to the homogenisation of creativity, the choice rests with us as ‘prosumers’,
-    on wheth...
-  url: https://www.thehindu.com/sci-tech/technology/mcdonaldisation-of-creativity-in-the-age-of-artificial-intelligence/article71819540.ece
-  date: '2026-12-15'
-  source: thehindu.com
-  language: en
-  published_at: '2026-12-15T17:04:09.000000Z'

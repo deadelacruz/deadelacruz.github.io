@@ -14,6 +14,29 @@ news_items:
   source: rlsbb.ru
   language: en
   published_at: '2026-12-25T00:48:11.000000Z'
+- title: Senior Software Engineer, Machine Learning & Infrastructure at CollectWise
+  description: 'About Us
+
+
+    CollectWise is a fast-growing and well-funded Y Combinator-backed startup. We’re
+    using generative AI to automate debt collection, a $35B market in t...'
+  url: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure
+  date: '2026-12-25'
+  source: news.ycombinator.com
+  language: en
+  published_at: '2026-12-25T07:01:20.000000Z'
+- title: Decoding Machine Learning Understanding algorithms through math and Python
+    implementation – ReleaseBB
+  description: '
+
+
+    AI is powering modern industries across different domains, from recommendations
+    to forecasting, making it a must-have skill. As global AI adoption accelerates...'
+  url: https://post.rlsbb.cc/decoding-machine-learning-understanding-algorithms-through-math-and-python-implementation/
+  date: '2026-12-25'
+  source: rlsbb.ru
+  language: en
+  published_at: '2026-12-25T08:07:33.000000Z'
 - title: Machine learning offers modest gains in predicting colorectal cancer screening
   description: We compared logistic regression, random forest, and extreme gradient
     boosting (XGBoost) for classifying current colorectal cancer screening status
