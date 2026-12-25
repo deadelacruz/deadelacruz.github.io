@@ -1,4 +1,19 @@
 news_items:
+- title: Machine Learning for Data Science Theory, Algorithms, and Practical Applications
+    with Python – ReleaseBB
+  description: '
+
+
+    What separates a machine learning model that performs well in an experiment from
+    one you can trust when real decisions are at stake?
+
+
+    In one of this book’s ...'
+  url: https://post.rlsbb.cc/machine-learning-for-data-science-theory-algorithms-and-practical-applications-with-python/
+  date: '2026-12-25'
+  source: rlsbb.ru
+  language: en
+  published_at: '2026-12-25T00:48:11.000000Z'
 - title: Machine learning offers modest gains in predicting colorectal cancer screening
   description: We compared logistic regression, random forest, and extreme gradient
     boosting (XGBoost) for classifying current colorectal cancer screening status
@@ -289,31 +304,3 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-16T00:00:00.000000Z'
-- title: '[2503.23616] Interpretable Machine Learning in Physics: A Review'
-  description: 'Abstract page for arXiv paper 2503.23616: Interpretable Machine Learning
-    in Physics: A Review'
-  url: https://arxiv.org/abs/2503.23616
-  date: '2026-12-15'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-15T05:00:00.000000Z'
-- title: Physics-guided hybrid machine learning predicts contamination-induced flashover
-    voltage of outdoor insulators
-  description: Accurate prediction of contamination-induced flashover voltage in outdoor
-    insulators is critical for power-system reliability and maintenance planning.
-    Empirica...
-  url: https://www.nature.com/articles/s41598-026-81204-7?error=cookies_not_supported&code=e571ccae-33ee-4ff9-beb9-2a68cdcba86f
-  date: '2026-12-15'
-  source: nature.com
-  language: en
-  published_at: '2026-12-15T00:00:00.000000Z'
-- title: Research on rapid identification of coal origin based on terahertz spectroscopy
-    and machine learning
-  description: Non-destructive and rapid identification of coal origin is essential
-    for optimizing resource utilization, improving industrial efficiency, and supporting
-    enviro...
-  url: https://www.nature.com/articles/s41598-026-80150-8?error=cookies_not_supported&code=7009d750-05d2-48a7-9c69-7c6206574a21
-  date: '2026-12-15'
-  source: nature.com
-  language: en
-  published_at: '2026-12-15T00:00:00.000000Z'

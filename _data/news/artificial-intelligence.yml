@@ -1,4 +1,12 @@
 news_items:
+- title: 'BSc Artificial Intelligence or BSc Computer Science: Which course to choose?'
+  description: Students choosing a technology degree can compare BSc Artificial Intelligence
+    with BSc Computer Science. The decision depends on curriculum preferences, mathema...
+  url: https://www.indiatoday.in/education-today/featurephilia/story/bsc-artificial-intelligence-or-computer-science-courses-eligibility-careers-this-or-that-3068264-2026-12-25
+  date: '2026-12-25'
+  source: indiatoday.intoday.in
+  language: en
+  published_at: '2026-12-25T02:30:00.000000Z'
 - title: 'My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at
     the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence'
   description: My new book explores the cybercrime industry, its links to geopolitics
@@ -276,32 +284,6 @@ news_items:
   source: en.abna24.com
   language: en
   published_at: '2026-12-16T08:51:00.000000Z'
-- title: Artificial intelligence for intelligence analysis
-  description: Artificial intelligence can augment intelligence analysis by operationalising
-    psychological theories of violent extremism across individual, interpersonal,
-    and ...
-  url: https://www.nature.com/articles/s44387-026-00174-3?error=cookies_not_supported&code=1390daca-380b-485e-bb83-f2e9d7115bc9
-  date: '2026-12-15'
-  source: nature.com
-  language: en
-  published_at: '2026-12-15T00:00:00.000000Z'
-- title: '[2612.19100] A BIT-TOKEN Theory of Artificial Intelligence'
-  description: 'Abstract page for arXiv paper 2612.19100: A BIT-TOKEN Theory of Artificial
-    Intelligence'
-  url: https://arxiv.org/abs/2612.19100
-  date: '2026-12-15'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-15T05:00:00.000000Z'
-- title: '[2612.21976] Possibilities and Challenges for Artificial Intelligence in
-    Military Applications'
-  description: 'Abstract page for arXiv paper 2612.21976: Possibilities and Challenges
-    for Artificial Intelligence in Military Applications'
-  url: https://arxiv.org/abs/2612.21976
-  date: '2026-12-15'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-15T05:00:00.000000Z'
 - title: Artificial intelligence shifts college computer science options
   description: A department chair said demand was once so high that senior computer
     science majors were restricted in how many courses they could take.
