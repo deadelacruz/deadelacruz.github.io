@@ -17,6 +17,15 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-26T05:00:00.000000Z'
+- title: '[2612.40391] From Model Performance to Clinical Value in Medical Artificial
+    Intelligence'
+  description: 'Abstract page for arXiv paper 2612.40391: From Model Performance to
+    Clinical Value in Medical Artificial Intelligence'
+  url: https://arxiv.org/abs/2612.40391
+  date: '2026-12-26'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-26T05:00:00.000000Z'
 - title: 'BSc Artificial Intelligence or BSc Computer Science: Which course to choose?'
   description: Students choosing a technology degree can compare BSc Artificial Intelligence
     with BSc Computer Science. The decision depends on curriculum preferences, mathema...
