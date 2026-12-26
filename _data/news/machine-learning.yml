@@ -1,4 +1,12 @@
 news_items:
+- title: '10-411: Compilers for Machine Learning'
+  description: 'Build a compiler from scratch. Train real models. 10-411: Compilers
+    for Machine Learning at Carnegie Mellon University, Spring 2027.'
+  url: https://10-411.com/
+  date: '2026-12-26'
+  source: lobste.rs
+  language: en
+  published_at: '2026-12-26T11:55:25.000000Z'
 - title: Machine Learning for Data Science Theory, Algorithms, and Practical Applications
     with Python – ReleaseBB
   description: '
