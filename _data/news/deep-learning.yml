@@ -1,4 +1,31 @@
 news_items:
+- title: '[2612.41227] Parrot: Pareto-Guided Search for Compositional Perturbation
+    Testing of Deep Learning Systems'
+  description: 'Abstract page for arXiv paper 2612.41227: Parrot: Pareto-Guided Search
+    for Compositional Perturbation Testing of Deep Learning Systems'
+  url: https://arxiv.org/abs/2612.41227
+  date: '2026-12-26'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-26T05:00:00.000000Z'
+- title: '[2612.40656] RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM
+    for Explainable Rice Variant Identification'
+  description: 'Abstract page for arXiv paper 2612.40656: RiceNet: An Ensemble-Based
+    Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification'
+  url: https://arxiv.org/abs/2612.40656
+  date: '2026-12-26'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-26T05:00:00.000000Z'
+- title: '[2506.03177] Deep Learning-Based Breast Cancer Detection in Mammography:
+    A Multi-Center Validation Study in Thai Population'
+  description: 'Abstract page for arXiv paper 2506.03177: Deep Learning-Based Breast
+    Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population'
+  url: https://arxiv.org/abs/2506.03177
+  date: '2026-12-26'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-26T05:00:00.000000Z'
 - title: '[2606.15268] When to use what Schatten-$p$ norm in deep learning?'
   description: 'Abstract page for arXiv paper 2606.15268: When to use what Schatten-$p$
     norm in deep learning?'
@@ -194,30 +221,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-17T05:00:00.000000Z'
-- title: DeepWoc - Deep Learning Based Character Controller
-  description: Get the DeepWoc - Deep Learning Based Character Controller package
-    from AiKodex and speed up your game development process. Find this & other Physics
-    options on...
-  url: https://assetstore.unity.com/packages/tools/physics/deepwoc-deep-learning-based-character-controller-445502
-  date: '2026-12-16'
-  source: unity3d.com
-  language: en
-  published_at: '2026-12-16T02:22:10.000000Z'
-- title: '[2605.06395] Consistent Geometric Deep Learning via Hilbert Bundles and
-    Cellular Sheaves'
-  description: 'Abstract page for arXiv paper 2605.06395: Consistent Geometric Deep
-    Learning via Hilbert Bundles and Cellular Sheaves'
-  url: https://arxiv.org/abs/2605.06395
-  date: '2026-12-16'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-16T05:00:00.000000Z'
-- title: '[2612.23970] Enhancing Trust in Automated Banking: An Explainable Deep Learning
-    Approach to Forged Cheque Signature Verification'
-  description: 'Abstract page for arXiv paper 2612.23970: Enhancing Trust in Automated
-    Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification'
-  url: https://arxiv.org/abs/2612.23970
-  date: '2026-12-16'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-16T05:00:00.000000Z'

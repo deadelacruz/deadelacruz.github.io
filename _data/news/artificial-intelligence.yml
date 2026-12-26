@@ -1,4 +1,22 @@
 news_items:
+- title: Elon Musk challenges rivals over their artificial intelligence capabilities
+  description: Elon Musk, CEO of SpaceX and Tesla and the world's richest man, has
+    defended his contributions to artificial intelligence (AI), pointing to technological
+    achiev...
+  url: https://www.azernews.az/region/269930.html
+  date: '2026-12-26'
+  source: azernews.az
+  language: en
+  published_at: '2026-12-26T05:00:00.000000Z'
+- title: '[2612.40334] The additive illusion of artificial intelligence in scientific
+    discovery'
+  description: 'Abstract page for arXiv paper 2612.40334: The additive illusion of
+    artificial intelligence in scientific discovery'
+  url: https://arxiv.org/abs/2612.40334
+  date: '2026-12-26'
+  source: arxiv.org
+  language: en
+  published_at: '2026-12-26T05:00:00.000000Z'
 - title: 'BSc Artificial Intelligence or BSc Computer Science: Which course to choose?'
   description: Students choosing a technology degree can compare BSc Artificial Intelligence
     with BSc Computer Science. The decision depends on curriculum preferences, mathema...
@@ -266,31 +284,6 @@ news_items:
   source: journals.plos.org
   language: en
   published_at: '2026-12-17T18:58:33.000000Z'
-- title: Artificial intelligence encryption threats are getting seriously out of hand
-  description: Dramatic social media posts from tech leaders like Elon Musk and Cloudflare
-    CEO Matthew Prince amplified panic without offering verifiable evidence.
-  url: https://www.japantimes.co.jp/commentary/2026/12/16/world/ai-encryption-threats-grow/
-  date: '2026-12-16'
-  source: japantimes.co.jp
-  language: en
-  published_at: '2026-12-16T03:06:00.000000Z'
-- title: Artificial intelligence drives divergent emission futures
-  description: Artificial intelligence (AI) may affect GHG emissions in beneficial
-    or detrimental ways. These impacts are not represented in recent assessments of
-    climate chan...
-  url: https://www.nature.com/articles/s41558-026-02793-9?error=cookies_not_supported&code=de461dd6-c5f3-4a4a-b408-43995b06e45d
-  date: '2026-12-16'
-  source: app.buzzsumo.com
-  language: en
-  published_at: '2026-12-16T00:00:00.000000Z'
-- title: '[2612.23625] Finding scientific opportunities for artificial intelligence'
-  description: 'Abstract page for arXiv paper 2612.23625: Finding scientific opportunities
-    for artificial intelligence'
-  url: https://arxiv.org/abs/2612.23625
-  date: '2026-12-16'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-16T05:00:00.000000Z'
 - title: 'Photos: Scientific session "Artificial Intelligence and New Horizon of Research
     in Islamic Studies" held at ABNA News Agency'
   description: 'AhlulBayt News Agency: The scientific and research session "Artificial
@@ -301,11 +294,3 @@ news_items:
   source: en.abna24.com
   language: en
   published_at: '2026-12-16T08:51:00.000000Z'
-- title: Artificial intelligence shifts college computer science options
-  description: A department chair said demand was once so high that senior computer
-    science majors were restricted in how many courses they could take.
-  url: https://vtdigger.org/2026/12/15/artificial-intelligence-shifts-college-computer-science-options/
-  date: '2026-12-15'
-  source: vtdigger.org
-  language: en
-  published_at: '2026-12-15T23:00:27.000000Z'
