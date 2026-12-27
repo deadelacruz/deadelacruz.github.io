@@ -18,6 +18,16 @@ news_items:
   source: livemint.com
   language: en
   published_at: '2026-12-27T10:00:09.000000Z'
+- title: Nobel Prize-winning ‘godfather of AI’ warns artificial intelligence could
+    lead to total catastrophe
+  description: Hinton outlined two possible scenarios ranging from a ‘bleak future’
+    to a ‘wonderful future’ and called for a regulatory framework modelled on the
+    appro...
+  url: https://en.protothema.gr/2026/12/27/nobel-prize-winning-godfather-of-ai-warns-artificial-intelligence-could-lead-to-total-catastrophe/
+  date: '2026-12-27'
+  source: en.protothema.gr
+  language: en
+  published_at: '2026-12-27T17:37:03.000000Z'
 - title: Elon Musk challenges rivals over their artificial intelligence capabilities
   description: Elon Musk, CEO of SpaceX and Tesla and the world's richest man, has
     defended his contributions to artificial intelligence (AI), pointing to technological
@@ -286,13 +296,3 @@ news_items:
   source: app.buzzsumo.com
   language: en
   published_at: '2026-12-18T15:52:26.000000Z'
-- title: Ten quick tips for releasing trustworthy bioinformatics tools built with
-    artificial intelligence
-  description: Artificial intelligence has changed how scientific software is developed,
-    allowing researchers to produce working prototypes in hours. Coding, however,
-    is only ...
-  url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015015
-  date: '2026-12-17'
-  source: journals.plos.org
-  language: en
-  published_at: '2026-12-17T18:58:33.000000Z'
