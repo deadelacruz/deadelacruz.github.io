@@ -7,6 +7,16 @@ news_items:
   source: lobste.rs
   language: en
   published_at: '2026-12-26T11:55:25.000000Z'
+- title: Machine Learning With Radiomics and Dosiomics for Personalized Prediction
+    of Thoracic Radiotherapy Toxicity
+  description: Radiomics from computed tomography and dosiomics from three-dimensional
+    dose maps have been investigated for prediction of toxicity after thoracic radiotherapy
+    ...
+  url: https://pubmed.ncbi.nlm.nih.gov/43242745/
+  date: '2026-12-26'
+  source: ncbi.nlm.nih.gov
+  language: en
+  published_at: '2026-12-26T11:00:00.000000Z'
 - title: Machine Learning for Data Science Theory, Algorithms, and Practical Applications
     with Python – ReleaseBB
   description: '
@@ -253,34 +263,6 @@ news_items:
   source: ncbi.nlm.nih.gov
   language: en
   published_at: '2026-12-18T11:00:00.000000Z'
-- title: Seismic vulnerability assessment of school buildings in Sikkim using rapid
-    visual screening and machine learning
-  description: This study presents Rapid Visual Screening (RVS) based seismic vulnerability
-    assessment of 303 reinforced concrete framed school buildings in the earthquake-pro...
-  url: https://www.nature.com/articles/s41598-026-71435-z?error=cookies_not_supported&code=50228dee-5690-4951-a774-38b7a9882d99
-  date: '2026-12-17'
-  source: nature.com
-  language: en
-  published_at: '2026-12-17T00:00:00.000000Z'
-- title: 'Interpretable machine learning for fatigue life prediction of welded joints:
-    cross-study generalization and materials effects'
-  description: Predicting the fatigue life of welded joints remains challenging because
-    experimental results vary considerably with material properties, joint geometry,
-    weldin...
-  url: https://www.nature.com/articles/s41598-026-82210-5?error=cookies_not_supported&code=3fc30d0c-06a1-4f8b-99fb-08c697c1833f
-  date: '2026-12-17'
-  source: nature.com
-  language: en
-  published_at: '2026-12-17T00:00:00.000000Z'
-- title: A combined computational and machine learning study of functionalized fullerenes
-    for docking-score-based prioritization of cancer-related protein targets
-  description: The identification of functional nanostructures with selective anticancer
-    activity remains a major challenge due to the complexity of protein–ligand interacti...
-  url: https://www.nature.com/articles/s41598-026-84753-z?error=cookies_not_supported&code=24f52581-7eb1-4285-bb10-c1db5ae93be4
-  date: '2026-12-17'
-  source: nature.com
-  language: en
-  published_at: '2026-12-17T00:00:00.000000Z'
 - title: Quantum Machine Learning in Practice
   description: 'Quantum Machine Learning in Practice: Build hybrid quantum-classical
     models with Python, Qiskit, PennyLane, and quantum neural networks. Build and
@@ -290,31 +272,3 @@ news_items:
   source: wowebook.org
   language: en
   published_at: '2026-12-17T09:05:14.000000Z'
-- title: Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling
-    reactions
-  description: Finding efficient substrate–catalyst combinations for palladium-catalyzed
-    cross-coupling reactions remains a critical challenge in synthetic chemistry,
-    with b...
-  url: https://www.nature.com/articles/s43588-026-01106-6?error=cookies_not_supported&code=14db89d4-29bd-4c78-b69f-9a935594d3fb
-  date: '2026-12-17'
-  source: nature.com
-  language: en
-  published_at: '2026-12-17T00:00:00.000000Z'
-- title: '[2612.25198] A Self-Improving Rubric-Generation Agent for Machine Learning
-    Paper Reproduction'
-  description: 'Abstract page for arXiv paper 2612.25198: A Self-Improving Rubric-Generation
-    Agent for Machine Learning Paper Reproduction'
-  url: https://arxiv.org/abs/2612.25198
-  date: '2026-12-17'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-17T05:00:00.000000Z'
-- title: Machine learning-guided design of biochar-based carbon materials for sustainable
-    agriculture
-  description: Biochar offers considerable potential for soil remediation and sustainable
-    agriculture, but rational design is limited by complex feedstock-process relationshi...
-  url: https://www.nature.com/articles/s44296-026-00133-8?error=cookies_not_supported&code=76f9180f-7fe3-45d9-8ac3-916ed7a33e4a
-  date: '2026-12-17'
-  source: nature.com
-  language: en
-  published_at: '2026-12-17T00:00:00.000000Z'

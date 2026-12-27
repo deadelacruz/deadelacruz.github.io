@@ -26,6 +26,15 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-26T05:00:00.000000Z'
+- title: Google is about to do to artificial intelligence what it did to search
+  description: The next great American AI company may have a better chatbot. Raquel
+    Debono wonders how you’ll ever find out if Google has already paid for the best
+    spot on y...
+  url: https://www.theblaze.com/columns/opinion/google-is-about-to-do-to-artificial-intelligence-what-it-did-to-search
+  date: '2026-12-26'
+  source: theblaze.com
+  language: en
+  published_at: '2026-12-26T20:00:00.000000Z'
 - title: 'BSc Artificial Intelligence or BSc Computer Science: Which course to choose?'
   description: Students choosing a technology degree can compare BSc Artificial Intelligence
     with BSc Computer Science. The decision depends on curriculum preferences, mathema...
@@ -258,13 +267,6 @@ news_items:
   source: app.buzzsumo.com
   language: en
   published_at: '2026-12-18T15:52:26.000000Z'
-- title: '[2612.26960] Generative Artificial Intelligence'
-  description: 'Abstract page for arXiv paper 2612.26960: Generative Artificial Intelligence'
-  url: https://arxiv.org/abs/2612.26960
-  date: '2026-12-17'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-17T05:00:00.000000Z'
 - title: Croatia to invest almost €1 billion in artificial intelligence
   description: Croatia has adopted a €936 million AI development plan through 2032,
     featuring 34 measures covering digital skills, infrastructure, research and innovation.
@@ -273,14 +275,6 @@ news_items:
   source: croatiaweek.com
   language: en
   published_at: '2026-12-17T12:36:11.000000Z'
-- title: 'Skydance: Artificial Intelligence Will Make IPs All The More Valuable'
-  description: Skydance's franchises could be cheaper to monetize if AI cuts film
-    costs by up to 80%, set against $87 billion in debt and union resistance.
-  url: https://seekingalpha.com/article/4978504-skydance-artificial-intelligence-will-make-ips-all-the-more-valuable
-  date: '2026-12-17'
-  source: seekingalpha.com
-  language: en
-  published_at: '2026-12-17T05:44:41.000000Z'
 - title: Artificial Intelligence data centres are getting digital twins before they
     are built
   description: AI data centres adopt digital twins to simulate infrastructure before
