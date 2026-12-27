@@ -263,12 +263,3 @@ news_items:
   source: ncbi.nlm.nih.gov
   language: en
   published_at: '2026-12-18T11:00:00.000000Z'
-- title: Quantum Machine Learning in Practice
-  description: 'Quantum Machine Learning in Practice: Build hybrid quantum-classical
-    models with Python, Qiskit, PennyLane, and quantum neural networks. Build and
-    evaluate'
-  url: https://www.wowebook.org/quantum-machine-learning-in-practice/
-  date: '2026-12-17'
-  source: wowebook.org
-  language: en
-  published_at: '2026-12-17T09:05:14.000000Z'

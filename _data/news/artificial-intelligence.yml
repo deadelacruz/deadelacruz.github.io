@@ -1,4 +1,23 @@
 news_items:
+- title: Will 2027 Be the Year When Artificial Intelligence Breaks the World?
+  description: Billions of believers celebrate the birth of Jesus as a symbol of hope
+    and a turning point in human history. Two thousand years later, the emergence
+    of generati...
+  url: https://whowhatwhy.org/science/artificial-intelligence/will-2027-be-the-year-when-artificial-intelligence-breaks-the-world/
+  date: '2026-12-27'
+  source: whowhatwhy.org
+  language: en
+  published_at: '2026-12-27T12:01:46.000000Z'
+- title: The Philippines and Pax Silica—How America’s artificial intelligence ambitions
+    are colliding with its colonial past
+  description: America's past in the Philippines may be driving the pushback in the
+    country against its joining the Pax Silica. It mirrors growing tensions over the
+    expansion ...
+  url: https://www.livemint.com/opinion/online-views/the-philippines-and-pax-silica-how-america-s-artificial-intelligence-ambitions-are-colliding-with-its-colonial-past-11798201472288.html
+  date: '2026-12-27'
+  source: livemint.com
+  language: en
+  published_at: '2026-12-27T10:00:09.000000Z'
 - title: Elon Musk challenges rivals over their artificial intelligence capabilities
   description: Elon Musk, CEO of SpaceX and Tesla and the world's richest man, has
     defended his contributions to artificial intelligence (AI), pointing to technological
@@ -267,24 +286,6 @@ news_items:
   source: app.buzzsumo.com
   language: en
   published_at: '2026-12-18T15:52:26.000000Z'
-- title: Croatia to invest almost €1 billion in artificial intelligence
-  description: Croatia has adopted a €936 million AI development plan through 2032,
-    featuring 34 measures covering digital skills, infrastructure, research and innovation.
-  url: https://www.croatiaweek.com/croatia-artificial-intelligence-plan-2032-2/
-  date: '2026-12-17'
-  source: croatiaweek.com
-  language: en
-  published_at: '2026-12-17T12:36:11.000000Z'
-- title: Artificial Intelligence data centres are getting digital twins before they
-    are built
-  description: AI data centres adopt digital twins to simulate infrastructure before
-    build, driven by Deloitte India, HCLTech, Ola Electric, and partners like NVIDIA
-    Omniverse...
-  url: https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece
-  date: '2026-12-17'
-  source: thehindu.com
-  language: en
-  published_at: '2026-12-17T08:08:11.000000Z'
 - title: Ten quick tips for releasing trustworthy bioinformatics tools built with
     artificial intelligence
   description: Artificial intelligence has changed how scientific software is developed,
