@@ -237,13 +237,3 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-19T00:00:00.000000Z'
-- title: 'Targeted gene expression profiling combined with machine learning to support
-    pathologist in lymphoma diagnosis: a study of 2033 cases from France'
-  description: Lymphoma diagnosis is considered to be challenging for pathologists,
-    due to the large number of existing entities and the numerous markers used for
-    classificati...
-  url: https://pubmed.ncbi.nlm.nih.gov/43211977/
-  date: '2026-12-18'
-  source: ncbi.nlm.nih.gov
-  language: en
-  published_at: '2026-12-18T11:00:00.000000Z'

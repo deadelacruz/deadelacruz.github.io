@@ -9,6 +9,31 @@ news_items:
   source: dimsumdaily.hk
   language: en
   published_at: '2026-12-28T02:57:18.000000Z'
+- title: Artificial Intelligence Inspection
+  description: The year proved to be one of experimentation and learning when it came
+    to using the technology in auto retail. What will 2027 hold?
+  url: https://www.fi-magazine.com/articles/artificial-intelligence-inspection
+  date: '2026-12-28'
+  source: fi-magazine.com
+  language: en
+  published_at: '2026-12-28T12:00:49.000000Z'
+- title: On The Noosphere and Artificial Intelligence — LessWrong
+  description: 'I learned about the noosphere in elementary school. The concept was
+    fairly straightforward: there are the litho-, the atmo- and the bio-spheres, so
+    t…'
+  url: https://www.lesswrong.com/posts/dkqgC4syRjpvsMuiN/on-the-noosphere-and-artificial-intelligence
+  date: '2026-12-28'
+  source: lesswrong.com
+  language: en
+  published_at: '2026-12-28T12:17:15.000000Z'
+- title: 'Artificial intelligence in Switzerland: four challenges for 2027'
+  description: 'From the Geneva AI Summit to unemployment, cybersecurity and regulation:
+    four artificial intelligence challenges facing Switzerland in 2027.'
+  url: https://www.swissinfo.ch/eng/ai-governance/artificial-intelligence-in-switzerland-four-challenges-for-2027/92566299
+  date: '2026-12-28'
+  source: swissinfo.ch
+  language: en
+  published_at: '2026-12-28T08:00:00.000000Z'
 - title: Will 2027 Be the Year When Artificial Intelligence Breaks the World?
   description: Billions of believers celebrate the birth of Jesus as a symbol of hope
     and a turning point in human history. Two thousand years later, the emergence
@@ -261,30 +286,3 @@ news_items:
   source: app.com.pk
   language: en
   published_at: '2026-12-20T11:23:21.000000Z'
-- title: Quebec premier suspends artificial intelligence minister over allegations
-    about CV
-  description: MONTREAL - Quebec Premier Paul St-Pierre Plamondon is suspending his
-    minister responsible for artificial intelligence over allegations she overstated
-    credential...
-  url: https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/18/quebec-premier-suspends-artificial-intelligence-minister-over-allegations-about-cv
-  date: '2026-12-18'
-  source: winnipegfreepress.com
-  language: en
-  published_at: '2026-12-18T13:04:36.000000Z'
-- title: How to Combine Emotional and Artificial Intelligence to Outpace the Competition
-  description: This potent mix will take you to the next level professionally.
-  url: https://www.entrepreneur.com/entrepreneurs/how-to-combine-emotional-and-artificial-intelligence-to-outpace-the-competition
-  date: '2026-12-18'
-  source: entrepreneur.com
-  language: en
-  published_at: '2026-12-18T18:00:00.000000Z'
-- title: Artificial intelligence scaling competes with the clean energy transition
-    for critical minerals
-  description: Data centres’ race for critical minerals threatens the energy transition,
-    risking new mineral and energy lock-ins. We call for demand-oriented management
-    of a...
-  url: https://www.nature.com/articles/s41558-026-02812-9?error=cookies_not_supported&code=64ca5272-e52c-40ef-bcee-d83093698104
-  date: '2026-12-18'
-  source: app.buzzsumo.com
-  language: en
-  published_at: '2026-12-18T15:52:26.000000Z'
