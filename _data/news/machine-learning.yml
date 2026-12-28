@@ -237,22 +237,6 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-19T00:00:00.000000Z'
-- title: '[2612.27620] Inlining MLIR with Machine Learning Guided Optimization'
-  description: 'Abstract page for arXiv paper 2612.27620: Inlining MLIR with Machine
-    Learning Guided Optimization'
-  url: https://arxiv.org/abs/2612.27620
-  date: '2026-12-18'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-18T05:00:00.000000Z'
-- title: '[2612.28743] What Should Students of Machine Learning Still Learn?'
-  description: 'Abstract page for arXiv paper 2612.28743: What Should Students of
-    Machine Learning Still Learn?'
-  url: https://arxiv.org/abs/2612.28743
-  date: '2026-12-18'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-18T05:00:00.000000Z'
 - title: 'Targeted gene expression profiling combined with machine learning to support
     pathologist in lymphoma diagnosis: a study of 2033 cases from France'
   description: Lymphoma diagnosis is considered to be challenging for pathologists,
