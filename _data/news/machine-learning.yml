@@ -1,4 +1,14 @@
 news_items:
+- title: Harnessing the power of small big data with machine learning to advance the
+    3Rs of animal research
+  description: Machine learning represents a promising but underutilized opportunity
+    to support the 3Rs (reduction, refinement, and replacement) governing animal research.
+    We ...
+  url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015031
+  date: '2026-12-29'
+  source: journals.plos.org
+  language: en
+  published_at: '2026-12-29T19:21:34.000000Z'
 - title: '10-411: Compilers for Machine Learning'
   description: 'Build a compiler from scratch. Train real models. 10-411: Compilers
     for Machine Learning at Carnegie Mellon University, Spring 2027.'
