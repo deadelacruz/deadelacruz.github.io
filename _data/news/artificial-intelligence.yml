@@ -1,4 +1,20 @@
 news_items:
+- title: Afghanistan AI platform, Afghan artificial intelligence
+  description: A young developer from Afghanistan has launched Pamir AI, an artificial
+    intelligence platform focused on Dari, Pashto and Uzbek.
+  url: https://www.khaama.com/pamir-ai-afghanistan-local-languages/
+  date: '2026-12-30'
+  source: khaama.com
+  language: en
+  published_at: '2026-12-30T11:20:26.000000Z'
+- title: 'My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence'
+  description: Perhaps the most compelling AI-related piece I reported this year was
+    about the emerging movement among Catholics to step back from AI entirely.
+  url: https://www.ncregister.com/features/mckeown-2026-favorite-story-of-the-year
+  date: '2026-12-30'
+  source: ncregister.com
+  language: en
+  published_at: '2026-12-30T12:28:08.000000Z'
 - title: JNTU Anantapur secures 56th rank in IIRF Artificial Intelligence Rankings
     2026
   description: JNTU Anantapur has secured 56th rank in the IIRF AI Rankings 2026,
@@ -274,25 +290,3 @@ news_items:
   source: wnd.com
   language: en
   published_at: '2026-12-20T21:00:33.000000Z'
-- title: Minister of State and Chairman PVARA, Bilal Bin Saqib in a group photo at
-    the First Plenary Session of the Council of the World Artificial Intelligence
-    Cooperation Organization (WAICO)
-  description: Previous Post Minister of State and Chairman of the Pakistan Virtual
-    Assets Regulatory Authority (PVARA), Bilal Bin Saqib, attended the First Plenary
-    Session of...
-  url: https://www.app.com.pk/photos-section/minister-of-state-and-chairman-pvara-bilal-bin-saqib-in-a-group-photo-at-the-first-plenary-session-of-the-council-of-the-world-artificial-intelligence-cooperation-organization-waico/
-  date: '2026-12-20'
-  source: app.com.pk
-  language: en
-  published_at: '2026-12-20T11:24:24.000000Z'
-- title: Minister of State and Chairman of the Pakistan Virtual Assets Regulatory
-    Authority (PVARA), Bilal Bin Saqib, attended the First Plenary Session of the
-    Council of the World Artificial Intelligence Coop
-  description: Previous Post Minister of State and Chairman of the Pakistan Virtual
-    Assets Regulatory Authority (PVARA), Bilal Bin Saqib, attended the First Plenary
-    Session of...
-  url: https://www.app.com.pk/photos-section/minister-of-state-and-chairman-of-the-pakistan-virtual-assets-regulatory-authority-pvara-bilal-bin-saqib-attended-the-first-plenary-session-of-the-council-of-the-world-artificial-intelligence-coop-2/
-  date: '2026-12-20'
-  source: app.com.pk
-  language: en
-  published_at: '2026-12-20T11:23:21.000000Z'
