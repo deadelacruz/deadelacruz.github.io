@@ -115,33 +115,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-22T05:00:00.000000Z'
-- title: A dual-channel deep learning model for rapid diagnosis and Gleason grading
-    of prostate cancer
-  description: Prostate cancer is the second most common cancer worldwide, and how
-    to implement Gleason grade diagnosis using computer-aided diagnosis and treatment
-    methods ha...
-  url: https://www.nature.com/articles/s41598-026-71985-2?error=cookies_not_supported&code=bc6aaf5a-f895-48cf-859b-ef80fe69ed16
-  date: '2026-12-21'
-  source: nature.com
-  language: en
-  published_at: '2026-12-21T00:00:00.000000Z'
-- title: A hybrid variational mode decomposition and deep learning framework for data-driven
-    fault detection and classification in microgrids
-  description: Rapid and accurate disturbance detection and classification are essential
-    for ensuring uninterrupted power flow, stable operation, and secure protection
-    in mode...
-  url: https://www.nature.com/articles/s41598-026-83586-0?error=cookies_not_supported&code=ca2ccf6f-a702-4c81-94ac-378128f8747f
-  date: '2026-12-21'
-  source: nature.com
-  language: en
-  published_at: '2026-12-21T00:00:00.000000Z'
-- title: Construction of a deep learning robustness analysis model for red clay slopes
-    considering the coupling effect of spatial variability and rainfall infiltration
-  description: Red clay slopes in the karst terrain of southwest China fail repeatedly
-    under rainfall, yet most stability analyses either ignore parameter spatial variability
-    ...
-  url: https://www.nature.com/articles/s41598-026-83720-y?error=cookies_not_supported&code=d801feeb-49af-4fe7-96ca-65eeff83ecd5
-  date: '2026-12-21'
-  source: nature.com
-  language: en
-  published_at: '2026-12-21T00:00:00.000000Z'

@@ -165,35 +165,6 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-22T05:00:00.000000Z'
-- title: 'A latency-aware lightweight machine learning framework for intrusion detection
-    in IoT network traffic: leakage-aware evaluation and ESP32 enforcement validation'
-  description: For Internet of Things (IoT) networks, lightweight intrusion detection
-    systems have to consider a tradeoff between detection quality, latency and resource
-    consu...
-  url: https://www.nature.com/articles/s41598-026-84391-5?error=cookies_not_supported&code=8fc001a2-1924-45b3-b910-138357da6859
-  date: '2026-12-21'
-  source: nature.com
-  language: en
-  published_at: '2026-12-21T00:00:00.000000Z'
-- title: Machine learning identifies obesity-related indicators for predicting type
-    2 diabetes in Chinese adults
-  description: Type 2 diabetes (T2D) is a growing burden in China. Obesity is a key
-    modifiable risk factor, yet the optimal predictive indicator remains unclear.
-    This study co...
-  url: https://www.nature.com/articles/s41598-026-85157-9?error=cookies_not_supported&code=e987212d-9e9a-498c-8b9a-8183446a0ac3
-  date: '2026-12-21'
-  source: app.buzzsumo.com
-  language: en
-  published_at: '2026-12-21T05:28:51.000000Z'
-- title: '[2612.29946] Machine Learning-Based Physics-Guided Spectral Fusion for Glacier
-    Detection Using Landsat-8 Imagery'
-  description: 'Abstract page for arXiv paper 2612.29946: Machine Learning-Based Physics-Guided
-    Spectral Fusion for Glacier Detection Using Landsat-8 Imagery'
-  url: https://arxiv.org/abs/2612.29946
-  date: '2026-12-21'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-21T05:00:00.000000Z'
 - title: Deep and Shallow Machine Learning in Music and Audio
   description: 'English | 2023 | ISBN-13 : 978-1000984477 | 770 pages | True PDF |
     13 MB  Providing an essential and unique bridge between the theories of signal
@@ -212,12 +183,3 @@ news_items:
   source: news-medical.net
   language: en
   published_at: '2026-12-21T16:33:16.000000Z'
-- title: 'Ink into Stars: Machine Learning in 108 Lectures — Kestrel DevTools'
-  description: 'DRM-free single-file offline HTML book: 108 Chinese Machine Learning
-    lectures, 165 inline InkStar geometric figures, and 53,156 native MathML equations.
-    Availab...'
-  url: https://kestreldevtools.site/ml108.html
-  date: '2026-12-20'
-  source: news.ycombinator.com
-  language: en
-  published_at: '2026-12-20T23:54:31.000000Z'
