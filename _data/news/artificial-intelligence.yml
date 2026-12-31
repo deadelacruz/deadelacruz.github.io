@@ -1,4 +1,29 @@
 news_items:
+- title: China Solicits Public Comment on Draft Artificial Intelligence Law
+  description: Photo by auris (stock.adobe.com) On December 31, 2026, China's national
+    legislature, the Standing Committee of the National People's Congress, released
+    a draft ...
+  url: https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/
+  date: '2026-12-31'
+  source: npcobserver.com
+  language: en
+  published_at: '2026-12-31T16:48:44.000000Z'
+- title: How Artificial Intelligence Changes the Work of Software Engineers
+  description: Software engineers remain owners of the software that they produce
+    and ship using artificial intelligence. Their focus shifts to building a software
+    engineering...
+  url: https://www.infoq.com/news/2026/12/AI-work-software-engineer/
+  date: '2026-12-31'
+  source: infoq.com
+  language: en
+  published_at: '2026-12-31T11:53:00.000000Z'
+- title: KJ Lamb cartoon on artificial intelligence, jobs - The Washington Post
+  description: KJ Lamb cartoon on returning to work after the holidays.
+  url: https://www.washingtonpost.com/opinions/2026/12/31/kj-lamb-cartoon-artificial-intelligence-jobs/
+  date: '2026-12-31'
+  source: washingtonpost.com
+  language: en
+  published_at: '2026-12-31T18:38:13.000000Z'
 - title: Afghanistan AI platform, Afghan artificial intelligence
   description: A young developer from Afghanistan has launched Pamir AI, an artificial
     intelligence platform focused on Dari, Pashto and Uzbek.
@@ -250,22 +275,6 @@ news_items:
   source: abcnews.go.com
   language: en
   published_at: '2026-12-22T23:28:13.000000Z'
-- title: The Beginning of A New Journey- Sakidaya’s Glossary of Artificial Intelligence
-  description: Quick Recap We, Wikidata Taiwan, set out to make 2026 our year of Artificial
-    Intelligence as a response to all the feedback we’ve collected from our community...
-  url: https://diff.wikimedia.org/2026/12/21/the-beginning-of-a-new-journey-sakidayas-glossary-of-artificial-intelligence/
-  date: '2026-12-21'
-  source: diff.wikimedia.org
-  language: en
-  published_at: '2026-12-21T13:00:00.000000Z'
-- title: Gail Simone, Chuck Austen & Rekcah Comics On Artificial Intelligence
-  description: 'A.I. Watch: Gail Simone, Chuck Austen and Rekcah Comics On Artificial
-    Intelligence, Comics And More'
-  url: https://bleedingcool.com/comics/gail-simone-chuck-austen-rekcah-comics-on-artificial-intelligence/
-  date: '2026-12-21'
-  source: bleedingcool.com
-  language: en
-  published_at: '2026-12-21T16:58:14.000000Z'
 - title: Robert Thompson cartoon on Santa, artificial intelligence, Claude - The Washington
     Post
   description: Robert Thompson cartoon on artificial intelligence.
