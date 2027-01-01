@@ -17,6 +17,32 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2027-01-01T05:00:00.000000Z'
+- title: Mastering Machine Learning Through Questions and Answers
+  description: 'Mastering Machine Learning Through Questions and Answers: Essential
+    concepts, theory, models, and practical examples'
+  url: https://www.wowebook.org/mastering-machine-learning-through-questions-and-answers/
+  date: '2027-01-01'
+  source: wowebook.org
+  language: en
+  published_at: '2027-01-01T07:28:50.000000Z'
+- title: '[2612.50460] Machine Learning for Materials Property Prediction: A Critical
+    Survey'
+  description: 'Abstract page for arXiv paper 2612.50460: Machine Learning for Materials
+    Property Prediction: A Critical Survey'
+  url: https://arxiv.org/abs/2612.50460
+  date: '2027-01-01'
+  source: arxiv.org
+  language: en
+  published_at: '2027-01-01T05:00:00.000000Z'
+- title: Human alignment is the real danger of AI – Machine Learning (Theory)
+  description: There is a combination of AI producing indisputable breakthroughs on
+    a weekly basis and many people stating existential concerns about AI which are
+    leading to q...
+  url: https://hunch.net/?p=13764073
+  date: '2027-01-01'
+  source: hunch.net
+  language: en
+  published_at: '2027-01-01T18:50:41.000000Z'
 - title: Harnessing the power of small big data with machine learning to advance the
     3Rs of animal research
   description: Machine learning represents a promising but underutilized opportunity
@@ -156,13 +182,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-23T05:00:00.000000Z'
-- title: Machine learning predicts pancreatitis risk after extracorporeal shock wave
-    lithotripsy
-  description: Pancreatitis is the most common complication following extracorporeal
-    shock wave lithotripsy (ESWL) for obstructing pancreatic duct stones in patients
-    with chro...
-  url: https://www.news-medical.net/news/20261222/Machine-learning-predicts-pancreatitis-risk-after-extracorporeal-shock-wave-lithotripsy.aspx
-  date: '2026-12-22'
-  source: news-medical.net
-  language: en
-  published_at: '2026-12-22T18:01:12.000000Z'
