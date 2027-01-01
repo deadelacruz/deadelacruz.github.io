@@ -1,4 +1,22 @@
 news_items:
+- title: 'GitHub - JuliaAI/DearDiary.jl: A diary for your machine learning experiments,
+    written in Julia.'
+  description: A diary for your machine learning experiments, written in Julia. -
+    JuliaAI/DearDiary.jl
+  url: https://github.com/JuliaAI/DearDiary.jl
+  date: '2027-01-01'
+  source: news.ycombinator.com
+  language: en
+  published_at: '2027-01-01T00:49:05.000000Z'
+- title: '[2612.49451] Supervised Machine Learning Enables Portable, Reference-Free
+    Imputation of Common Structural Variants'
+  description: 'Abstract page for arXiv paper 2612.49451: Supervised Machine Learning
+    Enables Portable, Reference-Free Imputation of Common Structural Variants'
+  url: https://arxiv.org/abs/2612.49451
+  date: '2027-01-01'
+  source: arxiv.org
+  language: en
+  published_at: '2027-01-01T05:00:00.000000Z'
 - title: Harnessing the power of small big data with machine learning to advance the
     3Rs of animal research
   description: Machine learning represents a promising but underutilized opportunity
@@ -138,15 +156,6 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-23T05:00:00.000000Z'
-- title: '[2404.02254] On Stronger Computational Separations Between Multimodal and
-    Unimodal Machine Learning'
-  description: 'Abstract page for arXiv paper 2404.02254: On Stronger Computational
-    Separations Between Multimodal and Unimodal Machine Learning'
-  url: https://arxiv.org/abs/2404.02254
-  date: '2026-12-22'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-22T05:00:00.000000Z'
 - title: Machine learning predicts pancreatitis risk after extracorporeal shock wave
     lithotripsy
   description: Pancreatitis is the most common complication following extracorporeal
@@ -157,11 +166,3 @@ news_items:
   source: news-medical.net
   language: en
   published_at: '2026-12-22T18:01:12.000000Z'
-- title: '[2612.32461] Machine learning prospects in black hole X-ray modelling'
-  description: 'Abstract page for arXiv paper 2612.32461: Machine learning prospects
-    in black hole X-ray modelling'
-  url: https://arxiv.org/abs/2612.32461
-  date: '2026-12-22'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-22T05:00:00.000000Z'

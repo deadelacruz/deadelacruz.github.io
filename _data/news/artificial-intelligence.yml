@@ -239,16 +239,6 @@ news_items:
   source: nature.com
   language: en
   published_at: '2026-12-23T00:00:00.000000Z'
-- title: Evidence-based certification of artificial intelligence in safety-critical
-    systems
-  description: Learned components are entering safety-critical control and decision
-    paths faster than standards absorb them. Those standards assume faults live in
-    code, output...
-  url: https://www.nature.com/articles/s41598-026-83802-x?error=cookies_not_supported&code=76af7b55-1858-4364-80aa-9ca41d3245dc
-  date: '2026-12-22'
-  source: nature.com
-  language: en
-  published_at: '2026-12-22T00:00:00.000000Z'
 - title: Artificial intelligence and the restructuring of news
   description: Read the Q&A and watch the video of our conversation with the Tow-Knight
     Center's Gina Chua on how news orgs are using agentic AI.
@@ -275,11 +265,3 @@ news_items:
   source: abcnews.go.com
   language: en
   published_at: '2026-12-22T23:28:13.000000Z'
-- title: Robert Thompson cartoon on Santa, artificial intelligence, Claude - The Washington
-    Post
-  description: Robert Thompson cartoon on artificial intelligence.
-  url: https://www.washingtonpost.com/opinions/2026/12/21/robert-thompson-cartoon-santa-artificial-intelligence-claude/
-  date: '2026-12-21'
-  source: washingtonpost.com
-  language: en
-  published_at: '2026-12-21T23:28:31.000000Z'
