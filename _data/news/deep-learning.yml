@@ -1,4 +1,13 @@
 news_items:
+- title: '[2009.06202] Statistical guarantees for Robust deep learning under heavy-tailed
+    noise and covariates'
+  description: 'Abstract page for arXiv paper 2009.06202: Statistical guarantees for
+    Robust deep learning under heavy-tailed noise and covariates'
+  url: https://arxiv.org/abs/2009.06202
+  date: '2027-01-02'
+  source: arxiv.org
+  language: en
+  published_at: '2027-01-02T05:00:00.000000Z'
 - title: '[2612.49753] Nuclear spin concentration inference with NV centers using
     deep learning'
   description: 'Abstract page for arXiv paper 2612.49753: Nuclear spin concentration
@@ -61,31 +70,3 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-24T05:00:00.000000Z'
-- title: What Is AI? AI vs. Machine Learning vs. Deep Learning
-  description: Does the AI sticker on a toaster mean anything? We sort out AI, machine
-    learning, deep learning, and generative AI, using a bakery's spam filter as our
-    example.
-  url: https://www.kirupa.com/ai_fundamentals/what_is_ai.htm
-  date: '2026-12-23'
-  source: kirupa.com
-  language: en
-  published_at: '2026-12-23T02:16:00.000000Z'
-- title: Interpretable patterning rules by integrating mechanistic modeling and deep
-    learning
-  description: Programming self-organized patterns using living cells is challenging
-    due to the difficulty of navigating a high-dimensional design space. Pattern emergence
-    and...
-  url: https://www.nature.com/articles/s44286-026-00470-4?error=cookies_not_supported&code=35d8e3a0-b21d-4dd0-b2bd-1246e8fc2e55
-  date: '2026-12-23'
-  source: nature.com
-  language: en
-  published_at: '2026-12-23T00:00:00.000000Z'
-- title: '[2605.08051] Period spacings and global seismic parameters for K2 red giants
-    using deep learning'
-  description: 'Abstract page for arXiv paper 2605.08051: Period spacings and global
-    seismic parameters for K2 red giants using deep learning'
-  url: https://arxiv.org/abs/2605.08051
-  date: '2026-12-23'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-23T05:00:00.000000Z'

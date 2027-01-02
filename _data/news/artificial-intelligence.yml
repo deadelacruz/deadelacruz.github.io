@@ -1,4 +1,13 @@
 news_items:
+- title: 'RQI: Your Mother Is Competing With Artificial Intelligence For A Place To
+    Live'
+  description: Cohen & Steers Quality Income Realty Fund (RQI) is a Buy at a 10% NAV
+    discount, with approximately 9% annual return potential.
+  url: https://seekingalpha.com/article/4981471-rqi-your-mother-is-competing-with-artificial-intelligence-for-a-place-to-live
+  date: '2027-01-02'
+  source: seekingalpha.com
+  language: en
+  published_at: '2027-01-02T05:42:40.000000Z'
 - title: 'AI Agents in 2027: How Artificial Intelligence Could Handle Everyday Tasks
     For You'
   description: AI agents could go beyond answering questions in 2027 by handling everyday
@@ -250,21 +259,3 @@ news_items:
   source: azernews.az
   language: en
   published_at: '2026-12-23T10:57:00.000000Z'
-- title: Engineering process plants as code in the age of agentic artificial intelligence
-  description: Agentic artificial intelligence could shorten process plant engineering
-    from years to weeks, but only if plants are described in a form that machines
-    can read, ...
-  url: https://www.nature.com/articles/s44286-026-00512-x?error=cookies_not_supported&code=b59a1f08-049b-4341-a56c-9d37a1f3192a
-  date: '2026-12-23'
-  source: nature.com
-  language: en
-  published_at: '2026-12-23T00:00:00.000000Z'
-- title: Video How artificial intelligence shaped 2026
-  description: Google tech policy fellow Mike Muse discusses the biggest moments that
-    shaped this year, and AI strategist Alicia Lyttle shares tips on how to use the
-    technolog...
-  url: https://abcnews.com/video/139130389/
-  date: '2026-12-22'
-  source: abcnews.go.com
-  language: en
-  published_at: '2026-12-22T23:28:13.000000Z'

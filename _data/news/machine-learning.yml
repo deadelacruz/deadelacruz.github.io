@@ -1,4 +1,13 @@
 news_items:
+- title: '[2612.50306] The AI Co-Educator: A Framework and Guide for Verification
+    in Machine Learning Higher Education'
+  description: 'Abstract page for arXiv paper 2612.50306: The AI Co-Educator: A Framework
+    and Guide for Verification in Machine Learning Higher Education'
+  url: https://arxiv.org/abs/2612.50306
+  date: '2027-01-02'
+  source: arxiv.org
+  language: en
+  published_at: '2027-01-02T05:00:00.000000Z'
 - title: 'GitHub - JuliaAI/DearDiary.jl: A diary for your machine learning experiments,
     written in Julia.'
   description: A diary for your machine learning experiments, written in Julia. -
@@ -145,25 +154,6 @@ news_items:
   source: arxiv.org
   language: en
   published_at: '2026-12-24T05:00:00.000000Z'
-- title: What Is AI? AI vs. Machine Learning vs. Deep Learning
-  description: Does the AI sticker on a toaster mean anything? We sort out AI, machine
-    learning, deep learning, and generative AI, using a bakery's spam filter as our
-    example.
-  url: https://www.kirupa.com/ai_fundamentals/what_is_ai.htm
-  date: '2026-12-23'
-  source: kirupa.com
-  language: en
-  published_at: '2026-12-23T02:16:00.000000Z'
-- title: Development and internal validation of machine learning models for screening
-    positive social-emotional and communication difficulties in infants and toddlers
-  description: Social-emotional and communication difficulties in early childhood
-    warrant timely recognition, but a screen-positive result is not a clinical diagnosis.
-    We deve...
-  url: https://www.nature.com/articles/s41598-026-67115-7?error=cookies_not_supported&code=a2e24104-7640-4b29-90dc-c78783758947
-  date: '2026-12-23'
-  source: nature.com
-  language: en
-  published_at: '2026-12-23T00:00:00.000000Z'
 - title: Fortytwo launches Laser Blue, says it beats frontier models at machine learning
     research
   description: Fortytwo launches Laser Blue, says it beats frontier models at machine
@@ -173,12 +163,3 @@ news_items:
   source: siliconangle.com
   language: en
   published_at: '2026-12-23T16:00:30.000000Z'
-- title: '[2612.35573] Physics-Based Scientific Machine Learning Framework for Attenuation-Aware
-    X-ray Fluorescence Tomography'
-  description: 'Abstract page for arXiv paper 2612.35573: Physics-Based Scientific
-    Machine Learning Framework for Attenuation-Aware X-ray Fluorescence Tomography'
-  url: https://arxiv.org/abs/2612.35573
-  date: '2026-12-23'
-  source: arxiv.org
-  language: en
-  published_at: '2026-12-23T05:00:00.000000Z'
